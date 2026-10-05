@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://map.grundparaguay.com/ru/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://map.grundparaguay.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://map.grundparaguay.com/es/"/>
+  </url>
+  <url>
+    <loc>https://map.grundparaguay.com/es/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://map.grundparaguay.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://map.grundparaguay.com/es/"/>
+  </url>
+  <url>
+    <loc>https://map.grundparaguay.com/ru/o-dannykh.html</loc>
+    <lastmod>2026-10-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://map.grundparaguay.com/ru/o-dannykh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://map.grundparaguay.com/es/sobre-los-datos.html"/>
+  </url>
+  <url>
+    <loc>https://map.grundparaguay.com/es/sobre-los-datos.html</loc>
+    <lastmod>2026-10-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://map.grundparaguay.com/ru/o-dannykh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://map.grundparaguay.com/es/sobre-los-datos.html"/>
+  </url>
+</urlset>
