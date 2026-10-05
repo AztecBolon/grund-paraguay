@@ -17,7 +17,7 @@ T = {
     description="Откуда берутся данные справочника Парагвая: OpenStreetMap, INE, Overture, Google Open Buildings, реестры MEC и MSPBS. Лицензии, атрибуция и чего ждать в каждой зоне.",
     home="Главная", h1="О данных",
     lead="Справочник собран из открытых данных. Здесь — откуда они берутся, на каких условиях используются и насколько полны в разных частях страны.",
-    status="Каркас страницы. Даты выгрузки появятся после первой загрузки данных.",
+    status="Опубликованы территории по данным INE. Объекты, улицы и карта появятся на следующих этапах.",
     h_short="Коротко",
     short=[
         "Сайт не является официальным источником и не связан с государственными органами Парагвая.",
@@ -27,14 +27,15 @@ T = {
     ],
     h_sources="Источники",
     cols=("Источник", "Что берём", "Лицензия", "Дата выгрузки"),
-    pending="появится после первой загрузки",
+    pending="ещё не загружался",
     sources=[
-        ("OpenStreetMap (выгрузка Geofabrik)", "Подложка карты, дороги и улицы, объекты, остановки", "ODbL 1.0"),
-        ("Instituto Nacional de Estadística (INE)", "Границы и справочник территорий: департаменты, дистрикты, барио, локалидады; население по переписи 2022", "Декрет 4064/2015"),
-        ("Overture Maps — Places", "Объекты (организации), с фильтром по уровню уверенности", "CDLA-Permissive 2.0"),
-        ("Google Open Buildings", "Контуры зданий в Энкарнасьоне и Большом Асунсьоне, где их нет в OSM", "CC BY 4.0"),
-        ("Ministerio de Educación y Ciencias (MEC)", "Школы", "Декрет 4064/2015"),
-        ("Ministerio de Salud Pública y Bienestar Social (MSPBS)", "Медицинские учреждения", "Декрет 4064/2015"),
+        ("OpenStreetMap (выгрузка Geofabrik)", "Подложка карты, дороги и улицы, объекты, остановки", "ODbL 1.0", "05.10.2026 (данные на 03.10.2026)"),
+        ("Instituto Nacional de Estadística (INE), геопортал", "Границы и справочник территорий: департаменты, дистрикты, барио, локалидады", "Декрет 4064/2015", "05.10.2026 (слои: 23.03.2026 – 15.09.2026)"),
+        ("INE — Censo Nacional de Población y Viviendas 2022", "Население, возраст, жилища по дистриктам и барио", "Декрет 4064/2015", "05.10.2026 (публикация 17.12.2025, 13.08.2026)"),
+        ("INE — слои объектов", "Учебные заведения, публичные медучреждения, полиция, муниципальные здания", "Декрет 4064/2015", "05.10.2026 (слои: 14.12.2023 – 05.02.2026)"),
+        ("INE — «Vías Paraguay 2022»", "Названия городских улиц", "Декрет 4064/2015", "05.10.2026 (слой: 06.11.2023)"),
+        ("Overture Maps — Places", "Объекты (организации), с фильтром по уровню уверенности", "CDLA-Permissive 2.0", "05.10.2026 (релиз 2026-09-23.1)"),
+        ("Google Open Buildings", "Контуры зданий в Энкарнасьоне и Большом Асунсьоне, где их нет в OSM", "CC BY 4.0", None),
     ],
     h_not="Что мы не используем",
     not_used=[
@@ -44,7 +45,7 @@ T = {
     h_attr="Атрибуция",
     attr=[
         f'Данные карты © <a href="{OSM_COPYRIGHT}">участники OpenStreetMap</a> (OpenStreetMap contributors), лицензия ODbL. Производные данные OSM будут опубликованы отдельно на тех же условиях — ссылка появится здесь.',
-        "Государственные данные Парагвая используются по Декрету 4064/2015 (ст. 38): с указанием источника и даты последнего обновления. Использование не означает поддержки сайта государством.",
+        'Государственные данные Парагвая используются по Декрету 4064/2015 (ст. 38) и <a href="https://www.ine.gov.py/microdatos/license.php">лицензии INE на публичную информацию</a>: с указанием источника и даты последнего обновления. Использование не означает поддержки сайта государством. Границы INE приблизительные и не имеют юридической силы.',
         "Overture Maps — по лицензии CDLA-Permissive 2.0; Google Open Buildings — по лицензии CC BY 4.0.",
     ],
     h_zones="Зоны качества",
@@ -78,7 +79,7 @@ T = {
     description="De dónde provienen los datos de la guía del Paraguay: OpenStreetMap, INE, Overture, Google Open Buildings, registros del MEC y del MSPBS. Licencias, atribución y cobertura por zona.",
     home="Inicio", h1="Sobre los datos",
     lead="La guía se basa en datos abiertos. Aquí explicamos de dónde provienen, en qué condiciones se usan y qué tan completos son en cada parte del país.",
-    status="Página en preparación. Las fechas de descarga se publicarán tras la primera carga de datos.",
+    status="Ya están publicados los territorios según el INE. Lugares, calles y mapa se publicarán en las próximas etapas.",
     h_short="En resumen",
     short=[
         "Este sitio no es una fuente oficial ni está vinculado a organismos del Estado paraguayo.",
@@ -88,14 +89,15 @@ T = {
     ],
     h_sources="Fuentes",
     cols=("Fuente", "Qué usamos", "Licencia", "Fecha de descarga"),
-    pending="se publicará tras la primera carga",
+    pending="aún no cargado",
     sources=[
-        ("OpenStreetMap (descarga de Geofabrik)", "Mapa base, rutas y calles, lugares, paradas", "ODbL 1.0"),
-        ("Instituto Nacional de Estadística (INE)", "Límites y nómina de territorios: departamentos, distritos, barrios, localidades; población según el Censo 2022", "Decreto 4064/2015"),
-        ("Overture Maps — Places", "Lugares (organizaciones), filtrados por nivel de confianza", "CDLA-Permissive 2.0"),
-        ("Google Open Buildings", "Contornos de edificios en Encarnación y Gran Asunción donde faltan en OSM", "CC BY 4.0"),
-        ("Ministerio de Educación y Ciencias (MEC)", "Escuelas y colegios", "Decreto 4064/2015"),
-        ("Ministerio de Salud Pública y Bienestar Social (MSPBS)", "Establecimientos de salud", "Decreto 4064/2015"),
+        ("OpenStreetMap (descarga de Geofabrik)", "Mapa base, rutas y calles, lugares, paradas", "ODbL 1.0", "05/10/2026 (datos al 03/10/2026)"),
+        ("Instituto Nacional de Estadística (INE), geoportal", "Límites y nómina de territorios: departamentos, distritos, barrios, localidades", "Decreto 4064/2015", "05/10/2026 (capas: 23/03/2026 – 15/09/2026)"),
+        ("INE — Censo Nacional de Población y Viviendas 2022", "Población, edad y viviendas por distrito y barrio", "Decreto 4064/2015", "05/10/2026 (publicación 17/12/2025, 13/08/2026)"),
+        ("INE — capas de lugares", "Locales educativos, establecimientos de salud públicos, policía, edificios municipales", "Decreto 4064/2015", "05/10/2026 (capas: 14/12/2023 – 05/02/2026)"),
+        ("INE — «Vías Paraguay 2022»", "Nombres de calles urbanas", "Decreto 4064/2015", "05/10/2026 (capa: 06/11/2023)"),
+        ("Overture Maps — Places", "Lugares (organizaciones), filtrados por nivel de confianza", "CDLA-Permissive 2.0", "05/10/2026 (versión 2026-09-23.1)"),
+        ("Google Open Buildings", "Contornos de edificios en Encarnación y Gran Asunción donde faltan en OSM", "CC BY 4.0", None),
     ],
     h_not="Qué no usamos",
     not_used=[
@@ -105,7 +107,7 @@ T = {
     h_attr="Atribución",
     attr=[
         f'Datos del mapa © <a href="{OSM_COPYRIGHT}">colaboradores de OpenStreetMap</a> (OpenStreetMap contributors), licencia ODbL. Los datos derivados de OSM se publicarán por separado en las mismas condiciones; el enlace aparecerá aquí.',
-        "Los datos públicos del Paraguay se usan conforme al Decreto 4064/2015 (art. 38), citando la fuente y la fecha de la última actualización. Su uso no implica respaldo del Estado a este sitio.",
+        'Los datos públicos del Paraguay se usan conforme al Decreto 4064/2015 (art. 38) y a la <a href="https://www.ine.gov.py/microdatos/license.php">licencia de uso de la información pública del INE</a>, citando la fuente y la fecha de la última actualización. Su uso no implica respaldo del Estado a este sitio. Los límites del INE son aproximados y no tienen alcance legal.',
         "Overture Maps, con licencia CDLA-Permissive 2.0; Google Open Buildings, con licencia CC BY 4.0.",
     ],
     h_zones="Zonas de calidad",
@@ -138,8 +140,8 @@ T = {
 
 def build():
     for lang, t in T.items():
-        rows = "".join(f'<tr><td>{a}</td><td>{b}</td><td>{c}</td><td><span class="pending">{t["pending"]}</span></td></tr>'
-                       for a, b, c in t["sources"])
+        rows = "".join(f'<tr><td>{a}</td><td>{b}</td><td>{c}</td><td>' + (d if d else f'<span class="pending">{t["pending"]}</span>') + '</td></tr>'
+                       for a, b, c, d in t["sources"])
         zrows = "".join(f'<tr><td><span class="zone">{z}</span></td><td>{n}</td><td>{d}</td></tr>' for z, n, d in t["zones"])
         marks = "".join(f'<li><span class="badge {cls}">{icon(ic)}{name}</span><span class="desc">{d}</span></li>'
                         for ic, cls, name, d in t["marks"])

@@ -7,9 +7,12 @@ import os, sys, threading, functools, http.server, socketserver
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "..", "docs", "screenshots", "etap-0")
-PAGES = [("ru-home", "ru/"), ("es-home", "es/"), ("ru-o-dannykh", "ru/o-dannykh.html"),
-         ("es-sobre-los-datos", "es/sobre-los-datos.html"), ("dev-tipografika", "_dev/tipografika.html")]
+OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "..", "docs", "screenshots", "etap-2")
+PAGES = [("ru-home", "ru/"), ("es-sobre-los-datos", "es/sobre-los-datos.html"),
+         ("ru-territorios", "ru/territorios/"), ("es-territorios-s", "es/territorios/s/"),
+         ("ru-itapua", "ru/itapua/"), ("ru-encarnacion", "ru/itapua/encarnacion/"),
+         ("ru-encarnacion-barrio", "ru/itapua/encarnacion/la-catedral/"), ("es-asuncion", "es/asuncion/"),
+         ("es-asuncion-barrio", "es/asuncion/las-mercedes/"), ("es-boqueron", "es/boqueron/")]
 VIEWPORTS = [("desktop", 1280, 900, 1), ("mobile", 390, 844, 2)]
 
 def main():

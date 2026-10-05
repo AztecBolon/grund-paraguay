@@ -25,11 +25,19 @@ def build_favicon():
         f.write(svg)
     print("wrote assets/img/favicon.svg")
 
+def clean():
+    """Сайт собирается с нуля: удаляем языковые папки и мини-карты, чтобы не оставались устаревшие страницы."""
+    import shutil
+    for d in build.LANGS + [os.path.join("assets", "maps")]:
+        shutil.rmtree(os.path.join(build.ROOT, d), ignore_errors=True)
+
 if __name__ == "__main__":
+    clean()
     build_css()
     build_favicon()
-    import pages_home, pages_o_dannykh, pages_root
+    import pages_home, pages_o_dannykh, pages_territorios, pages_root
     pages_home.build()
     pages_o_dannykh.build()
+    pages_territorios.build()
     pages_root.build()
     print(f"done: {len(build.PAGES_BUILT)} языковых страниц, indexing={'on' if build.INDEXING else 'off'}")

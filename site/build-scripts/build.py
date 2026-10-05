@@ -30,11 +30,12 @@ BUILD_DATE = "2026-10-05"
 SLUGS = {
     "home":      {"ru": "index.html",    "es": "index.html"},
     "o-dannykh": {"ru": "o-dannykh.html", "es": "sobre-los-datos.html"},
+    "territorii": {"ru": "territorios/index.html", "es": "territorios/index.html"},
 }
 
 # Пункты меню видны, только когда раздел опубликован (решение этапа 0, п.7).
 # Полный порядок: home, territorii, obekty, karta, immigrantam, o-dannykh.
-NAV_ORDER = ["home", "o-dannykh"]
+NAV_ORDER = ["home", "territorii", "o-dannykh"]
 
 NAV_LABELS = {
     "ru": {"home": "Главная", "territorii": "Территории", "obekty": "Улицы и объекты",
@@ -131,25 +132,35 @@ def brand_html(cls="brand"):
     return (f'<span class="mark">{icon("mark")}</span>'
             f'<span class="word">{WORD_A}<em>{WORD_B}</em></span>')
 
-def header(lang, active_id):
+def pretty(s):
+    """index.html → каталог: «itapua/index.html» → «itapua/», «index.html» → «»."""
+    return s[:-len("index.html")] if s.endswith("index.html") else s
+
+def rel(from_slug, to_slug):
+    """Относительная ссылка между двумя страницами одного языка (slug'и от папки языка)."""
+    up = "../" * from_slug.count("/")
+    target = pretty(to_slug)
+    return (up + target) or "./"
+
+def header(lang, active_id, up="", page_id=None):
     links = []
     for pid in NAV_ORDER:
         t = href_to(pid, lang)
         if t is None:
             continue
         cur = ' aria-current="page"' if pid == active_id else ''
-        links.append(f'<li><a href="{t}"{cur}>{NAV_LABELS[lang][pid]}</a></li>')
+        links.append(f'<li><a href="{up}{pretty(t) or "./"}"{cur}>{NAV_LABELS[lang][pid]}</a></li>')
     langs = []
     for l in LANGS:
-        t = href_to(active_id, l, from_lang=lang)
+        t = href_to(page_id or active_id, l, from_lang=lang)
         if t is None:
             continue
         cur = ' aria-current="true"' if l == lang else ''
-        langs.append(f'<a href="{t}" hreflang="{l}" lang="{l}"{cur}>{LANG_LABEL[l]}</a>')
+        langs.append(f'<a href="{up}{pretty(t) or "./"}" hreflang="{l}" lang="{l}"{cur}>{LANG_LABEL[l]}</a>')
     return f'''<a class="skip-link" href="#main">{SKIP_LABEL[lang]}</a>
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="{href_to('home', lang)}" aria-label="{SITE_NAME} — {TAGLINE[lang]}">{brand_html()}</a>
+    <a class="brand" href="{up}{pretty(href_to('home', lang)) or './'}" aria-label="{SITE_NAME} — {TAGLINE[lang]}">{brand_html()}</a>
     <button class="nav-toggle" aria-label="{MENU_LABEL[lang]}" aria-expanded="false" aria-controls="mainnav">
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -160,8 +171,8 @@ def header(lang, active_id):
   </div>
 </header>'''
 
-def footer(lang):
-    items = "".join(f'<li><a href="{href_to(p, lang)}">{NAV_LABELS[lang][p]}</a></li>' for p in NAV_ORDER)
+def footer(lang, up=""):
+    items = "".join(f'<li><a href="{up}{pretty(href_to(p, lang)) or "./"}">{NAV_LABELS[lang][p]}</a></li>' for p in NAV_ORDER)
     return f'''<footer class="site-footer">
   {DECO}
   <div class="footer-inner">
@@ -178,7 +189,7 @@ def footer(lang):
       <p class="footer-note">{FOOTER_STATUS[lang]}</p>
     </div>
   </div>
-  <div class="footer-bottom">© 2026 {SITE_NAME} · <a href="{href_to('o-dannykh', lang)}#atribucion">© OpenStreetMap contributors</a> · INE Paraguay</div>
+  <div class="footer-bottom">© 2026 {SITE_NAME} · <a href="{up}{href_to('o-dannykh', lang)}#atribucion">© OpenStreetMap contributors</a> · INE Paraguay</div>
 </footer>
 <script>
 (function(){{var b=document.querySelector('.nav-toggle'),n=document.getElementById('mainnav');
@@ -198,13 +209,19 @@ def schema_breadcrumb(items):
 
 PAGES_BUILT = []   # (page_id, lang) — для sitemap
 
-def page(page_id, lang, title, description, body_html, extra_schema=None, body_class=""):
+def register(page_id, slugs):
+    """Регистрирует динамическую страницу (территории и т.п.): slugs = {lang: путь от папки языка}."""
+    SLUGS[page_id] = slugs
+
+def page_url(page_id, lang):
+    return f"{DOMAIN}/{lang}/{pretty(slug(page_id, lang))}"
+
+def page(page_id, lang, title, description, body_html, extra_schema=None, body_class="", nav_active=None, quiet=False):
     s = slug(page_id, lang)
     fname = f"{lang}/{s}"
-    canonical = f"/{lang}/" if s == "index.html" else f"/{lang}/{s}"
-    def url(l):
-        sl = slug(page_id, l)
-        return f"{DOMAIN}/{l}/" if sl == "index.html" else f"{DOMAIN}/{l}/{sl}"
+    up = "../" * s.count("/")
+    canonical = f"/{lang}/{pretty(s)}"
+    url = lambda l: page_url(page_id, l)
     hreflang = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{url(l)}">' for l in LANGS if slug(page_id, l))
     if slug(page_id, DEFAULT_LANG):
         hreflang += f'\n<link rel="alternate" hreflang="x-default" href="{url(DEFAULT_LANG)}">'
@@ -221,21 +238,21 @@ def page(page_id, lang, title, description, body_html, extra_schema=None, body_c
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{DOMAIN}{canonical}">
 {hreflang}
-<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{up}../assets/img/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{'ru_RU' if lang == 'ru' else 'es_PY'}">
-<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="{up}../assets/css/style.css">
 {schema_tags}
 </head>
 <body class="{body_class}">
-{header(lang, page_id)}
+{header(lang, nav_active or page_id, up, page_id)}
 <main id="main">
 {body_html}
 </main>
-{footer(lang)}
+{footer(lang, up)}
 </body>
 </html>'''
     out = os.path.join(ROOT, fname)
@@ -243,4 +260,5 @@ def page(page_id, lang, title, description, body_html, extra_schema=None, body_c
     with open(out, "w", encoding="utf-8") as f:
         f.write(html)
     PAGES_BUILT.append((page_id, lang))
-    print("wrote", fname)
+    if not quiet:
+        print("wrote", fname)

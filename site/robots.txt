@@ -1,4 +1,0 @@
-User-agent: *
-Disallow: /_dev/
-
-Sitemap: https://map.grundparaguay.com/sitemap.xml

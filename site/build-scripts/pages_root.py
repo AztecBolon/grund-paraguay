@@ -44,9 +44,7 @@ var m={{{dests}}};if(!/[?&]stay/.test(location.search))location.replace(m[t]);}}
 </div></body></html>''')
 
 def build_sitemap():
-    def url(pid, l):
-        s = slug(pid, l)
-        return f"{DOMAIN}/{l}/" if s == "index.html" else f"{DOMAIN}/{l}/{s}"
+    from build import page_url as url
     entries = []
     for pid, lang in PAGES_BUILT:
         alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{url(pid, l)}"/>' for l in LANGS if slug(pid, l))

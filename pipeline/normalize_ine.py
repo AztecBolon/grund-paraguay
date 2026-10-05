@@ -29,6 +29,9 @@ GRAN_ASUNCION_NAMES = {"ASUNCION", "FERNANDO DE LA MORA", "LAMBARE", "LUQUE", "M
                        "NEMBY", "SAN ANTONIO", "SAN LORENZO", "VILLA ELISA", "CAPIATA", "LIMPIO", "AREGUA",
                        "ITAUGUA", "J. AUGUSTO SALDIVAR", "J.AUGUSTO SALDIVAR", "JULIAN AUGUSTO SALDIVAR", "YPANE"}
 CHACO_DPTOS = {"15", "16", "17"}
+# Перепись 2022 (Diccionario_de_Variables.xlsx): pob1 всего, pob2 мужчины, pob3 женщины, pob4 0–14, pob5 15–64,
+# pob6 65+, pob7 медианный возраст; viv1 всего жилищ, viv2 частных занятых, viv4 с электричеством, viv48 с интернетом
+CENSUS_FIELDS = ["pob1", "pob2", "pob3", "pob4", "pob5", "pob6", "pob7", "viv1", "viv2", "viv4", "viv48"]
 
 def strip_accents(s):
     import unicodedata
@@ -101,7 +104,9 @@ def main():
         "level": "distrito", "code": dis["clave"], "parent_code": dis["dpto"], "name": dis["dist_desc_"],
         "dpto": dis["dpto"], "urban": None}, geometry=dis.geometry, crs="EPSG:4326")
     bar_rows = gpd.GeoDataFrame({
-        "level": "barrio_localidad", "code": bar["clave_bar"], "parent_code": bar["clave"], "name": bar["barlo_desc"],
+        "level": "barrio_localidad", "code": bar["clave_bar"], "name": bar["barlo_desc"],
+        # у 2 записей Encarnación поле CLAVE пустое — восстанавливаем из DPTO+DISTRITO
+        "parent_code": bar["clave"].fillna(bar["dpto"].astype(str) + bar["distrito"].astype(str)),
         "dpto": bar["dpto"], "urban": bar["area"].astype(str).eq("1")}, geometry=bar.geometry, crs="EPSG:4326")
     dist_name = dict(zip(dis["clave"], dis["dist_desc_"]))
     bar_rows["district_name"] = bar_rows["parent_code"].map(dist_name)
@@ -115,11 +120,17 @@ def main():
         pop = dict(zip(key, c.get("pob1")))
         bk = bar["dpto"].astype(str) + bar["distrito"].astype(str) + bar["bar_loc"].astype(str)
         bar_rows["population_2022"] = bk.map(pop).values
+        for f in CENSUS_FIELDS:
+            if f in c.columns:
+                bar_rows["c_" + f] = bk.map(dict(zip(key, c[f]))).values
         rep["censo_barloc_matched"] = int(bar_rows["population_2022"].notna().sum())
     if cen_d is not None:
         c = cols_lower(cen_d)
         key = c["cod_dep"].astype(str).str.zfill(2) + c["cod_dis"].astype(str).str.zfill(2)
         dis_rows["population_2022"] = dis_rows["code"].map(dict(zip(key, c["pob1"])))
+        for f in CENSUS_FIELDS + ["justificac"]:
+            if f in c.columns:
+                dis_rows["c_" + f] = dis_rows["code"].map(dict(zip(key, c[f])))
 
     terr = pd.concat([dep_rows, dis_rows, bar_rows], ignore_index=True)
     terr["zone"] = [None if lvl == "departamento" else zone_for(dp, dn, u if u is not None else True)

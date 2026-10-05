@@ -8,3 +8,14 @@ __pycache__/
 !/data/build/README.md
 !/data/build/measure/
 !/data/build/measure/**
+
+# сгенерированный сайт: собирается за секунды командой site/build-scripts/build_all.py
+/site/ru/
+/site/es/
+/site/assets/maps/
+/site/assets/css/style.css
+/site/assets/img/favicon.svg
+/site/index.html
+/site/sitemap.xml
+/site/robots.txt
+/site/_dev/

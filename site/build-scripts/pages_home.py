@@ -61,7 +61,9 @@ def build():
     for lang, t in T.items():
         cards = []
         for pid, h, p in t["cards"]:
-            target = href_to(pid, lang) if pid == "o-dannykh" else None
+            target = href_to(pid, lang) if pid in ("o-dannykh", "territorii") else None
+            if target and target.endswith("index.html"):
+                target = target[:-len("index.html")]
             status = f'<span class="status ready">{t["ready"]}</span>' if target else f'<span class="status">{t["soon"]}</span>'
             inner = f'<span class="ic">{icon(pid)}</span><span><h3>{h}</h3><p>{p}</p>{status}</span>'
             cards.append(f'<a class="hub-card" href="{target}">{inner}</a>' if target else f'<div class="hub-card">{inner}</div>')
