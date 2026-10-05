@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Пайплайн одной командой:  python3 pipeline/run_all.py
+raw → манифесты → OSM → INE → Overture (если есть) → замеры."""
+import subprocess, sys, os, time
+HERE = os.path.dirname(os.path.abspath(__file__))
+for step in ["register_raw.py", "extract_osm.py", "normalize_ine.py", "normalize_overture.py", "measure.py"]:
+    t = time.time(); print(f"== {step}")
+    r = subprocess.run([sys.executable, os.path.join(HERE, step)])
+    if r.returncode:
+        sys.exit(f"шаг {step} завершился с ошибкой")
+    print(f"   {time.time() - t:.0f} с")

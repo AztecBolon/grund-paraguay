@@ -1,0 +1,13 @@
+{
+ "source": "OpenStreetMap — выгрузка Geofabrik (paraguay-latest.osm.pbf)",
+ "url": "https://download.geofabrik.de/south-america/paraguay-latest.osm.pbf",
+ "license": "ODbL-1.0",
+ "source_date": "2026-10-03T20:20:50Z",
+ "fetched_at": "2026-10-05",
+ "files": {
+  "paraguay-261003.osm.pbf": {
+   "bytes": 154404246,
+   "sha256": "38d67d34c97ca193efa20e9c834c148e51f363a07de3cbb560c2b7eea1ca2808"
+  }
+ }
+}

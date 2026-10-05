@@ -2,7 +2,9 @@ __pycache__/
 *.pyc
 .DS_Store
 # выгрузки источников большие — в git только README и манифесты
-/data/raw/**
-!/data/raw/README.md
-/data/build/**
+/data/raw/*/*/*
+!/data/raw/*/*/manifest.json
+/data/build/*
 !/data/build/README.md
+!/data/build/measure/
+!/data/build/measure/**
