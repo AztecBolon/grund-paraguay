@@ -9,7 +9,7 @@ import glob, hashlib, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILE = os.path.join(ROOT, "site", "tiles", "paraguay.pmtiles")
 PARTS = os.path.join(ROOT, "site", "tiles", "parts")
-SIZE = 28 * 1024 * 1024
+SIZE = 20 * 1024 * 1024   # передача на компьютер принимает файлы до ~25 МБ
 
 def sha(path):
     h = hashlib.sha256()
