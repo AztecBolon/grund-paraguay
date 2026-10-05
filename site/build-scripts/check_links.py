@@ -47,6 +47,7 @@ for fname in html_files:
         if url.startswith(("http://", "https://", "mailto:", "tel:")):
             continue
         target, _, anchor = url.partition("#")
+        target = target.partition("?")[0]   # параметры (?t=код для карты) на путь не влияют
         rel = fname if target == "" else resolve(base, target)
         if not os.path.exists(os.path.join(ROOT, rel)):
             errors.append(f"[{fname}] broken link -> {url}  (resolved: {rel})")

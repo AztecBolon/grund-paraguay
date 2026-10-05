@@ -64,7 +64,7 @@ T = {
     muni_h="Муниципалитет", muni_txt="Муниципальные здания по данным INE (2023)", on_osm="на карте OSM →", muni_none="Здание муниципалитета в слое INE для этого дистрикта не найдено.",
     law="Создан", streets_h="Улицы", streets_lead="Городские улицы с названием по слою «Vías» INE (2022), всего",
     streets_none="В слое INE нет городских улиц с названием для этого дистрикта.",
-    map_h="На карте", map_alt="Контур территории на карте",
+    map_h="На карте", map_alt="Контур территории на карте", map_btn="Интерактивная карта", map_full="Открыть на большой карте →",
     src_h="Источники", src_terr="Границы и названия", src_census="Перепись", src_poi="Школы, медицина, полиция, муниципалитеты", src_vias="Улицы",
     disclaimer="Границы INE приблизительные и не имеют юридической силы. Сайт не является официальным источником.",
     no_census="Итогов переписи для этой территории в данных INE нет.",
@@ -89,7 +89,7 @@ T = {
     muni_h="Municipalidad", muni_txt="Edificios municipales según el INE (2023)", on_osm="ver en OSM →", muni_none="La capa del INE no registra la sede municipal de este distrito.",
     law="Creado por", streets_h="Calles", streets_lead="Calles urbanas con nombre según la capa «Vías» del INE (2022), en total",
     streets_none="La capa del INE no registra calles urbanas con nombre en este distrito.",
-    map_h="En el mapa", map_alt="Contorno del territorio en el mapa",
+    map_h="En el mapa", map_alt="Contorno del territorio en el mapa", map_btn="Mapa interactivo", map_full="Abrir en el mapa grande →",
     src_h="Fuentes", src_terr="Límites y nombres", src_census="Censo", src_poi="Escuelas, salud, policía, municipalidades", src_vias="Calles",
     disclaimer="Los límites del INE son aproximados y no tienen alcance legal. Este sitio no es una fuente oficial.",
     no_census="Los datos del INE no incluyen resultados censales para este territorio.",
@@ -111,6 +111,8 @@ def lead_text(r, recs, lang):
     """Уникальный абзац из фактов записи (без шаблонной воды)."""
     t = T[lang]; c = r.get("census") or {}
     name = display_name(r["name"]); pop = c.get("pob1")
+    if lang == "ru" and r.get("name_ru") and r["level"] == "distrito":
+        name = f'{r["name_ru"]} ({name})'
     parts = []
     if r["level"] == "departamento":
         nd = len(r.get("children", []))
@@ -305,6 +307,7 @@ def build():
     for lang in LANGS:
         t = T[lang]
         idx = slug("territorii", lang)
+        karta = slug("karta", lang)
         for code, r in recs.items():
             if code in skip:
                 continue
@@ -329,7 +332,11 @@ def build():
             if r["level"] == "distrito":
                 main += streets_block(r, lang)
             main += sources_block(r, meta, lang)
-            aside = (f'<div class="card mapcard"><h2>{t["map_h"]}</h2>{minimap_svg(r, maps, ps, lang)}'
+            up_root = "../" * ps.count("/") + "../"
+            aside = (f'<div class="card mapcard" data-terr-map data-root="{up_root}" data-code="{r["code"]}" data-bbox="{json.dumps(r["bbox"])}">'
+                     f'<h2>{t["map_h"]}</h2><div class="tm-holder">{minimap_svg(r, maps, ps, lang)}</div>'
+                     f'<div class="tm-actions"><button type="button" class="tm-open">{t["map_btn"]}</button>'
+                     f'<a href="{rel(ps, karta)}?t={r["code"]}">{t["map_full"]}</a></div>'
                      f'{facts_block(r, recs, lang, parent_pop)}</div>')
             body = f'''<div class="layout terr">
   {breadcrumbs(crumbs)}
@@ -340,7 +347,8 @@ def build():
             pop = (r.get("census") or {}).get("pob1")
             dep_name = display_name(recs[r["dpto"]]["name"]) if r["dpto"] in recs else ""
             if lang == "ru":
-                title = f"{name} — {t['lvl'][k].lower()}" + (f", {dep_name}" if r["level"] != "departamento" and r["dpto"] != "00" else "") + ", Парагвай"
+                rn = f"{r['name_ru']} ({name})" if r.get("name_ru") and r["level"] == "distrito" else name
+                title = f"{rn} — {t['lvl'][k].lower()}" + (f", {dep_name}" if r["level"] != "departamento" and r["dpto"] != "00" else "") + ", Парагвай"
                 desc = f"{name}: население по переписи 2022" + (f" — {fmt(pop, lang)} чел." if pop else "") + ", граница на карте, школы и медицина по данным INE."
             else:
                 title = f"{name} — {t['lvl'][k]}" + (f", {dep_name}" if r["level"] != "departamento" and r["dpto"] != "00" else "") + ", Paraguay"
@@ -352,7 +360,8 @@ def build():
             if parent and parent["code"] not in skip:
                 place["containedInPlace"] = {"@type": "AdministrativeArea", "name": display_name(parent["name"])}
             bc = schema_breadcrumb([(t["country"], f"/{lang}/territorios/")] + [(display_name(c["name"]), f"/{lang}/{tslug(c['code'])[:-len('index.html')]}") for c in chain])
-            page(f"t:{code}", lang, E(title), E(desc), body, [place, bc], nav_active="territorii", quiet=True)
+            page(f"t:{code}", lang, E(title), E(desc), body, [place, bc], nav_active="territorii", quiet=True,
+                 head_extra='<script defer src="{up}../assets/js/terr-map.js"></script>\n')
             n += 1
         build_index(recs, lang, tslug, skip)
     print(f"territorios: {n} страниц")

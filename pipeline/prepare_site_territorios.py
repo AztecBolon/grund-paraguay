@@ -26,6 +26,8 @@ DEP_RU = {"ASUNCION": "Асунсьон", "CONCEPCION": "Консепсьон", 
           "PARAGUARI": "Парагуари", "ALTO PARANA": "Альто-Парана", "CENTRAL": "Сентраль", "NEEMBUCU": "Ньеэмбуку",
           "AMAMBAY": "Амамбай", "CANINDEYU": "Канендию", "PRESIDENTE HAYES": "Пресиденте-Аес",
           "ALTO PARAGUAY": "Альто-Парагвай", "BOQUERON": "Бокерон"}
+# Устоявшиеся русские названия городов (решение 05.10.2026: Асунсьон, Энкарнасьон, Сьюдад-дель-Эсте)
+DIS_RU = {"0000": "Асунсьон", "0701": "Энкарнасьон", "1001": "Сьюдад-дель-Эсте"}
 SMALL = {"de", "del", "la", "las", "los", "el", "y", "e", "en", "a"}
 ROMAN = re.compile(r"^(i{1,3}|iv|v|vi{0,3}|ix|x{1,3}|xi{0,3})$", re.I)
 
@@ -227,6 +229,7 @@ def main():
                "dpto": r.dpto, "zone": r.zone, "urban": None if r.urban is None else bool(r.urban),
                "lon": round(float(r.lon_), 5), "lat": round(float(r.lat_), 5),
                "area_km2": round(float(r.area_), 2),
+               "bbox": [round(float(x), 4) for x in geoms[r.code].bounds],   # для интерактивной карты (этап 3)
                "map": minimap(r)}
         if r.level == "departamento":
             rec["name_ru"] = DEP_RU.get(slugify(r.name).replace("-", " ").upper())
@@ -234,6 +237,7 @@ def main():
             rec["census"] = None if p is None else {k.replace("c_", ""): num(v) for k, v in p.items()}
             rec["counts"] = {k: get(cnt_dep, (r.code, k)) for k in ["educacion", "salud_publica", "policia"]}
         elif r.level == "distrito":
+            rec["name_ru"] = DIS_RU.get(r.code)
             rec["census"] = census(r)
             rec["law"] = getattr(r, "c_justificac", None) if isinstance(getattr(r, "c_justificac", None), str) else None
             rec["counts"] = {k: get(cnt_dis, (r.code, k)) for k in ["educacion", "salud_publica", "policia"]}

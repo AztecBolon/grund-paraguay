@@ -8,7 +8,7 @@
 
 - `data/raw/` — выгрузки источников как есть: `data/raw/<источник>/<ГГГГ-ММ-ДД>/`. Большие файлы в git не хранятся.
 - `data/build/` — нормализованные данные (единая схема, поля источника/лицензии/даты/зоны обязательны).
-- `pipeline/` — скрипты выгрузки и нормализации (этап 1).
+- `pipeline/` — скрипты выгрузки и нормализации (этап 1), тайлы и поисковые индексы карты (этап 3).
 - `site/` — публикуемый сайт: `ru/`, `es/`, `assets/`, `index.html`, `sitemap.xml`, `robots.txt`.
   `site/build-scripts/` — генератор (по образцу build.py Grund Paraguay); на хостинг не выкладывается.
 - `docs/` — решения, скриншоты проверок.
@@ -20,7 +20,19 @@ cd site/build-scripts
 python3 build_all.py        # стили + все страницы + sitemap/robots
 python3 check_links.py      # битые ссылки, якоря, файлы шрифтов из CSS
 python3 screenshots.py      # Playwright: десктоп 1280×900 и мобильный 390×844 → docs/screenshots/etap-0
+python3 devserver.py        # локальный сервер с Range (нужен для PMTiles) → http://127.0.0.1:8080/ru/karta/
+python3 test_karta.py [--valhalla http://127.0.0.1:8002]   # 30 поисковых запросов, маршруты, скриншоты карты
 ```
+
+## Карта (этап 3)
+
+- `site/tiles/paraguay.pmtiles` — векторные тайлы: `python3 pipeline/build_tiles.py` (нужны osmium-tool и
+  tippecanoe ≥ 2.17; на Windows — WSL или Docker). Для передачи файл режется на части:
+  `python pipeline/split_tiles.py split|join`.
+- `site/search/*.json` — поисковые индексы по источникам: `python3 pipeline/build_search.py`.
+- `site/assets/js/map-core.js` (стиль и слои), `karta.js` (страница карты), `terr-map.js` (виджет на страницах территорий),
+  `config.js` — адрес сервера маршрутов Valhalla (пусто — маршруты скрыты).
+- Тайлы, индексы и граф Valhalla в git не хранятся.
 
 Тексты страниц — в `pages_*.py` (RU и ES рядом). Стили — `style_base.css` (в `assets/css/style.css`
 собираются вместе с @font-face, руками не править).

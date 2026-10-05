@@ -36,6 +36,7 @@ T = {
         ("INE — «Vías Paraguay 2022»", "Названия городских улиц", "Декрет 4064/2015", "05.10.2026 (слой: 06.11.2023)"),
         ("Overture Maps — Places", "Объекты (организации), с фильтром по уровню уверенности", "CDLA-Permissive 2.0", "05.10.2026 (релиз 2026-09-23.1)"),
         ("Google Open Buildings", "Контуры зданий в Энкарнасьоне и Большом Асунсьоне, где их нет в OSM", "CC BY 4.0", None),
+        ("Valhalla (ПО с открытым кодом) на данных OpenStreetMap", "Маршруты на машине и пешком на карте", "MIT (ПО), ODbL 1.0 (данные)", "граф маршрутов собран 05.10.2026 из выгрузки OSM"),
     ],
     h_not="Что мы не используем",
     not_used=[
@@ -44,7 +45,7 @@ T = {
     ],
     h_attr="Атрибуция",
     attr=[
-        f'Данные карты © <a href="{OSM_COPYRIGHT}">участники OpenStreetMap</a> (OpenStreetMap contributors), лицензия ODbL. Производные данные OSM будут опубликованы отдельно на тех же условиях — ссылка появится здесь.',
+        f'Данные карты © <a href="{OSM_COPYRIGHT}">участники OpenStreetMap</a> (OpenStreetMap contributors), лицензия ODbL. Тайлы карты собраны из OSM, INE и Overture; слои каждого источника в тайлах раздельные. Производные данные OSM будут опубликованы отдельно на тех же условиях — ссылка появится здесь.',
         'Государственные данные Парагвая используются по Декрету 4064/2015 (ст. 38) и <a href="https://www.ine.gov.py/microdatos/license.php">лицензии INE на публичную информацию</a>: с указанием источника и даты последнего обновления. Использование не означает поддержки сайта государством. Границы INE приблизительные и не имеют юридической силы.',
         "Overture Maps — по лицензии CDLA-Permissive 2.0; Google Open Buildings — по лицензии CC BY 4.0.",
     ],
@@ -98,6 +99,7 @@ T = {
         ("INE — «Vías Paraguay 2022»", "Nombres de calles urbanas", "Decreto 4064/2015", "05/10/2026 (capa: 06/11/2023)"),
         ("Overture Maps — Places", "Lugares (organizaciones), filtrados por nivel de confianza", "CDLA-Permissive 2.0", "05/10/2026 (versión 2026-09-23.1)"),
         ("Google Open Buildings", "Contornos de edificios en Encarnación y Gran Asunción donde faltan en OSM", "CC BY 4.0", None),
+        ("Valhalla (software libre) con datos de OpenStreetMap", "Rutas en auto y a pie en el mapa", "MIT (software), ODbL 1.0 (datos)", "red de rutas generada el 05/10/2026 desde la descarga de OSM"),
     ],
     h_not="Qué no usamos",
     not_used=[
@@ -106,7 +108,7 @@ T = {
     ],
     h_attr="Atribución",
     attr=[
-        f'Datos del mapa © <a href="{OSM_COPYRIGHT}">colaboradores de OpenStreetMap</a> (OpenStreetMap contributors), licencia ODbL. Los datos derivados de OSM se publicarán por separado en las mismas condiciones; el enlace aparecerá aquí.',
+        f'Datos del mapa © <a href="{OSM_COPYRIGHT}">colaboradores de OpenStreetMap</a> (OpenStreetMap contributors), licencia ODbL. Las teselas del mapa combinan OSM, INE y Overture, con capas separadas por fuente. Los datos derivados de OSM se publicarán por separado en las mismas condiciones; el enlace aparecerá aquí.',
         'Los datos públicos del Paraguay se usan conforme al Decreto 4064/2015 (art. 38) y a la <a href="https://www.ine.gov.py/microdatos/license.php">licencia de uso de la información pública del INE</a>, citando la fuente y la fecha de la última actualización. Su uso no implica respaldo del Estado a este sitio. Los límites del INE son aproximados y no tienen alcance legal.',
         "Overture Maps, con licencia CDLA-Permissive 2.0; Google Open Buildings, con licencia CC BY 4.0.",
     ],

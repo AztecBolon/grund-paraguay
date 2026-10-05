@@ -1,0 +1,202 @@
+/* Paraguay Map — ядро карты (этап 3): стиль, слои, подписи источников.
+   Используется полной картой (karta.js) и виджетом на страницах территорий.
+   Данные: тайлы site/tiles/paraguay.pmtiles (OSM — ODbL; INE — Decreto 4064/2015; Overture — CDLA-Permissive-2.0).
+   Требует maplibre-gl.js и pmtiles.js. */
+(function () {
+  'use strict';
+
+  var RUBRICS = {
+    escuelas:      { color: '#2F6BD8', ru: 'Учёба',          es: 'Educación' },
+    salud:         { color: '#D64545', ru: 'Медицина',       es: 'Salud' },
+    farmacias:     { color: '#21966A', ru: 'Аптеки',         es: 'Farmacias' },
+    bancos:        { color: '#B07A12', ru: 'Банки',          es: 'Bancos' },
+    supermercados: { color: '#8A4FC4', ru: 'Магазины',       es: 'Supermercados' },
+    gastronomia:   { color: '#E0772B', ru: 'Еда',            es: 'Gastronomía' },
+    policia:       { color: '#1F3A93', ru: 'Полиция',        es: 'Policía' },
+    gobierno:      { color: '#3B3FA6', ru: 'Госорганы',      es: 'Gobierno' },
+    transporte:    { color: '#0E8A9A', ru: 'Транспорт',      es: 'Transporte' },
+    other:         { color: '#7A7F8C', ru: 'Другое',         es: 'Otros' }
+  };
+
+  // Источник каждого слоя объектов — показывается в карточке объекта.
+  var SOURCES = {
+    poi_ine: { label: 'INE Paraguay', license: 'Decreto 4064/2015' },
+    poi_osm: { label: '© OpenStreetMap contributors', license: 'ODbL 1.0' },
+    poi_ov:  { label: 'Overture Maps Foundation', license: 'CDLA-Permissive-2.0' },
+    calles_ine: { label: 'INE Paraguay — Vías 2022', license: 'Decreto 4064/2015' },
+    calles_osm: { label: '© OpenStreetMap contributors', license: 'ODbL 1.0' },
+    terr: { label: 'INE Paraguay — Cartografía 2022/2025', license: 'Decreto 4064/2015' }
+  };
+
+  var ATTRIB = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · INE Paraguay · Overture Maps Foundation';
+
+  var protocolAdded = false;
+  function addProtocol() {
+    if (protocolAdded) return;
+    var p = new pmtiles.Protocol();
+    maplibregl.addProtocol('pmtiles', p.tile);
+    protocolAdded = true;
+  }
+
+  function abs(base, rel) { return new URL(rel, base).href; }
+
+  var F_REG = ['Noto Sans Regular'], F_MED = ['Noto Sans Medium'];
+
+  function style(base, lang) {
+    var nameExpr = ['coalesce', ['get', 'name'], ''];
+    var roadColor = ['match', ['get', 'class'],
+      'motorway', '#F6C980', 'trunk', '#F8D59A', 'primary', '#FBE3B4', 'secondary', '#FFF3D6', '#FFFFFF'];
+    var roadW = function (k) {
+      // ширина по классу и зуму
+      return ['interpolate', ['exponential', 1.6], ['zoom'],
+        6, ['match', ['get', 'class'], 'motorway', 1.2 * k, 'trunk', 1.1 * k, 'primary', 0.8 * k, 0.3 * k],
+        12, ['match', ['get', 'class'], 'motorway', 4 * k, 'trunk', 3.6 * k, 'primary', 3.2 * k, 'secondary', 2.6 * k, 'tertiary', 2.2 * k, 'minor', 1.4 * k, 'track', 0.9 * k, 0.8 * k],
+        16, ['match', ['get', 'class'], 'motorway', 16 * k, 'trunk', 14 * k, 'primary', 13 * k, 'secondary', 12 * k, 'tertiary', 11 * k, 'minor', 9 * k, 'service', 5 * k, 'track', 3 * k, 2 * k],
+        19, ['match', ['get', 'class'], 'motorway', 40 * k, 'trunk', 36 * k, 'primary', 34 * k, 'secondary', 30 * k, 'tertiary', 28 * k, 'minor', 24 * k, 'service', 12 * k, 6 * k]];
+    };
+    var poiLayer = function (src) {
+      return {
+        id: src, type: 'symbol', source: 'py', 'source-layer': src, minzoom: 13,
+        filter: ['any', ['!=', ['get', 'rubric'], 'other'], ['>=', ['zoom'], 16]],
+        layout: {
+          'icon-image': ['concat', 'r-', ['get', 'rubric']],
+          'icon-size': ['interpolate', ['linear'], ['zoom'], 13, 0.55, 16, 0.8],
+          'icon-allow-overlap': false, 'icon-padding': 1,
+          'text-field': ['step', ['zoom'], '', 16, nameExpr],
+          'text-font': F_REG, 'text-size': 11.5, 'text-offset': [0, 0.9], 'text-anchor': 'top',
+          'text-max-width': 9, 'text-optional': true
+        },
+        paint: { 'text-color': '#3C4050', 'text-halo-color': '#fff', 'text-halo-width': 1.4 }
+      };
+    };
+    return {
+      version: 8,
+      name: 'Paraguay Map',
+      glyphs: abs(base, 'assets/glyphs/') + '{fontstack}/{range}.pbf',
+      sources: {
+        py: { type: 'vector', url: 'pmtiles://' + abs(base, 'tiles/paraguay.pmtiles'), attribution: ATTRIB },
+        sel: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
+        route: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } }
+      },
+      layers: [
+        { id: 'bg', type: 'background', paint: { 'background-color': '#F3F2EE' } },
+        { id: 'landuse', type: 'fill', source: 'py', 'source-layer': 'landuse',
+          paint: { 'fill-color': ['match', ['get', 'class'], 'park', '#D7EAC8', 'wood', '#CFE4C0', 'wetland', '#D6E8E2', 'grass', '#E4EED6',
+            'residential', '#ECEAE4', 'industrial', '#EAE5EE', 'cemetery', '#DCE8D4', 'pitch', '#CFE8C6', 'institution', '#F1E9E6', 'airport', '#E7E6EE', '#EEEDE8'] } },
+        { id: 'water', type: 'fill', source: 'py', 'source-layer': 'water', paint: { 'fill-color': '#B9D7F0' } },
+        { id: 'waterway', type: 'line', source: 'py', 'source-layer': 'waterway',
+          paint: { 'line-color': '#B9D7F0', 'line-width': ['interpolate', ['linear'], ['zoom'], 6, ['match', ['get', 'class'], 'river', 1, 0.3], 14, ['match', ['get', 'class'], 'river', 4, 1.5]] } },
+        { id: 'terr-hl', type: 'fill', source: 'py', 'source-layer': 'terr', filter: ['==', ['get', 'code'], '__none__'],
+          paint: { 'fill-color': '#3B3FA6', 'fill-opacity': 0.07 } },
+        { id: 'buildings', type: 'fill', source: 'py', 'source-layer': 'buildings', minzoom: 14,
+          paint: { 'fill-color': '#E3E0D9', 'fill-outline-color': '#D6D2CA' } },
+        { id: 'admin-bar', type: 'line', source: 'py', 'source-layer': 'admin', minzoom: 12, filter: ['==', ['get', 'level'], 'barrio_localidad'],
+          paint: { 'line-color': '#B9BBDB', 'line-width': 0.8, 'line-dasharray': [3, 2] } },
+        { id: 'road-case', type: 'line', source: 'py', 'source-layer': 'roads', minzoom: 11,
+          filter: ['match', ['get', 'class'], ['path', 'track'], false, true],
+          layout: { 'line-cap': 'round', 'line-join': 'round' },
+          paint: { 'line-color': '#D7D4CC', 'line-gap-width': roadW(1), 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 0.5, 16, 1.2] } },
+        { id: 'road-path', type: 'line', source: 'py', 'source-layer': 'roads', minzoom: 14,
+          filter: ['match', ['get', 'class'], ['path', 'track'], true, false],
+          paint: { 'line-color': '#B8B3A8', 'line-width': 1, 'line-dasharray': [2, 1.5] } },
+        { id: 'road', type: 'line', source: 'py', 'source-layer': 'roads',
+          filter: ['match', ['get', 'class'], ['path', 'track'], false, true],
+          layout: { 'line-cap': 'round', 'line-join': 'round' },
+          paint: { 'line-color': roadColor, 'line-width': roadW(1) } },
+        { id: 'rail', type: 'line', source: 'py', 'source-layer': 'rail',
+          paint: { 'line-color': '#B5B1AA', 'line-width': 1.2, 'line-dasharray': [4, 3] } },
+        { id: 'admin-dis', type: 'line', source: 'py', 'source-layer': 'admin', minzoom: 7, filter: ['==', ['get', 'level'], 'distrito'],
+          paint: { 'line-color': '#9C9FCF', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 0.6, 14, 1.4], 'line-dasharray': [4, 2] } },
+        { id: 'admin-dep', type: 'line', source: 'py', 'source-layer': 'admin', filter: ['==', ['get', 'level'], 'departamento'],
+          paint: { 'line-color': '#7E81BE', 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.8, 12, 2] } },
+        { id: 'terr-hl-line', type: 'line', source: 'py', 'source-layer': 'terr', filter: ['==', ['get', 'code'], '__none__'],
+          paint: { 'line-color': '#3B3FA6', 'line-width': 2.4 } },
+        { id: 'route-case', type: 'line', source: 'route', filter: ['==', ['geometry-type'], 'LineString'], layout: { 'line-cap': 'round', 'line-join': 'round' },
+          paint: { 'line-color': '#fff', 'line-width': 9 } },
+        { id: 'route', type: 'line', source: 'route', filter: ['==', ['geometry-type'], 'LineString'], layout: { 'line-cap': 'round', 'line-join': 'round' },
+          paint: { 'line-color': '#3B3FA6', 'line-width': 5 } },
+        { id: 'route-pt', type: 'circle', source: 'route', filter: ['==', ['geometry-type'], 'Point'],
+          paint: { 'circle-radius': 7, 'circle-color': ['match', ['get', 'end'], 'from', '#fff', '#3B3FA6'],
+            'circle-stroke-color': '#3B3FA6', 'circle-stroke-width': 3 } },
+        { id: 'water-label', type: 'symbol', source: 'py', 'source-layer': 'waterway', minzoom: 12, filter: ['has', 'name'],
+          layout: { 'symbol-placement': 'line', 'text-field': nameExpr, 'text-font': F_REG, 'text-size': 11, 'text-letter-spacing': 0.05 },
+          paint: { 'text-color': '#4C7BA8', 'text-halo-color': '#fff', 'text-halo-width': 1 } },
+        { id: 'road-label', type: 'symbol', source: 'py', 'source-layer': 'roads', minzoom: 13, filter: ['has', 'name'],
+          layout: { 'symbol-placement': 'line', 'text-field': nameExpr, 'text-font': F_REG,
+            'text-size': ['interpolate', ['linear'], ['zoom'], 13, 10, 17, 13], 'symbol-spacing': 300 },
+          paint: { 'text-color': '#4A4E5C', 'text-halo-color': '#fff', 'text-halo-width': 1.5 } },
+        { id: 'dis-label', type: 'symbol', source: 'py', 'source-layer': 'terr_label', minzoom: 8, maxzoom: 11, filter: ['==', ['get', 'level'], 'distrito'],
+          layout: { 'text-field': nameExpr, 'text-font': F_REG, 'text-size': 11, 'text-max-width': 7, 'symbol-sort-key': 10 },
+          paint: { 'text-color': '#7E81BE', 'text-halo-color': '#fff', 'text-halo-width': 1.2 } },
+        { id: 'dep-label', type: 'symbol', source: 'py', 'source-layer': 'terr_label', maxzoom: 7, filter: ['==', ['get', 'level'], 'departamento'],
+          layout: { 'text-field': nameExpr, 'text-font': F_MED, 'text-size': 11, 'text-transform': 'uppercase', 'text-letter-spacing': 0.06, 'text-max-width': 7 },
+          paint: { 'text-color': '#6D70A8', 'text-halo-color': '#fff', 'text-halo-width': 1.2 } },
+        poiLayer('poi_ov'), poiLayer('poi_osm'), poiLayer('poi_ine'),
+        { id: 'places', type: 'symbol', source: 'py', 'source-layer': 'places',
+          layout: { 'text-field': nameExpr, 'text-font': ['match', ['get', 'class'], ['city', 'town'], ['literal', F_MED], ['literal', F_REG]],
+            'text-size': ['match', ['get', 'class'], 'city', 16, 'town', 14, 'village', 12.5, 11.5],
+            'symbol-sort-key': ['match', ['get', 'class'], 'city', 0, 'town', 1, 'village', 2, 3],
+            'text-transform': ['match', ['get', 'class'], ['suburb', 'neighbourhood'], 'uppercase', 'none'],
+            'text-letter-spacing': ['match', ['get', 'class'], ['suburb', 'neighbourhood'], 0.08, 0], 'text-max-width': 8 },
+          paint: { 'text-color': ['match', ['get', 'class'], ['suburb', 'neighbourhood'], '#6D7280', '#171923'],
+            'text-halo-color': '#fff', 'text-halo-width': 1.6 } },
+        { id: 'sel-pt', type: 'circle', source: 'sel', filter: ['==', ['geometry-type'], 'Point'],
+          paint: { 'circle-radius': 9, 'circle-color': ['coalesce', ['get', 'color'], '#3B3FA6'], 'circle-stroke-color': '#fff', 'circle-stroke-width': 3 } }
+      ]
+    };
+  }
+
+  // Значки рубрик — кружок с белой обводкой, рисуются на canvas (без внешних спрайтов).
+  function addIcons(map) {
+    Object.keys(RUBRICS).forEach(function (r) {
+      var s = 2, d = 22 * s, c = document.createElement('canvas');
+      c.width = c.height = d;
+      var x = c.getContext('2d');
+      x.beginPath(); x.arc(d / 2, d / 2, d / 2 - 1.5 * s, 0, Math.PI * 2);
+      x.fillStyle = RUBRICS[r].color; x.fill();
+      x.lineWidth = 2.5 * s; x.strokeStyle = '#fff'; x.stroke();
+      x.beginPath(); x.arc(d / 2, d / 2, 2.6 * s, 0, Math.PI * 2); x.fillStyle = '#fff'; x.fill();
+      map.addImage('r-' + r, x.getImageData(0, 0, d, d), { pixelRatio: s });
+    });
+  }
+
+  function create(container, opts) {
+    addProtocol();
+    var map = new maplibregl.Map({
+      container: container,
+      style: style(opts.base, opts.lang),
+      bounds: opts.bbox || [-62.65, -27.61, -54.25, -19.29],
+      fitBoundsOptions: { padding: opts.padding || 24 },
+      maxBounds: [-66, -30, -51, -16],
+      hash: opts.hash || false,
+      attributionControl: false,
+      cooperativeGestures: !!opts.cooperative,
+      locale: opts.lang === 'ru' ? {
+        'NavigationControl.ZoomIn': 'Приблизить', 'NavigationControl.ZoomOut': 'Отдалить',
+        'NavigationControl.ResetBearing': 'Север вверху', 'GeolocateControl.FindMyLocation': 'Где я',
+        'CooperativeGesturesHandler.WindowsHelpText': 'Ctrl + колесо — масштаб карты',
+        'CooperativeGesturesHandler.MacHelpText': '⌘ + колесо — масштаб карты',
+        'CooperativeGesturesHandler.MobileHelpText': 'Двигайте карту двумя пальцами'
+      } : {
+        'NavigationControl.ZoomIn': 'Acercar', 'NavigationControl.ZoomOut': 'Alejar',
+        'NavigationControl.ResetBearing': 'Norte arriba', 'GeolocateControl.FindMyLocation': 'Mi ubicación',
+        'CooperativeGesturesHandler.WindowsHelpText': 'Ctrl + rueda para hacer zoom',
+        'CooperativeGesturesHandler.MacHelpText': '⌘ + rueda para hacer zoom',
+        'CooperativeGesturesHandler.MobileHelpText': 'Usá dos dedos para mover el mapa'
+      }
+    });
+    map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: '' }), 'bottom-right');
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), opts.navPosition || 'top-right');
+    map.on('styleimagemissing', function () {});
+    map.once('style.load', function () { addIcons(map); });
+    return map;
+  }
+
+  function highlight(map, code) {
+    var f = ['==', ['get', 'code'], code || '__none__'];
+    map.setFilter('terr-hl', f);
+    map.setFilter('terr-hl-line', f);
+  }
+
+  window.PYMap = { RUBRICS: RUBRICS, SOURCES: SOURCES, ATTRIB: ATTRIB, create: create, highlight: highlight, style: style };
+})();

@@ -1,0 +1,447 @@
+{
+ "queries": [
+  {
+   "q": "Encarnación",
+   "kind": "территория",
+   "ok": true,
+   "pos": 1,
+   "ms": 528,
+   "top": [
+    "Encarnación — Distrito · Itapúa · INE",
+    "La Encarnacion — Barrio · Asunción · INE",
+    "La Encarnacion — Barrio · San Lorenzo, Central · INE"
+   ]
+  },
+  {
+   "q": "encarnacion",
+   "kind": "территория без диакритики",
+   "ok": true,
+   "pos": 1,
+   "ms": 20,
+   "top": [
+    "Encarnación — Distrito · Itapúa · INE",
+    "La Encarnacion — Barrio · Asunción · INE",
+    "La Encarnacion — Barrio · San Lorenzo, Central · INE"
+   ]
+  },
+  {
+   "q": "Энкарнасьон",
+   "kind": "территория по-русски",
+   "ok": true,
+   "pos": 1,
+   "ms": 27,
+   "top": [
+    "Encarnación — Distrito · Itapúa · INE"
+   ]
+  },
+  {
+   "q": "Asunción",
+   "kind": "территория",
+   "ok": true,
+   "pos": 1,
+   "ms": 25,
+   "top": [
+    "Asunción — Capital · INE",
+    "La Asuncion — Barrio · Mariano Roque Alonso, Central · INE",
+    "Asuncion — Localidad · Guajayvi, San Pedro · INE"
+   ]
+  },
+  {
+   "q": "Ciudad del Este",
+   "kind": "территория",
+   "ok": true,
+   "pos": 1,
+   "ms": 18,
+   "top": [
+    "Ciudad del Este — Distrito · Alto Paraná · INE",
+    "Ciudad del Este — Barrio · San Miguel, Misiones · INE",
+    "Ciudad del Este — Calle · Villarrica · INE+OSM"
+   ]
+  },
+  {
+   "q": "Сьюдад-дель-Эсте",
+   "kind": "территория по-русски",
+   "ok": true,
+   "pos": 1,
+   "ms": 16,
+   "top": [
+    "Ciudad del Este — Distrito · Alto Paraná · INE"
+   ]
+  },
+  {
+   "q": "Итапуа",
+   "kind": "департамент по-русски",
+   "ok": true,
+   "pos": 1,
+   "ms": 17,
+   "top": [
+    "Itapúa — Departamento · INE"
+   ]
+  },
+  {
+   "q": "San Lorenzo, Central",
+   "kind": "территория с уточнением",
+   "ok": true,
+   "pos": 1,
+   "ms": 26,
+   "top": [
+    "San Lorenzo — Distrito · Central · INE",
+    "San Lorenzo — Barrio · Capiatá, Central · INE",
+    "San Lorenzo — Barrio · Quiindy, Paraguarí · INE"
+   ]
+  },
+  {
+   "q": "La Catedral, Encarnación",
+   "kind": "барио с уточнением",
+   "ok": true,
+   "pos": 1,
+   "ms": 15,
+   "top": [
+    "La Catedral — Barrio · Encarnación, Itapúa · INE",
+    "Farmacias Catedral — Farmacias · Overture Maps Foundation",
+    "Iglesia Catedral — Otros · Overture Maps Foundation"
+   ]
+  },
+  {
+   "q": "Las Mercedes, Asunción",
+   "kind": "барио",
+   "ok": true,
+   "pos": 1,
+   "ms": 17,
+   "top": [
+    "De las Mercedes — Calle · Asunción · OSM",
+    "Virgen de las Mercedes — Calle · Asunción · INE+OSM",
+    "Las Mercedes — Barrio · Asunción · INE"
+   ]
+  },
+  {
+   "q": "Villa Morra",
+   "kind": "барио",
+   "ok": true,
+   "pos": 1,
+   "ms": 22,
+   "top": [
+    "Villa Morra — Barrio · Asunción · INE",
+    "Villa Morra School — Educación · INE Paraguay · Overture Maps Foundation",
+    "Villa Morra School — Educación · INE Paraguay"
+   ]
+  },
+  {
+   "q": "Hohenau",
+   "kind": "территория",
+   "ok": true,
+   "pos": 1,
+   "ms": 17,
+   "top": [
+    "Hohenau — Distrito · Itapúa · INE",
+    "Hohenau — Localidad · Tte. 1° Manuel Irala Fernández, Presidente Hayes · INE",
+    "Hohenau 3 — Localidad · Hohenau, Itapúa · INE"
+   ]
+  },
+  {
+   "q": "Cambyretá",
+   "kind": "территория",
+   "ok": true,
+   "pos": 1,
+   "ms": 15,
+   "top": [
+    "Cambyretá — Distrito · Itapúa · INE",
+    "Cambyreta — Localidad · San Cosme y Damián, Itapúa · INE",
+    "Cambyreta Centro — Barrio · Cambyretá, Itapúa · INE"
+   ]
+  },
+  {
+   "q": "Mcal. Estigarribia, Encarnación",
+   "kind": "улица, сокращение",
+   "ok": true,
+   "pos": 3,
+   "ms": 15,
+   "top": [
+    "Av.Mcal.Estigarribia — Otros · Overture Maps Foundation",
+    "Mariscal Jose Felix Estigarribia — Educación · INE Paraguay · © OpenStreetMap contributors",
+    "Mcal Jose Felix Estigarribia — Calle · Encarnación · INE+OSM"
+   ]
+  },
+  {
+   "q": "Mariscal Estigarribia",
+   "kind": "улица",
+   "ok": true,
+   "pos": 1,
+   "ms": 17,
+   "top": [
+    "Mcal. Estigarribia — Calle · Asunción · INE",
+    "Mariscal Estigarribia — Calle · Concepción · INE+OSM",
+    "Mariscal Estigarribia — Calle · San Pedro del Ycuamandyyú · INE+OSM"
+   ]
+  },
+  {
+   "q": "Avda. Mariscal López, Asunción",
+   "kind": "улица",
+   "ok": true,
+   "pos": 1,
+   "ms": 17,
+   "top": [
+    "Avenida Mariscal López — Calle · Asunción · OSM",
+    "D027 - Avda. Mariscal Lopez — Calle · Asunción · INE",
+    "Py03 - Avda. Mariscal Lopez — Calle · Asunción · INE"
+   ]
+  },
+  {
+   "q": "Costanera, Encarnación",
+   "kind": "улица",
+   "ok": true,
+   "pos": 1,
+   "ms": 15,
+   "top": [
+    "Costanera 3 — Calle · Encarnación · INE",
+    "Avda Costanera Rca del Paraguay — Calle · Encarnación · INE",
+    "Avda Costanera Republica del Paraguay — Calle · Encarnación · INE+OSM"
+   ]
+  },
+  {
+   "q": "Carlos Antonio López, Encarnación",
+   "kind": "улица",
+   "ok": true,
+   "pos": 1,
+   "ms": 21,
+   "top": [
+    "Carlos Antonio Lopez — Calle · Encarnación · INE+OSM",
+    "Carlos Antonio Lopez — Barrio · Encarnación, Itapúa · INE",
+    "Colonia Carlos Antonio Lopez — Educación · INE Paraguay"
+   ]
+  },
+  {
+   "q": "Mcal Estigarribia y 25 de Mayo, Encarnación",
+   "kind": "перекрёсток",
+   "ok": true,
+   "pos": 1,
+   "ms": 34,
+   "top": [
+    "Mcal Jose Felix Estigarribia y 25 de Mayo — Cruce · Encarnación"
+   ]
+  },
+  {
+   "q": "25 de Mayo y Estigarribia, Encarnación",
+   "kind": "перекрёсток, обратный порядок",
+   "ok": true,
+   "pos": 1,
+   "ms": 25,
+   "top": [
+    "25 de Mayo y Mcal Jose Felix Estigarribia — Cruce · Encarnación"
+   ]
+  },
+  {
+   "q": "Curupayty esq. Estigarribia, Encarnación",
+   "kind": "перекрёсток через esq.",
+   "ok": true,
+   "pos": 1,
+   "ms": 23,
+   "top": [
+    "Curupayty y Mcal Jose Felix Estigarribia — Cruce · Encarnación"
+   ]
+  },
+  {
+   "q": "España y Brasil, Asunción",
+   "kind": "перекрёсток",
+   "ok": true,
+   "pos": 1,
+   "ms": 60,
+   "top": [
+    "D025 - Avda. España y Avda Brasilia — Cruce · Asunción",
+    "D025 - Avda. España y Avenida Brasilia — Cruce · Asunción",
+    "Avenida España y Py03 - Brasil — Cruce · Asunción"
+   ]
+  },
+  {
+   "q": "Universidad Nacional de Itapúa",
+   "kind": "объект",
+   "ok": true,
+   "pos": 1,
+   "ms": 22,
+   "top": [
+    "Universidad Nacional de Itapua — Educación · © OpenStreetMap contributors · Overture Maps Foundation",
+    "Universidad Nacional de Itapúa — Educación · © OpenStreetMap contributors · Overture Maps Foundation",
+    "Universidad Nacional de Itapua. — Otros · Overture Maps Foundation"
+   ]
+  },
+  {
+   "q": "Superseis",
+   "kind": "объект",
+   "ok": true,
+   "pos": 1,
+   "ms": 17,
+   "top": [
+    "Superseis — Supermercados · © OpenStreetMap contributors · Overture Maps Foundation",
+    "Superseis — Supermercados · © OpenStreetMap contributors",
+    "Superseis — Supermercados · © OpenStreetMap contributors · Overture Maps Foundation"
+   ]
+  },
+  {
+   "q": "Terminal de Ómnibus, Encarnación",
+   "kind": "объект с уточнением",
+   "ok": true,
+   "pos": 1,
+   "ms": 16,
+   "top": [
+    "Terminal de Ómnibus de Encarnación — Transporte · © OpenStreetMap contributors"
+   ]
+  },
+  {
+   "q": "Hospital Regional, Encarnación",
+   "kind": "объект",
+   "ok": true,
+   "pos": 1,
+   "ms": 13,
+   "top": [
+    "Hospital Regional — Salud · © OpenStreetMap contributors · Overture Maps Foundation"
+   ]
+  },
+  {
+   "q": "Banco Nacional de Fomento, Encarnación",
+   "kind": "объект",
+   "ok": true,
+   "pos": 1,
+   "ms": 18,
+   "top": [
+    "Banco Nacional de Fomento — Bancos · © OpenStreetMap contributors"
+   ]
+  },
+  {
+   "q": "farmacia, Encarnación",
+   "kind": "объект по слову",
+   "ok": true,
+   "pos": 1,
+   "ms": 15,
+   "top": [
+    "Farmacia Leticia — Farmacias · © OpenStreetMap contributors",
+    "Farmacia América — Farmacias · © OpenStreetMap contributors",
+    "Farmacia Cambyreta — Farmacias · Overture Maps Foundation"
+   ]
+  },
+  {
+   "q": "Shopping del Sol",
+   "kind": "объект",
+   "ok": true,
+   "pos": 1,
+   "ms": 15,
+   "top": [
+    "Shopping del Sol — Otros · © OpenStreetMap contributors · Overture Maps Foundation",
+    "Shopping del Sol — Otros · Overture Maps Foundation",
+    "Fuschia Shopping del Sol — Otros · Overture Maps Foundation"
+   ]
+  },
+  {
+   "q": "Aeropuerto Silvio Pettirossi",
+   "kind": "объект",
+   "ok": true,
+   "pos": 1,
+   "ms": 10,
+   "top": [
+    "Aeropuerto Internacional Silvio Pettirossi — Otros · © OpenStreetMap contributors · Overture Maps Foundation",
+    "Aeropuerto Internacional Silvio Pettirossi — Otros · Overture Maps Foundation",
+    "Aeropuerto Internacional Silvio Pettirossi — Otros · Overture Maps Foundation"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "name": "Энкарнасьон: центр → Costanera",
+   "mode": "auto",
+   "expect_km": [
+    1,
+    5
+   ],
+   "r": {
+    "km": 2.172,
+    "time": 206.249,
+    "steps": 7,
+    "first": "Двигайтесь на север по Mariscal José Félix Estigarribia."
+   },
+   "err": null,
+   "ok": true
+  },
+  {
+   "name": "Энкарнасьон: центр → Costanera пешком",
+   "mode": "pedestrian",
+   "expect_km": [
+    1,
+    4
+   ],
+   "r": {
+    "km": 1.551,
+    "time": 1114.071,
+    "steps": 14,
+    "first": "Идите север по Mariscal José Félix Estigarribia."
+   },
+   "err": null,
+   "ok": true
+  },
+  {
+   "name": "Асунсьон: центр → Villa Morra",
+   "mode": "auto",
+   "expect_km": [
+    6,
+    15
+   ],
+   "r": {
+    "km": 7.764,
+    "time": 569.814,
+    "steps": 12,
+    "first": "Двигайтесь на юго-запад по Juan Bautista Alberdi."
+   },
+   "err": null,
+   "ok": true
+  },
+  {
+   "name": "Асунсьон: центр → Villa Morra пешком",
+   "mode": "pedestrian",
+   "expect_km": [
+    6,
+    12
+   ],
+   "r": {
+    "km": 7.178,
+    "time": 5088.135,
+    "steps": 8,
+    "first": "Идите северо-восток по Juan Bautista Alberdi."
+   },
+   "err": null,
+   "ok": true
+  },
+  {
+   "name": "Энкарнасьон → Асунсьон",
+   "mode": "auto",
+   "expect_km": [
+    330,
+    420
+   ],
+   "r": {
+    "km": 366.683,
+    "time": 18371.054,
+    "steps": 35,
+    "first": "Двигайтесь на север по Mariscal José Félix Estigarribia."
+   },
+   "err": null,
+   "ok": true
+  },
+  {
+   "name": "Сьюдад-дель-Эсте → Энкарнасьон",
+   "mode": "auto",
+   "expect_km": [
+    250,
+    330
+   ],
+   "r": {
+    "km": 280.738,
+    "time": 12324.437,
+    "steps": 34,
+    "first": "Двигайтесь на север по Abay."
+   },
+   "err": null,
+   "ok": true
+  }
+ ],
+ "pass": "30/30",
+ "page_errors": [],
+ "mobile_overflow": false
+}

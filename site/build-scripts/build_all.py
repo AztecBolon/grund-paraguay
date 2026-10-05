@@ -35,9 +35,10 @@ if __name__ == "__main__":
     clean()
     build_css()
     build_favicon()
-    import pages_home, pages_o_dannykh, pages_territorios, pages_root
+    import pages_home, pages_o_dannykh, pages_territorios, pages_karta, pages_root
     pages_home.build()
     pages_o_dannykh.build()
     pages_territorios.build()
+    pages_karta.build()
     pages_root.build()
     print(f"done: {len(build.PAGES_BUILT)} языковых страниц, indexing={'on' if build.INDEXING else 'off'}")

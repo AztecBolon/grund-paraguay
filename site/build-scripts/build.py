@@ -31,11 +31,12 @@ SLUGS = {
     "home":      {"ru": "index.html",    "es": "index.html"},
     "o-dannykh": {"ru": "o-dannykh.html", "es": "sobre-los-datos.html"},
     "territorii": {"ru": "territorios/index.html", "es": "territorios/index.html"},
+    "karta":     {"ru": "karta/index.html", "es": "mapa/index.html"},
 }
 
 # Пункты меню видны, только когда раздел опубликован (решение этапа 0, п.7).
 # Полный порядок: home, territorii, obekty, karta, immigrantam, o-dannykh.
-NAV_ORDER = ["home", "territorii", "o-dannykh"]
+NAV_ORDER = ["home", "territorii", "karta", "o-dannykh"]
 
 NAV_LABELS = {
     "ru": {"home": "Главная", "territorii": "Территории", "obekty": "Улицы и объекты",
@@ -76,6 +77,7 @@ ICONS = {
     "bus":         _svg('<rect x="5" y="3.5" width="14" height="14" rx="2.5"/><path d="M5 11h14M8 20v-2.5M16 20v-2.5"/><circle cx="8.5" cy="14.3" r=".6"/><circle cx="15.5" cy="14.3" r=".6"/>'),
     "ferry":       _svg('<path d="M3 18c1.5 1 3 1 4.5 0s3-1 4.5 0 3 1 4.5 0 3-1 4.5 0"/><path d="M5 15 4 11h16l-1 4"/><path d="M8 11V7h8v4M12 7V4"/>'),
     "warn":        _svg('<path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17.5h.01"/>'),
+    "search":      _svg('<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3"/>'),
     "info":        _svg('<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 8v.01"/>'),
     "partial":     _svg('<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none" opacity=".35"/>'),
 }
@@ -191,9 +193,11 @@ def footer(lang, up=""):
   </div>
   <div class="footer-bottom">© 2026 {SITE_NAME} · <a href="{up}{href_to('o-dannykh', lang)}#atribucion">© OpenStreetMap contributors</a> · INE Paraguay</div>
 </footer>
-<script>
-(function(){{var b=document.querySelector('.nav-toggle'),n=document.getElementById('mainnav');
-if(!b||!n)return;b.addEventListener('click',function(){{var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);}});}})();
+''' + NAV_SCRIPT
+
+NAV_SCRIPT = '''<script>
+(function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('mainnav');
+if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});})();
 </script>'''
 
 def breadcrumbs(pairs):
@@ -216,7 +220,7 @@ def register(page_id, slugs):
 def page_url(page_id, lang):
     return f"{DOMAIN}/{lang}/{pretty(slug(page_id, lang))}"
 
-def page(page_id, lang, title, description, body_html, extra_schema=None, body_class="", nav_active=None, quiet=False):
+def page(page_id, lang, title, description, body_html, extra_schema=None, body_class="", nav_active=None, quiet=False, head_extra="", with_footer=True):
     s = slug(page_id, lang)
     fname = f"{lang}/{s}"
     up = "../" * s.count("/")
@@ -245,14 +249,14 @@ def page(page_id, lang, title, description, body_html, extra_schema=None, body_c
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{'ru_RU' if lang == 'ru' else 'es_PY'}">
 <link rel="stylesheet" href="{up}../assets/css/style.css">
-{schema_tags}
+{head_extra.replace("{up}", up)}{schema_tags}
 </head>
 <body class="{body_class}">
 {header(lang, nav_active or page_id, up, page_id)}
 <main id="main">
 {body_html}
 </main>
-{footer(lang, up)}
+{footer(lang, up) if with_footer else NAV_SCRIPT}
 </body>
 </html>'''
     out = os.path.join(ROOT, fname)

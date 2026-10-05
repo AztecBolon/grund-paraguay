@@ -19,3 +19,8 @@ __pycache__/
 /site/sitemap.xml
 /site/robots.txt
 /site/_dev/
+
+# карта (этап 3): тайлы и поисковые индексы собираются пайплайном (build_tiles.py, build_search.py)
+/site/tiles/*.pmtiles
+/site/tiles/parts/
+/site/search/
