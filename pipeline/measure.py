@@ -27,6 +27,18 @@ RUBRICS_OSM = {
 }
 RUBRICS_INE = {"escuelas": "educacion", "salud": "salud_publica", "policia": "policia", "gobierno": "municipalidad"}
 ZONES = ["A", "B", "C", "D", "E", "F"]
+OV_RUBRICS = {  # Overture taxonomy.primary (релиз 2026-09-23.1)
+    "escuelas": lambda c, b: c.isin(["school", "elementary_school", "high_school", "preschool", "public_school", "private_school", "middle_school", "college_university"]),
+    "salud": lambda c, b: c.isin(["hospital", "doctors_office", "dental_clinic", "medical_center", "health_care", "pediatric_clinic", "clinic"]) | b.eq("hospital"),
+    "farmacias": lambda c, b: c.isin(["pharmacy"]),
+    "bancos": lambda c, b: c.isin(["bank", "bank_or_credit_union"]),
+    "cajeros": lambda c, b: c.isin(["atm"]),
+    "supermercados": lambda c, b: c.isin(["grocery_store", "supermarket", "convenience_store"]),
+    "gastronomia": lambda c, b: b.isin(["restaurant", "casual_eatery", "cafe", "coffee_shop"]) | c.isin(["restaurant", "cafe", "coffee_shop", "fast_food_restaurant"]),
+    "policia": lambda c, b: c.isin(["police_station"]),
+    "gobierno": lambda c, b: c.isin(["government_office", "town_hall"]),
+    "paradas_bus": lambda c, b: c.isin(["bus_station", "bus_stop"]),
+}
 
 def norm(s):
     if not isinstance(s, str):
@@ -137,8 +149,31 @@ def main():
 
     if ov is not None:
         res["overture_by_zone"] = ov.zone.value_counts().to_dict()
-        if "confidence" in ov:
-            res["overture_conf_gt_0_7_by_zone"] = ov[ov.confidence > 0.7].zone.value_counts().to_dict()
+        res["overture_by_zone_conf"] = {str(t): ov[ov.confidence > t].zone.value_counts().to_dict() for t in (0.5, 0.7, 0.9)}
+        orow = []
+        for rub, f in OV_RUBRICS.items():
+            m = f(ov.category.fillna(""), ov.basic_category.fillna(""))
+            for z in ZONES:
+                orow.append({"rubric": rub, "zone": z, "overture_all": int((m & (ov.zone == z)).sum()),
+                             "overture_conf_0_5": int((m & (ov.zone == z) & (ov.confidence > 0.5)).sum()),
+                             "overture_conf_0_7": int((m & (ov.zone == z) & (ov.confidence > 0.7)).sum())})
+        ot = pd.DataFrame(orow)
+        t2 = t.merge(ot, on=["rubric", "zone"], how="left")
+        t2.to_csv(os.path.join(OUT, "objects_by_rubric_zone.csv"), index=False)
+        res["overture_rubric_zone_conf_0_5"] = ot.pivot_table(index="rubric", columns="zone", values="overture_conf_0_5").astype(int).to_dict()
+        # калибровка порога: доля мест Overture, подтверждённых OSM (≤100 м, та же рубрика, название ≥70), по корзинам confidence
+        o3857v = ov.to_crs(3857)
+        cal = {}
+        for rub in ["farmacias", "bancos", "escuelas", "gastronomia", "supermercados"]:
+            a = o3857v[OV_RUBRICS[rub](o3857v.category.fillna(""), o3857v.basic_category.fillna("")) & (o3857v.zone != "outside")].copy()
+            b = o3857[RUBRICS_OSM[rub](o3857) & (o3857.zone != "outside")].copy()
+            a["n"] = a.name.map(norm); b["n"] = b.name.map(norm)
+            j = gpd.sjoin_nearest(a[["n", "confidence", "geometry"]], b[["n", "geometry"]].rename(columns={"n": "n_osm"}), how="left", max_distance=100, distance_col="dist")
+            j = j[~j.index.duplicated()]
+            j["ok"] = [bool(isinstance(y, str) and x and y and fuzz.token_set_ratio(x, y) >= 70) for x, y in zip(j.n, j.n_osm)]
+            j["bucket"] = pd.cut(j.confidence, [0, 0.3, 0.5, 0.7, 0.9, 1.0], include_lowest=True).astype(str)
+            cal[rub] = {k: {"n": int(len(v)), "confirmed_by_osm": round(float(v.ok.mean()), 3)} for k, v in j.groupby("bucket")}
+        res["overture_confidence_calibration"] = cal
 
     json.dump(res, open(os.path.join(OUT, "measure.json"), "w"), ensure_ascii=False, indent=1, default=lambda x: int(x) if hasattr(x, "__int__") else str(x))
     print(json.dumps(res, ensure_ascii=False, indent=1, default=str)[:6000])

@@ -15,12 +15,15 @@ def main():
     src = files[-1]; d = os.path.dirname(src)
     man = json.load(open(os.path.join(d, "manifest.json"))) if os.path.exists(os.path.join(d, "manifest.json")) else {}
     out = os.path.join(ROOT, "data", "build", "overture"); os.makedirs(out, exist_ok=True)
-    con = duckdb.connect(); con.execute("INSTALL spatial; LOAD spatial;")
+    con = duckdb.connect()  # без расширения spatial: координаты точки = центр bbox
     cols = [r[0] for r in con.execute(f"DESCRIBE SELECT * FROM read_parquet('{src}')").fetchall()]
-    cat = "categories.primary" if "categories" in cols else ("basic_category" if "basic_category" in cols else "NULL")
+    cat = "taxonomy.primary" if "taxonomy" in cols else ("categories.primary" if "categories" in cols else "NULL")
+    basic = "basic_category" if "basic_category" in cols else "NULL"
+    status = "operating_status" if "operating_status" in cols else "NULL"
     con.execute(f"""
-      COPY (SELECT id AS overture_id, names.primary AS name, {cat} AS category, confidence,
-                   ST_X(geometry) AS lon, ST_Y(geometry) AS lat,
+      COPY (SELECT id AS overture_id, names.primary AS name, {cat} AS category, {basic} AS basic_category, {status} AS operating_status, confidence,
+                   array_to_string(list_distinct(list_transform(sources, x -> x.dataset)), ';') AS datasets,
+                   (bbox.xmin + bbox.xmax) / 2 AS lon, (bbox.ymin + bbox.ymax) / 2 AS lat,
                    'Overture Maps — Places {man.get("release","")}' AS source, 'CDLA-Permissive-2.0' AS license,
                    '{man.get("release","")}' AS source_date, '{os.path.basename(d)}' AS fetched_at
             FROM read_parquet('{src}')) TO '{out}/overture_places_raw.parquet' (FORMAT PARQUET)""")

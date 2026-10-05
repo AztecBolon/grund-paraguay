@@ -1,0 +1,20 @@
+{
+ "source": "Overture Maps Foundation — Places",
+ "release": "2026-09-23.1",
+ "url": "s3://overturemaps-us-west-2/release/2026-09-23.1/theme=places/type=place/*",
+ "license": "CDLA-Permissive-2.0",
+ "fetched_at": "2026-10-05",
+ "bbox": {
+  "xmin": -62.65,
+  "xmax": -54.25,
+  "ymin": -27.61,
+  "ymax": -19.28
+ },
+ "records": 248785,
+ "files": {
+  "places_py.parquet": {
+   "bytes": 42226211,
+   "sha256": "8b8c418560da03d5f140a0d93b28553c90e83e81b7cffd3caf9220a20f6a794b"
+  }
+ }
+}

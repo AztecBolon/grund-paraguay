@@ -376,5 +376,229 @@
     "F": 30
    }
   }
+ },
+ "overture_by_zone": {
+  "outside": 136238,
+  "A": 63169,
+  "D": 22554,
+  "C": 14204,
+  "B": 6852,
+  "E": 4183,
+  "F": 1585
+ },
+ "overture_by_zone_conf": {
+  "0.5": {
+   "outside": 97112,
+   "A": 39901,
+   "D": 15660,
+   "C": 9336,
+   "B": 4688,
+   "E": 3241,
+   "F": 1187
+  },
+  "0.7": {
+   "outside": 62510,
+   "A": 19845,
+   "D": 7278,
+   "C": 4681,
+   "B": 2206,
+   "E": 1519,
+   "F": 635
+  },
+  "0.9": {
+   "outside": 27918,
+   "A": 5546,
+   "D": 1729,
+   "C": 1315,
+   "B": 571,
+   "E": 257,
+   "F": 127
+  }
+ },
+ "overture_rubric_zone_conf_0_5": {
+  "A": {
+   "bancos": 161,
+   "cajeros": 7,
+   "escuelas": 1427,
+   "farmacias": 254,
+   "gastronomia": 3609,
+   "gobierno": 450,
+   "paradas_bus": 39,
+   "policia": 95,
+   "salud": 1732,
+   "supermercados": 825
+  },
+  "B": {
+   "bancos": 17,
+   "cajeros": 1,
+   "escuelas": 204,
+   "farmacias": 67,
+   "gastronomia": 388,
+   "gobierno": 71,
+   "paradas_bus": 4,
+   "policia": 10,
+   "salud": 203,
+   "supermercados": 125
+  },
+  "C": {
+   "bancos": 34,
+   "cajeros": 3,
+   "escuelas": 342,
+   "farmacias": 105,
+   "gastronomia": 797,
+   "gobierno": 71,
+   "paradas_bus": 14,
+   "policia": 17,
+   "salud": 444,
+   "supermercados": 192
+  },
+  "D": {
+   "bancos": 86,
+   "cajeros": 3,
+   "escuelas": 789,
+   "farmacias": 245,
+   "gastronomia": 1382,
+   "gobierno": 283,
+   "paradas_bus": 30,
+   "policia": 48,
+   "salud": 761,
+   "supermercados": 425
+  },
+  "E": {
+   "bancos": 1,
+   "cajeros": 0,
+   "escuelas": 205,
+   "farmacias": 19,
+   "gastronomia": 139,
+   "gobierno": 31,
+   "paradas_bus": 2,
+   "policia": 2,
+   "salud": 86,
+   "supermercados": 75
+  },
+  "F": {
+   "bancos": 8,
+   "cajeros": 1,
+   "escuelas": 41,
+   "farmacias": 18,
+   "gastronomia": 88,
+   "gobierno": 32,
+   "paradas_bus": 1,
+   "policia": 5,
+   "salud": 45,
+   "supermercados": 40
+  }
+ },
+ "overture_confidence_calibration": {
+  "farmacias": {
+   "(-0.001, 0.3]": {
+    "n": 52,
+    "confirmed_by_osm": 0.038
+   },
+   "(0.3, 0.5]": {
+    "n": 127,
+    "confirmed_by_osm": 0.094
+   },
+   "(0.5, 0.7]": {
+    "n": 370,
+    "confirmed_by_osm": 0.195
+   },
+   "(0.7, 0.9]": {
+    "n": 249,
+    "confirmed_by_osm": 0.213
+   },
+   "(0.9, 1.0]": {
+    "n": 89,
+    "confirmed_by_osm": 0.202
+   }
+  },
+  "bancos": {
+   "(-0.001, 0.3]": {
+    "n": 4,
+    "confirmed_by_osm": 0.0
+   },
+   "(0.3, 0.5]": {
+    "n": 48,
+    "confirmed_by_osm": 0.042
+   },
+   "(0.5, 0.7]": {
+    "n": 138,
+    "confirmed_by_osm": 0.254
+   },
+   "(0.7, 0.9]": {
+    "n": 142,
+    "confirmed_by_osm": 0.437
+   },
+   "(0.9, 1.0]": {
+    "n": 27,
+    "confirmed_by_osm": 0.556
+   }
+  },
+  "escuelas": {
+   "(-0.001, 0.3]": {
+    "n": 95,
+    "confirmed_by_osm": 0.105
+   },
+   "(0.3, 0.5]": {
+    "n": 207,
+    "confirmed_by_osm": 0.101
+   },
+   "(0.5, 0.7]": {
+    "n": 1120,
+    "confirmed_by_osm": 0.114
+   },
+   "(0.7, 0.9]": {
+    "n": 1278,
+    "confirmed_by_osm": 0.17
+   },
+   "(0.9, 1.0]": {
+    "n": 610,
+    "confirmed_by_osm": 0.3
+   }
+  },
+  "gastronomia": {
+   "(-0.001, 0.3]": {
+    "n": 959,
+    "confirmed_by_osm": 0.01
+   },
+   "(0.3, 0.5]": {
+    "n": 2518,
+    "confirmed_by_osm": 0.022
+   },
+   "(0.5, 0.7]": {
+    "n": 3179,
+    "confirmed_by_osm": 0.027
+   },
+   "(0.7, 0.9]": {
+    "n": 2220,
+    "confirmed_by_osm": 0.082
+   },
+   "(0.9, 1.0]": {
+    "n": 1004,
+    "confirmed_by_osm": 0.274
+   }
+  },
+  "supermercados": {
+   "(-0.001, 0.3]": {
+    "n": 285,
+    "confirmed_by_osm": 0.011
+   },
+   "(0.3, 0.5]": {
+    "n": 436,
+    "confirmed_by_osm": 0.039
+   },
+   "(0.5, 0.7]": {
+    "n": 940,
+    "confirmed_by_osm": 0.027
+   },
+   "(0.7, 0.9]": {
+    "n": 549,
+    "confirmed_by_osm": 0.18
+   },
+   "(0.9, 1.0]": {
+    "n": 193,
+    "confirmed_by_osm": 0.326
+   }
+  }
  }
 }
