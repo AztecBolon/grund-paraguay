@@ -7,7 +7,7 @@
 шапка, подвал, page()) здесь, каждая группа страниц — свой pages_*.py, выход —
 на уровень выше build-scripts/ (корень site/). Отличия от Grund:
   - есть общий раннер build_all.py (одна команда сборки);
-  - флаг INDEXING: пока сервис не запущен, все страницы noindex,follow;
+  - флаг INDEXING: False ставит всем страницам noindex,follow (сейчас True);
   - шрифты самохостятся (assets/fonts), без Google Fonts — см. FONT_FACES ниже.
 """
 import os, json
@@ -21,7 +21,7 @@ WORD_A, WORD_B = "Paraguay", "Map"     # вордмарк: WORD_B — акцен
 DOMAIN = "https://map.grundparaguay.com"
 LANGS = ["ru", "es"]
 DEFAULT_LANG = "es"   # x-default и запасной язык корневого редиректа — на согласование
-INDEXING = False      # True — только после запуска (этап 2); до этого все страницы noindex
+INDEXING = True       # False — все страницы noindex,follow (решение 05.10.2026: не закрываем, сайт пока не публикуется)
 BUILD_DATE = "2026-10-05"
 
 # ------------------------------------------------------------------ slugs ----

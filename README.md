@@ -27,7 +27,7 @@ python3 screenshots.py      # Playwright: десктоп 1280×900 и мобил
 
 ## Важные флаги (`build.py`)
 
-- `INDEXING = False` — до запуска все страницы `noindex,follow`.
+- `INDEXING = True` — страницы открыты для индексации (сайт пока не публикуется, временно не закрываем). `False` ставит всем `noindex,follow`.
 - `SITE_NAME`, `WORD_A/WORD_B` — рабочее имя «Paraguay Map», решение по имени и знаку открыто.
 - `DEFAULT_LANG = "es"` — x-default и язык по умолчанию корневого редиректа (на согласование).
 - `NAV_ORDER` — пункт меню добавляется только после публикации раздела.
