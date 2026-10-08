@@ -1,0 +1,36 @@
+{
+  "_about": "Наследие Асунсьона (этап 5). Собрано вручную 08.10.2026. У каждого объекта — источник статуса. Точки: из OpenStreetMap (osm) или приблизительно по перекрёстку из адреса в документе SNC (approx). Без точки — если место однозначно не установлено.",
+  "sources": {
+    "snc2014": {"title": "Secretaría Nacional de Cultura — «El patrimonio arquitectónico del Centro Histórico de Asunción»", "date": "2014-05-21", "url": "https://cultura.gov.py/2014/05/el-patrimonio-arquitectonico-del-centro-historico-de-asuncion/"},
+    "snc_decl": {"title": "Secretaría Nacional de Cultura — Declaraciones de Bienes Patrimoniales Culturales", "url": "https://cultura.gov.py/category/declaraciones-de-bienes-patrimoniales/"}
+  },
+  "items": [
+    {"id": "casa-de-la-independencia", "name": "Casa de la Independencia", "group": "centro", "status": ["snc2014"], "osm": "node/4379937704", "wikidata": "Q3300187", "lon": -57.63636, "lat": -25.28053, "loc": "osm"},
+    {"id": "palacio-de-lopez", "name": "Palacio de López", "group": "centro", "status": ["snc2014"], "osm": "way/957263953", "wikidata": "Q3298842", "lon": -57.63717, "lat": -25.27734, "loc": "osm"},
+    {"id": "panteon-nacional-de-los-heroes", "name": "Oratorio Nuestra Señora de la Asunción y Panteón Nacional de los Héroes", "group": "centro", "status": ["snc2014", "decl"], "decl": {"date": "2019-08-12", "url": "https://cultura.gov.py/2019/08/oratorio-nuestra-senora-de-la-asuncion-y-panteon-nacional-de-los-heroes/"}, "osm": "way/277917838", "wikidata": "Q3500546", "lon": -57.63509, "lat": -25.28227, "loc": "osm"},
+    {"id": "catedral-metropolitana", "name": "Catedral Metropolitana de Asunción", "group": "centro", "status": ["snc2014"], "osm": "way/164810076", "wikidata": "Q847164", "lon": -57.63236, "lat": -25.28165, "loc": "osm"},
+    {"id": "cabildo", "name": "Cabildo de Asunción", "group": "centro", "status": ["snc2014"], "osm": "way/164810570", "wikidata": "Q532157", "lon": -57.63359, "lat": -25.27975, "loc": "osm"},
+    {"id": "estacion-central-del-ferrocarril", "name": "Estación Central del Ferrocarril (Museo Histórico Ferroviario)", "group": "centro", "status": ["snc2014"], "osm": "way/23175163", "lon": -57.62982, "lat": -25.28356, "loc": "osm"},
+    {"id": "manzana-de-la-rivera", "name": "Manzana de la Rivera (Casa Viola)", "group": "centro", "status": ["snc2014"], "osm": "way/1426980075", "lon": -57.63785, "lat": -25.27813, "loc": "osm"},
+    {"id": "palacio-de-benigno-lopez", "name": "Palacio de Benigno López (Ministerio de Relaciones Exteriores)", "group": "centro", "status": ["snc2014"], "osm": "way/351543630", "lon": -57.63668, "lat": -25.28141, "loc": "osm"},
+    {"id": "barrio-san-geronimo", "name": "Barrio San Gerónimo (Loma San Jerónimo)", "group": "centro", "status": ["snc2014"], "osm": "node/5154380865", "lon": -57.64588, "lat": -25.27721, "loc": "osm"},
+    {"id": "puerto-de-asuncion", "name": "Puerto de Asunción", "group": "centro", "status": ["snc2014"], "osm": "node/13588737353", "lon": -57.6457, "lat": -25.27402, "loc": "osm"},
+    {"id": "palacio-alegre", "name": "Palacio Alegre (Ministerio de Hacienda)", "group": "centro", "status": ["snc2014"], "loc": null},
+    {"id": "vicepresidencia", "name": "Edificio de la Vicepresidencia de la República", "group": "centro", "status": ["snc2014"], "loc": null},
+
+    {"id": "casa-serafina-davalos", "name": "Casa Serafina Dávalos", "group": "decl", "status": ["decl"], "decl": {"date": "2021-03-17", "url": "https://cultura.gov.py/2021/03/casa-serafina-davalos-inmueble-identificado-como-finca-matriz-no-3-335-con-cuenta-corriente-catastral-no-12-102-36-ubicado-sobre-la-calle-luis-alberto-de-herrera-no-892-entre-tacuary-y-estados-uni/"}, "addr": "Luis Alberto de Herrera N° 892, entre Tacuary y Estados Unidos", "lon": -57.62902, "lat": -25.28906, "loc": "approx"},
+    {"id": "independencia-nacional-837", "name": "Inmueble Independencia Nacional N° 837", "group": "decl", "status": ["decl"], "decl": {"date": "2019-08-28", "url": "https://cultura.gov.py/2019/08/inmueble-con-cta-cte-catastral-no-11-0073-16-ubicado-sobre-la-calle-independencia-nacional-no-837-casi-fulgencio-r-moreno-de-la-ciudad-de-asuncion/"}, "addr": "Independencia Nacional N° 837 casi Fulgencio R. Moreno (Cta. Cte. Ctral. 11-0073-16)", "lon": -57.63626, "lat": -25.28637, "loc": "approx"},
+    {"id": "mariscal-lopez-1750", "name": "Inmueble Mariscal López N° 1750", "group": "decl", "status": ["decl"], "decl": {"date": "2019-10-11", "url": "https://cultura.gov.py/2019/10/inmueble-con-cta-cte-catastral-no-12-0396-11-ubicado-sobre-la-calle-mariscal-lopez-no-1750-y-kubitschek/"}, "addr": "Mariscal López N° 1750 y Kubitschek (Cta. Cte. Ctral. 12-0396-11)", "lon": -57.60329, "lat": -25.29247, "loc": "approx"},
+    {"id": "artigas-casi-andres-barbero", "name": "Inmueble sobre Avenida Artigas casi Dr. Andrés Barbero", "group": "decl", "status": ["decl"], "decl": {"date": "2019-11-27", "url": "https://cultura.gov.py/2019/11/inmueble-con-cta-cte-catastral-no-12-0312-3-ubicado-sobre-la-avenida-artigas-casi-dr-andres-barbero-de-la-ciudad-de-asuncion/"}, "addr": "Avenida Artigas casi Dr. Andrés Barbero (Cta. Cte. Ctral. 12-0312-3)", "lon": -57.62187, "lat": -25.28442, "loc": "approx"},
+    {"id": "cta-cte-12-0084-22", "name": "Inmueble Cta. Cte. Catastral N° 12-0084-22", "group": "decl", "status": ["decl"], "decl": {"date": "2019-08", "url": "https://cultura.gov.py/2019/08/inmueble-con-cta-cte-catastral-n-12-0084-22/"}, "loc": null},
+    {"id": "dos-inmuebles-2021", "name": "Dos inmuebles del distrito de La Catedral (Cta. Cte. Catastral N° 11-0071-03 y otro)", "group": "decl", "status": ["decl"], "decl": {"date": "2021-04-07", "url": "https://cultura.gov.py/2021/04/por-la-cual-se-declara-como-bienes-de-valor-patrimonial-dos-inmuebles-de-la-ciudad-capital-primero-el-individualizado-con-cuenta-corriente-catastral-no-11-0071-03-del-distrito-de-la-catedral-zona/"}, "loc": null},
+
+    {"id": "hotel-guarani", "name": "Hotel Guaraní", "group": "osm", "status": ["osm_heritage"], "osm": "way/259358008", "lon": -57.63521, "lat": -25.28421, "loc": "osm"},
+    {"id": "teatro-municipal", "name": "Teatro Municipal de Asunción", "group": "osm", "status": ["osm_heritage"], "osm": "way/277951940", "wikidata": "Q9082167", "lon": -57.63479, "lat": -25.28103, "loc": "osm"},
+    {"id": "edificio-marcopolo", "name": "Edificio Marcopolo", "group": "osm", "status": ["osm_heritage"], "osm": "way/364240116", "lon": -57.64081, "lat": -25.27712, "loc": "osm"}
+  ],
+  "zona_a": [
+    {"name": "Ciudad de Areguá", "district": "aregua", "decl": {"date": "2019-08-12", "url": "https://cultura.gov.py/2019/08/ciudad-de-aregua/"}},
+    {"name": "Cuartel de la Victoria (barrio Reducto)", "district": "san-lorenzo", "decl": {"date": "2018-05-04", "url": "https://cultura.gov.py/2018/05/el-cuartel-de-la-victoria-conjunto-de-valor-patrimonial-cultural-en-memoria-de-los-hechos-historicos-y-a-los-ex-combatientes-de-la-guerra-del-chaco-ubicado-en-el-barrio-reducto-de-la-ciudad-de-s/"}}
+  ]
+}

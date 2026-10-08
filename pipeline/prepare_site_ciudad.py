@@ -37,7 +37,18 @@ B = lambda *p: os.path.join(ROOT, "data", "build", *p)
 OUT = os.path.join(ROOT, "site", "build-scripts", "data")
 UTM = "EPSG:32721"
 
-CITIES = {"encarnacion": {"districts": ["0701"], "name": "Encarnación"}}
+def load_cities():
+    """Пилот этапа 4 — Encarnación; этап 5 — Gran Asunción (зона A): Asunción + 14 дистриктов Central.
+    Каждый дистрикт — отдельный «город» со своими улицами и объектами; ключ — slug дистрикта."""
+    with gzip.open(os.path.join(OUT, "territorios.json.gz"), "rt", encoding="utf-8") as f:
+        recs = json.load(f)["territorios"]
+    out = {"encarnacion": {"districts": ["0701"], "name": "Encarnación"}}
+    for code, r in recs.items():
+        if r["level"] == "distrito" and r["zone"] == "A":
+            out[r["path"][-1]] = {"districts": [code], "name": r["name"]}
+    return out
+
+CITIES = load_cities()
 
 # ------------------------------------------------------------------ названия
 AB = {"avda": "avenida", "av": "avenida", "avd": "avenida", "mcal": "mariscal", "gral": "general", "tte": "teniente",
@@ -180,7 +191,12 @@ def build_streets(area_wgs, area_utm):
             s = oe["geom"].intersection(ine[i]["geom"].buffer(15)).length / max(oe["geom"].length, 1)
             if s > share:
                 best, share = i, s
+        # другое название — только при уверенном совпадении линий: ≥70% и ≥100 м (иначе это примыкающая улица)
+        ok = False
         if best is not None and share >= 0.5:
+            sim = fuzz.token_set_ratio(oe["key"], ine[best]["key"])
+            ok = sim >= 70 or (share >= 0.7 and oe["geom"].length * share >= 100)
+        if ok:
             streets[best]["osm"].append(oe)
         else:
             rest2.append(oe)
@@ -309,6 +325,11 @@ def build_objects(area_wgs, area_utm):
     for k, df in srcs.items():
         g = gpd.GeoDataFrame(df, geometry=gpd.points_from_xy(df.lon, df.lat), crs=4326)
         g = g[g.within(area_wgs)]
+        # ручные правки рубрик (data/curation/<город>.json → rubric_overrides), напр. по проверке Street View
+        cur = os.path.join(ROOT, "data", "curation", f"{CITY}.json")
+        if os.path.exists(cur):
+            for ov_ in json.load(open(cur, encoding="utf-8")).get("rubric_overrides", []):
+                g.loc[g["name"] == ov_["name"], "rubric"] = ov_["rubric"]
         g = g[(g.rubric != "other") & (g.name.astype(str).str.strip() != "")]
         g["src"] = {"poi_ine": "ine", "poi_osm": "osm", "poi_ov": "ov"}[k]
         rows.append(g)
@@ -342,6 +363,14 @@ def build_objects(area_wgs, area_utm):
             t = cKDTree(np.array(anchors))
             for j in t.query_ball_point(xy[i], 150):
                 cl = clusters[j]
+                # этап 5: из одного источника в объект попадает одна запись — кроме явных дублей внутри источника
+                # (узел и контур OSM с тем же названием); иначе цепочкой склеивались соседние школы INE
+                ss = [cl["nks"][k] for k, m in enumerate(cl["members"]) if m["src"] == r.src]
+                if ss and max(fuzz.token_sort_ratio(r.nk, m) for m in ss) < 95:
+                    continue
+                # разные номера (школа № 1234 / № 5678, комиссариат 12 / 17) — разные объекты
+                if isinstance(r.num, str) and cl["nums"] and r.num not in cl["nums"]:
+                    continue
                 same = cl["rubric0"] == r.rubric
                 sims = [fuzz.token_set_ratio(r.nk, m) if same else fuzz.token_sort_ratio(r.nk, m) for m in cl["nks"]]
                 sim = max(sims)
@@ -409,7 +438,8 @@ def census_units(districts):
     for dp in sorted({d[:2] for d in districts}):
         f = sorted(glob.glob(os.path.join(ROOT, "data", "raw", "ine", "*", f"py-ine-unidades_economicas-{dp}-*.zip")))[-1]
         g = gpd.read_file(f"zip://{f}", encoding="utf-8", ignore_geometry=True)
-        g = g[(g.dpto + g.distrito).isin(districts)]
+        # в Асунсьоне поле distrito — номер зоны, а не код дистрикта: берём весь департамент «00»
+        g = g if dp == "00" else g[(g.dpto + g.distrito).isin(districts)]
         for d in g.descref.fillna("").str.strip().str.upper():
             for r, fn in CENSUS_RUB.items():
                 if fn(d):
@@ -479,6 +509,23 @@ def main(city="encarnacion"):
     stops = stops.to_crs(UTM)
     sxy = np.c_[stops.geometry.x, stops.geometry.y] if len(stops) else np.zeros((0, 2))
     stree_bus = cKDTree(sxy) if len(sxy) else None
+    # линии OSM у остановки: остановка — участник маршрута или линия проходит в 25 м
+    stop_lines = [set() for _ in range(len(stops))]
+    bl_path = B("osm", "osm_bus_lines.parquet")
+    if os.path.exists(bl_path) and len(stops):
+        bl = gpd.read_parquet(bl_path)
+        bl = bl[bl.intersects(area_wgs.buffer(0.02))].to_crs(UTM)
+        sid = {int(i[5:]): k for k, i in enumerate(stops["id"]) if i.startswith("osm:n")}
+        for r in bl.itertuples():
+            ref = r.ref.strip() if isinstance(r.ref, str) else ""; nm = r.name.strip() if isinstance(r.name, str) else ""
+            lab = ref if ref and (len(ref) <= 8 or not nm) else nm   # «64INTERNAC» → название линии
+            if not lab:
+                continue
+            for x in (r.stops or "").split(","):
+                if x and int(x) in sid:
+                    stop_lines[sid[int(x)]].add(lab)
+            for k in stops.sindex.query(r.geometry.buffer(25), predicate="intersects"):
+                stop_lines[k].add(lab)
 
     objs = []
     for cl in clusters:
@@ -524,7 +571,7 @@ def main(city="encarnacion"):
                 o["cross"] = {"a": a, "b": b, "m": round(best[3])}
         # ориентиры
         lm = []
-        for dd, j in zip(*otree.query([o["x"], o["y"]], k=min(40, len(objs)))):
+        for dd, j in zip(*map(np.atleast_1d, otree.query([o["x"], o["y"]], k=min(40, len(objs))))):
             if j == k or dd > 400 or objs[j]["rubric"] not in LANDMARK or objs[j]["rubric"] == o["rubric"]:
                 continue
             lm.append({"id": int(j), "m": round(dd)})
@@ -534,10 +581,11 @@ def main(city="encarnacion"):
         # остановки OSM
         bs = []
         if stree_bus is not None:
-            for dd, j in zip(*stree_bus.query([o["x"], o["y"]], k=min(3, len(sxy)))):
+            for dd, j in zip(*map(np.atleast_1d, stree_bus.query([o["x"], o["y"]], k=min(3, len(sxy))))):
                 if np.isfinite(dd) and dd <= 600:
                     nm = stops.iloc[j]["name"]
-                    bs.append({"name": nm if isinstance(nm, str) else None, "m": round(dd), "id": stops.iloc[j]["id"]})
+                    bs.append({"name": nm if isinstance(nm, str) else None, "m": round(dd), "id": stops.iloc[j]["id"],
+                               "lines": sorted(stop_lines[j], key=lambda x: (len(x), x))[:12]})
         o["stops"] = bs
         # инфраструктура в 500 м
         cnt = Counter(objs[j]["rubric"] for j in otree.query_ball_point([o["x"], o["y"]], 500) if j != k)
@@ -570,6 +618,18 @@ def main(city="encarnacion"):
         if o["street"] is not None:
             by_street[o["street"]].append(o["id"])
         o["mm"] = proj_pt(pr, o["lon"], o["lat"])
+    # номера домов OSM по улицам: addr:street совпадает с названием улицы и точка в 60 м от неё
+    ad = gpd.read_parquet(B("osm", "osm_addr.parquet"), columns=["housenumber", "street", "geometry"])
+    ad = ad[ad.housenumber.notna() & ad.street.notna()]
+    ad = ad[ad.within(area_wgs)].to_crs(UTM)
+    ad["k"] = ad.street.map(nkey)
+    for i, s in enumerate(streets):
+        keys = {nkey(n) for n in s["ine_names"] + s["osm_names"] + [s["name"]]}
+        cand = ad[ad.k.isin(keys)]
+        if len(cand):
+            cand = cand[cand.distance(sgeom[i]) <= 60]
+        nums = sorted({int(m) for m in cand.housenumber.astype(str).str.extract(r"(\d+)")[0].dropna()})
+        s["addr"] = {"n": len(cand), "min": nums[0], "max": nums[-1]} if nums else None
     sw = gpd.GeoSeries(sgeom, crs=UTM).to_crs(4326)
     for s, gw in zip(streets, sw):
         s["coords"] = to_wgs_coords(s["geom"])
@@ -591,7 +651,10 @@ def main(city="encarnacion"):
                        "streets_diverge": sum(1 for s in streets if s["diverge"]),
                        "objects_by_rubric": dict(Counter(o["rubric"] for o in objs)),
                        "objects_multi_source": sum(1 for o in objs if len({s["src"] for s in o["sources"]}) > 1),
-                       "bus_stops": int(len(stops))}}
+                       "bus_stops": int(len(stops)),
+                       "stops_with_lines": sum(1 for x in stop_lines if x),
+                       "streets_with_addr": sum(1 for s in streets if s.get("addr")),
+                       "addr_points": sum(s["addr"]["n"] for s in streets if s.get("addr"))}}
     os.makedirs(OUT, exist_ok=True)
     out = os.path.join(OUT, f"ciudad-{city}.json.gz")
     with gzip.open(out, "wt", encoding="utf-8") as f:
@@ -601,4 +664,7 @@ def main(city="encarnacion"):
     print("ручная проверка пар:", len(manual), "→", out, os.path.getsize(out) // 1024, "KB")
 
 if __name__ == "__main__":
-    main(*(sys.argv[1:] or ["encarnacion"]))
+    args = sys.argv[1:] or ["encarnacion"]
+    for c in (list(CITIES) if args == ["all"] else args):
+        print("==", c)
+        main(c)

@@ -103,6 +103,16 @@ def poi_sources():
     ov = ov[(ov.confidence >= th) & ov.name.notna() & (ov.operating_status.fillna("open") == "open")]
     out["poi_ov"] = pd.DataFrame({"id": "ov:" + ov.overture_id, "rubric": ov.rubric, "name": ov.name,
                                   "type": ov.category.fillna(""), "lon": ov.lon, "lat": ov.lat})
+    # Рубрика «Торговые центры» (решение 08.10.2026): только если в названии shopping / centro comercial / galería / mall
+    # или в OSM shop=mall. Остальное, что источники пометили торговым центром (лавки, магазины), — в «other».
+    import re as _re
+    MALL = _re.compile(r"shopping|centro\s+comercial|galer[ií]a|\bmall\b", _re.I)
+    for k in out:
+        df = out[k]
+        bad = (df.rubric == "compras") & ~df["name"].fillna("").str.contains(MALL)
+        if k == "poi_osm":
+            bad &= df["type"] != "mall"
+        out[k].loc[bad, "rubric"] = "other"
     for k in out:  # пустые геометрии (есть в слоях INE) не годятся ни для карты, ни для поиска
         out[k] = out[k][out[k].lon.notna() & out[k].lat.notna()].reset_index(drop=True)
     return out

@@ -21,7 +21,14 @@ from pages_territorios import fmt, first_letter, LETTERS, display_name
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 E = html.escape
-CITIES = ["encarnacion"]
+import glob as _glob
+# Города — по готовым данным (pipeline/prepare_site_ciudad.py): Энкарнасьон (пилот), затем Gran Asunción
+CITIES = sorted(os.path.basename(f)[7:-8] for f in _glob.glob(os.path.join(HERE, "data", "ciudad-*.json.gz")))
+CITIES.sort(key=lambda c: (c != "encarnacion", c != "asuncion", c))
+# Русские формы: именительный, родительный, предложный. Для остальных городов — испанское название без склонения.
+RU_FORMS = {"encarnacion": ("Энкарнасьон", "Энкарнасьона", "Энкарнасьоне"), "asuncion": ("Асунсьон", "Асунсьона", "Асунсьоне")}
+def ru_forms(city, name):
+    return RU_FORMS.get(city, (name, name, name))
 
 RUB = {   # ключ: (slug ES, RU, ES, тип schema.org)
     "escuelas":      ("educacion", "Учёба", "Educación", "School"),
@@ -51,7 +58,8 @@ SRC_DATE_ES = {"osm": "05/10/2026 (datos al 03/10/2026)", "ov": "versión 2026-0
 T = {
 "ru": dict(
     country="Парагвай", hub_title="Улицы и объекты", streets="Улицы", places="Объекты", street="Улица",
-    hub_lead="Улицы и организации городов с описанием места через улицу, перекрёсток и ориентиры — номеров домов в открытых данных Парагвая почти нет. Первый город — Энкарнасьон; Большой Асунсьон — следующим этапом.",
+    hub_lead="Улицы и организации городов с описанием места через улицу, перекрёсток и ориентиры — номеров домов в открытых данных Парагвая почти нет. Энкарнасьон и 15 городов Большого Асунсьона.",
+    grp_enc="Итапуа", grp_gran="Большой Асунсьон",
     pilot="Пилотный город", streets_n="улиц", objects_n="объектов",
     streets_title="Улицы {city} — указатель", streets_desc="Все {n} улиц {city} по алфавиту: объекты на улице, перекрёстки, барио. По данным INE и OpenStreetMap.",
     streets_lead="{n} улиц с названием по данным INE («Vías Paraguay 2022») и OpenStreetMap. Номеров домов в открытых данных нет, поэтому на странице улицы — объекты на ней, перекрёстки и барио, через которые она проходит.",
@@ -75,7 +83,9 @@ T = {
     barrio="Барио", coords="Координаты", contacts_h="Контакты", phone="Телефон", website="Сайт", hours="Часы работы",
     contacts_note="Контакты — как указано в источнике; мы их не проверяли.", updated="обновлено",
     transit_h="Как добраться", stops="Ближайшие остановки (OpenStreetMap)", stop_noname="Остановка без названия",
-    stops_none="В OpenStreetMap рядом (до 600 м) нет отмеченных остановок.", no_routes="Номеров маршрутов нет: открытых данных об автобусах Энкарнасьона нет.",
+    stops_none="В OpenStreetMap рядом (до 600 м) нет отмеченных остановок.", no_routes="Номеров маршрутов нет: открытых данных об автобусах этого города нет.",
+    lines="линии по OSM", lines_note="Линии — по OpenStreetMap на 03.10.2026: данные неполные, а сеть Большого Асунсьона меняется реформой транспорта. Уточняйте на остановке.",
+    addr_h="Номера домов", addr_txt="В OpenStreetMap номер указан у {n} домов на этой улице (от {a} до {b}). Отдельных страниц домов нет.",
     near_h="Рядом", landmarks="Ориентиры", infra="В радиусе 500 м",
     sources_list="Записи в источниках", type_="тип", sector="сектор", public="публичный", private="частный",
     obj_disclaimer="Сведения собраны из открытых данных и могут быть неполными или устаревшими. Сайт не официальный.",
@@ -87,10 +97,20 @@ T = {
     city_streets_link="Все улицы {city} →", city_places_link="Все объекты по рубрикам →",
     barrio_block_h="Улицы и объекты барио", barrio_streets="Улицы", barrio_objects="Объекты",
     disclaimer_short="Источники: INE, OpenStreetMap, Overture Maps.",
+    no_lines_a="У ближайших остановок в OpenStreetMap не отмечены линии. Официальных открытых данных о маршрутах Большого Асунсьона нет.",
+    pat_title="Наследие Асунсьона: исторический центр и охраняемые здания", pat_h1="Наследие Асунсьона",
+    pat_desc="Здания исторического центра Асунсьона и объекты, объявленные культурным наследием: где находятся, статус и источник у каждого.",
+    pat_lead="Здания исторического центра, которые Национальный секретариат культуры (SNC) называет знаковыми, и объекты Асунсьона, объявленные культурным наследием. Статус каждого — со ссылкой на документ. Это не полный реестр: по данным SNC, в каталоге исторического центра около 200 зданий, а сам каталог в открытом доступе не опубликован.",
+    pat_centro="Исторический центр: знаковые места по SNC", pat_decl="Объявлены наследием (резолюции SNC)", pat_osm="Отмечены как исторические здания в OpenStreetMap", pat_zona="Наследие в других городах Большого Асунсьона",
+    pat_st_snc2014="SNC: знаковый объект исторического центра (статья от 21.05.2014)", pat_st_decl="Объявлен наследием SNC, {d}", pat_st_osm="OpenStreetMap: <code>historic=heritage_building</code>; официальный статус не проверен",
+    pat_loc_osm="точка по OpenStreetMap", pat_loc_approx="точка приблизительная: по перекрёстку из адреса в документе", pat_loc_none="место на карте не указываем: в документе нет адреса или здание не удалось однозначно найти",
+    pat_doc="документ", pat_addr="Адрес в документе", pat_near="Рядом", pat_note="Статус «объявлен наследием» указан по публикациям SNC. Возможны более поздние решения, которых нет на сайте SNC. Сайт не официальный.",
+    pat_link="Наследие и исторический центр →",
 ),
 "es": dict(
     country="Paraguay", hub_title="Calles y lugares", streets="Calles", places="Lugares", street="Calle",
-    hub_lead="Calles e instituciones de las ciudades, con la ubicación descrita por calle, cruce y puntos de referencia: los datos abiertos del Paraguay casi no tienen números de casa. Primera ciudad: Encarnación; después, Gran Asunción.",
+    hub_lead="Calles e instituciones de las ciudades, con la ubicación descrita por calle, cruce y puntos de referencia: los datos abiertos del Paraguay casi no tienen números de casa. Encarnación y las 15 ciudades del Gran Asunción.",
+    grp_enc="Itapúa", grp_gran="Gran Asunción",
     pilot="Ciudad piloto", streets_n="calles", objects_n="lugares",
     streets_title="Calles de {city} — índice", streets_desc="Las {n} calles de {city} por orden alfabético: lugares, cruces y barrios de cada calle. Datos del INE y OpenStreetMap.",
     streets_lead="{n} calles con nombre según el INE («Vías Paraguay 2022») y OpenStreetMap. Los datos abiertos no tienen números de casa: en la página de cada calle están sus lugares, cruces y los barrios que atraviesa.",
@@ -114,7 +134,9 @@ T = {
     barrio="Barrio", coords="Coordenadas", contacts_h="Contacto", phone="Teléfono", website="Sitio web", hours="Horario",
     contacts_note="Datos de contacto tal como figuran en la fuente; no fueron verificados.", updated="actualizado",
     transit_h="Cómo llegar", stops="Paradas más cercanas (OpenStreetMap)", stop_noname="Parada sin nombre",
-    stops_none="OpenStreetMap no tiene paradas marcadas a menos de 600 m.", no_routes="Sin números de líneas: no hay datos abiertos de los ómnibus de Encarnación.",
+    stops_none="OpenStreetMap no tiene paradas marcadas a menos de 600 m.", no_routes="Sin números de líneas: no hay datos abiertos de los ómnibus de esta ciudad.",
+    lines="líneas según OSM", lines_note="Líneas según OpenStreetMap al 03/10/2026: los datos son incompletos y la red del Gran Asunción cambia con la reforma del transporte. Verificá en la parada.",
+    addr_h="Números de casa", addr_txt="En OpenStreetMap figura el número de {n} casas de esta calle (del {a} al {b}). No hay páginas por casa.",
     near_h="Cerca", landmarks="Puntos de referencia", infra="En un radio de 500 m",
     sources_list="Registros en las fuentes", type_="tipo", sector="sector", public="público", private="privado",
     obj_disclaimer="Información reunida de datos abiertos; puede estar incompleta o desactualizada. Este no es un sitio oficial.",
@@ -126,6 +148,15 @@ T = {
     city_streets_link="Todas las calles de {city} →", city_places_link="Todos los lugares por categoría →",
     barrio_block_h="Calles y lugares del barrio", barrio_streets="Calles", barrio_objects="Lugares",
     disclaimer_short="Fuentes: INE, OpenStreetMap, Overture Maps.",
+    no_lines_a="OpenStreetMap no indica líneas en las paradas cercanas. No hay datos abiertos oficiales de los recorridos del Gran Asunción.",
+    pat_title="Patrimonio de Asunción: Centro Histórico y bienes declarados", pat_h1="Patrimonio de Asunción",
+    pat_desc="Edificios del Centro Histórico de Asunción y bienes declarados patrimonio cultural: ubicación, estado y fuente de cada uno.",
+    pat_lead="Edificios del Centro Histórico que la Secretaría Nacional de Cultura (SNC) señala como emblemáticos y bienes de Asunción declarados patrimonio cultural, con enlace al documento de cada estado. No es un registro completo: según la SNC, el catálogo del Centro Histórico tiene unos 200 inmuebles y no está publicado en línea.",
+    pat_centro="Centro Histórico: lugares emblemáticos según la SNC", pat_decl="Declarados patrimonio (resoluciones de la SNC)", pat_osm="Marcados como edificios históricos en OpenStreetMap", pat_zona="Patrimonio en otras ciudades del Gran Asunción",
+    pat_st_snc2014="SNC: lugar emblemático del Centro Histórico (artículo del 21/05/2014)", pat_st_decl="Declarado por la SNC, {d}", pat_st_osm="OpenStreetMap: <code>historic=heritage_building</code>; estado oficial no verificado",
+    pat_loc_osm="punto según OpenStreetMap", pat_loc_approx="punto aproximado: cruce de calles de la dirección del documento", pat_loc_none="sin punto en el mapa: el documento no tiene dirección o el edificio no se pudo ubicar con certeza",
+    pat_doc="documento", pat_addr="Dirección en el documento", pat_near="Cerca", pat_note="El estado de «declarado» se basa en las publicaciones de la SNC; puede haber resoluciones posteriores no publicadas en su sitio. Este no es un sitio oficial.",
+    pat_link="Patrimonio y Centro Histórico →",
 ),
 }
 
@@ -166,6 +197,8 @@ def register_all(recs):
         b = base_dir(recs, d)
         register(f"c:{city}:calles", {l: s_streets(b) for l in LANGS})
         register(f"c:{city}:lugares", {l: s_places(b) for l in LANGS})
+        if city == "asuncion" and os.path.exists(PAT_FILE):
+            register("c:asuncion:patrimonio", {l: b + "patrimonio/index.html" for l in LANGS})
         for r in {o["rubric"] for o in d["objects"]}:
             register(f"c:{city}:r:{r}", {l: s_rub(b, r) for l in LANGS})
         for s in d["streets"]:
@@ -218,6 +251,9 @@ def join_names(names, lang, n=3):
     return ", ".join(head[:-1]) + conj + head[-1]
 
 MAPS = {}
+# В Асунсьоне у многих остановок OSM в name записан список линий («1, 5, 6-2, 13…») — это не название
+ROUTE_LIST = re.compile(r"^(?=.*\d)\s*[\w-]{1,6}(\s*[,;/]\s*[\w-]{1,6})+\s*$")
+PAT_FILE = os.path.join(os.path.dirname(os.path.dirname(HERE)), "data", "curation", "patrimonio-asuncion.json")
 
 # ------------------------------------------------------------------ сборка
 def build(recs, maps):
@@ -228,6 +264,8 @@ def build(recs, maps):
         if not d:
             continue
         n += build_city(city, d, recs)
+        if city == "asuncion" and os.path.exists(PAT_FILE):
+            n += build_patrimonio(d, recs)
     build_hub(recs)
     print(f"ciudad: {n} страниц")
 
@@ -235,19 +273,25 @@ def build_hub(recs):
     for lang in LANGS:
         t = T[lang]
         ps = slug("obekty", lang)
-        cards = []
+        groups = {"enc": [], "gran": []}
         for city in CITIES:
             d = city_data(city)
             if not d:
                 continue
             dist = recs[d["meta"]["districts"][0]]
             nm = dist.get("name_ru") if lang == "ru" and dist.get("name_ru") else dist["name"]
-            dep = recs[dist["dpto"]]["name"]
-            cards.append(f'<div class="card"><p class="kicker">{t["pilot"]}</p><h2>{E(nm)} <span class="count">{E(dep)}</span></h2>'
-                         f'<p><a href="{rel(ps, slug(f"c:{city}:calles", lang))}">{t["streets"]}</a> <span class="muted">{fmt(len(d["streets"]), lang)} {t["streets_n"]}</span> · '
-                         f'<a href="{rel(ps, slug(f"c:{city}:lugares", lang))}">{t["places"]}</a> <span class="muted">{fmt(len(d["objects"]), lang)} {t["objects_n"]}</span></p></div>')
+            pop = (dist.get("census") or {}).get("pob1") or 0
+            row = (pop, f'<li><b>{E(nm)}</b> <span class="muted">{E(display_name(recs[dist["dpto"]]["name"])) if dist["dpto"] != "00" else ""}</span><br>'
+                        f'<a href="{rel(ps, slug(f"c:{city}:calles", lang))}">{t["streets"]}</a> <span class="muted">{fmt(len(d["streets"]), lang)}</span> · '
+                        f'<a href="{rel(ps, slug(f"c:{city}:lugares", lang))}">{t["places"]}</a> <span class="muted">{fmt(len(d["objects"]), lang)}</span></li>')
+            groups["enc" if dist["zone"] == "B" else "gran"].append(row)
+        secs = ""
+        for g, h in (("enc", t["grp_enc"]), ("gran", t["grp_gran"])):
+            if groups[g]:
+                items = "".join(r for _, r in sorted(groups[g], key=lambda x: -x[0]))
+                secs += f'<section class="card"><h2>{h} <span class="count">{len(groups[g])}</span></h2><ul class="list-rows">{items}</ul></section>'
         body = (f'<div class="layout">{breadcrumbs([(t["country"], rel(ps, slug("home", lang))), (t["hub_title"], None)])}'
-                f'<h1 class="page-h1">{t["hub_title"]}</h1><p class="lead">{t["hub_lead"]}</p>{"".join(cards)}</div>')
+                f'<h1 class="page-h1">{t["hub_title"]}</h1><p class="lead">{t["hub_lead"]}</p>{secs}</div>')
         page("obekty", lang, f'{t["hub_title"]} — Paraguay Map', E(t["hub_lead"][:155]), body,
              schema_breadcrumb([(t["country"], f"/{lang}/"), (t["hub_title"], f"/{lang}/{ps[:-10]}")]))
 
@@ -265,19 +309,20 @@ def build_city(city, d, recs):
     for lang in LANGS:
         t = T[lang]
         city_nm = dist.get("name_ru") if lang == "ru" and dist.get("name_ru") else dist["name"]
-        city_gen = city_nm   # падежи не склоняем: «улицы Энкарнасьона» → «Улицы Энкарнасьон» звучит хуже, берём родительный вручную
-        if lang == "ru" and city == "encarnacion":
-            city_gen = "Энкарнасьона"
+        city_gen = ru_forms(city, city_nm)[1] if lang == "ru" else city_nm
+        city_prep = ru_forms(city, city_nm)[2] if lang == "ru" else city_nm
         dep_nm = dep.get("name_ru") if lang == "ru" and dep.get("name_ru") else dep["name"]
-        dist_slug = slug(f"t:{dcode}", lang); dep_slug = slug(f"t:{dist['dpto']}", lang)
+        dist_slug = slug(f"t:{dcode}", lang)
+        cap = dist["dpto"] == "00"   # Асунсьон — столица, отдельной страницы департамента нет
+        dep_slug = None if cap else slug(f"t:{dist['dpto']}", lang)
         idx_slug = slug("territorii", lang)
 
         def crumbs(ps, tail):
-            base = [(t["country"], rel(ps, idx_slug)), (display_name(dep["name"]), rel(ps, dep_slug)), (display_name(dist["name"]), rel(ps, dist_slug))]
+            base = [(t["country"], rel(ps, idx_slug))] + ([] if cap else [(display_name(dep["name"]), rel(ps, dep_slug))]) + [(display_name(dist["name"]), rel(ps, dist_slug))]
             return breadcrumbs(base + tail)
 
         def bc_schema(tail):
-            items = [(t["country"], f"/{lang}/territorios/"), (dep["name"], f"/{lang}/{dep_slug[:-10]}"), (dist["name"], f"/{lang}/{dist_slug[:-10]}")]
+            items = [(t["country"], f"/{lang}/territorios/")] + ([] if cap else [(dep["name"], f"/{lang}/{dep_slug[:-10]}")]) + [(dist["name"], f"/{lang}/{dist_slug[:-10]}")]
             return schema_breadcrumb(items + tail)
 
         # ---------- указатель улиц
@@ -309,7 +354,7 @@ def build_city(city, d, recs):
             # вводный абзац — только из фактов
             parts = []
             if lang == "ru":
-                parts.append(f'{E(s["name"])} — улица в {"Энкарнасьоне" if city == "encarnacion" else E(city_nm)} (департамент {E(dep_nm)})'
+                parts.append(f'{E(s["name"])} — улица в {E(city_prep)}{f" (департамент {E(dep_nm)})" if dist["dpto"] != "00" else ""}'
                              + (f', длина около {km(s["len_m"], lang)}' if s.get("len_m") else "") + ".")
                 if bars:
                     parts.append(("Проходит через барио " if len(bars) > 1 else "Находится в барио ") + join_names([E(x["name"]) for x in bars], lang, 4) + ".")
@@ -319,7 +364,7 @@ def build_city(city, d, recs):
                     rc = Counter(o["rubric"] for o in objs)
                     parts.append(f'На улице {len(objs)} объектов из нашего справочника: ' + ", ".join(f'{rub_label(r, lang).lower()} — {v}' for r, v in rc.most_common(3)) + ".")
             else:
-                parts.append(f'{E(s["name"])} es una calle de {E(city_nm)} (departamento de {E(dep_nm)})'
+                parts.append(f'{E(s["name"])} es una calle de {E(city_nm)}{f" (departamento de {E(dep_nm)})" if dist["dpto"] != "00" else ""}'
                              + (f', de unos {km(s["len_m"], lang)} de longitud' if s.get("len_m") else "") + ".")
                 if bars:
                     parts.append(("Atraviesa los barrios " if len(bars) > 1 else "Está en el barrio ") + join_names([E(x["name"]) for x in bars], lang, 4) + ".")
@@ -352,7 +397,7 @@ def build_city(city, d, recs):
                 br = (f'<section class="card" id="barrios"><h2>{t["barrios_h"]} <span class="count">{len(bars)}</span></h2><ul class="cols">'
                       + "".join(f'<li><a href="{rel(ps, slug(f"t:{x["code"]}", lang))}">{E(display_name(x["name"]))}</a></li>' for x in bars) + "</ul></section>")
             # источники
-            notes = [t["no_numbers"]]
+            notes = [] if s.get("addr") else [t["no_numbers"]]
             if s["src"] == ["osm"]: notes.append(t["only_osm"])
             if s["src"] == ["ine"]: notes.append(t["only_ine"])
             if s.get("diverge"): notes.append(t["diverge"])
@@ -362,6 +407,8 @@ def build_city(city, d, recs):
                 names.append(f'<li><b>{t["in_ine"]}:</b> {E("; ".join(s["ine_names"]))} <span class="muted">(INE — Vías Paraguay 2022, {SRC_DATE["ine_vias"] if lang == "ru" else SRC_DATE_ES["ine_vias"]}; Decreto 4064/2015)</span></li>')
             if s["osm_names"]:
                 names.append(f'<li><b>{t["in_osm"]}:</b> {E("; ".join(s["osm_names"]))} <span class="muted">(© OpenStreetMap contributors, ODbL; {SRC_DATE["osm"] if lang == "ru" else SRC_DATE_ES["osm"]})</span></li>')
+            if s.get("addr"):
+                notes.insert(0, t["addr_txt"].format(n=s["addr"]["n"], a=s["addr"]["min"], b=s["addr"]["max"]))
             src = (f'<section class="card sources" id="fuentes"><h2>{t["src_h"]}</h2><h3>{t["names_h"]}</h3><ul>{"".join(names)}</ul>'
                    + "".join(f'<p class="muted">{x}</p>' for x in notes) + f'<p class="muted">{t["street_disclaimer"]}</p></section>')
             facts = dl([(t["length"], km(s.get("len_m"), lang)), (t["barrio_lbl"], fmt(len(bars), lang) if bars else None),
@@ -376,8 +423,8 @@ def build_city(city, d, recs):
   <div class="terr-grid"><div class="terr-main">{ob}{cr}{br}{src}</div><aside class="terr-aside">{aside}</aside></div>
 </div>'''
             if lang == "ru":
-                title = f'{s["name"]} — улица в Энкарнасьоне: объекты, перекрёстки, барио'
-                desc = f'{s["name"]}, Энкарнасьон: ' + (f'{len(objs)} объектов, ' if objs else "") + f'{len(cross)} перекрёстков' + (f', барио {bars[0]["name"]}' if bars else "") + ". Карта и источники."
+                title = f'{s["name"]} — улица в {city_prep}: объекты, перекрёстки, барио'
+                desc = f'{s["name"]}, {city_nm}: ' + (f'{len(objs)} объектов, ' if objs else "") + f'{len(cross)} перекрёстков' + (f', барио {bars[0]["name"]}' if bars else "") + ". Карта и источники."
             else:
                 title = f'{s["name"]}, {dist["name"]}: lugares, cruces y barrios'
                 desc = f'Calle {s["name"]} en {dist["name"]}: ' + (f'{len(objs)} lugares, ' if objs else "") + f'{len(cross)} cruces' + (f', barrio {bars[0]["name"]}' if bars else "") + ". Mapa y fuentes."
@@ -397,7 +444,8 @@ def build_city(city, d, recs):
         body = (f'<div class="layout">{crumbs(ps, [(t["places"], None)])}<h1 class="page-h1">{E(title)}</h1>'
                 f'<p class="lead">{t["places_lead"].format(n=fmt(len(O), lang), r=len(by_rub))}</p><div class="hub-grid">{cards}</div>'
                 f'<p><a href="{rel(ps, slug(f"c:{city}:calles", lang))}">{t["city_streets_link"].format(city=city_gen)}</a></p>'
-                f'<p class="muted">{t["obj_disclaimer"]}</p></div>')
+                + (f'<p><a href="{rel(ps, slug("c:asuncion:patrimonio", lang))}">{t["pat_link"]}</a></p>' if city == "asuncion" and os.path.exists(PAT_FILE) else "")
+                + f'<p class="muted">{t["obj_disclaimer"]}</p></div>')
         page(f"c:{city}:lugares", lang, E(title), E(t["places_desc"].format(city=city_gen, n=len(O), r=len(by_rub))), body,
              bc_schema([(t["places"], f"/{lang}/{ps[:-10]}")]), nav_active="obekty", quiet=True)
         count += 1
@@ -435,7 +483,7 @@ def build_city(city, d, recs):
             where = ldesc(o, S, lang)
             # вводный абзац
             if lang == "ru":
-                lead = f'{E(o["name"])} — {rl.lower()} в {"Энкарнасьоне" if city == "encarnacion" else E(city_nm)}' + (f', барио {E(display_name(bar["name"]))}' if bar else "") + "."
+                lead = f'{E(o["name"])} — {rl.lower()} в {E(city_prep)}' + (f', барио {E(display_name(bar["name"]))}' if bar else "") + "."
                 if where:
                     lead += f" Где искать: {where}."
                 if o["landmarks"]:
@@ -462,7 +510,7 @@ def build_city(city, d, recs):
             rows.append((t["coords"], f'{o["lat"]}, {o["lon"]}'))
             wh = (f'<section class="card" id="ubicacion"><h2>{t["where_h"]}</h2><div class="table-wrap"><table class="kv kv-text">'
                   + "".join(f"<tr><th scope='row'>{a}</th><td>{b}</td></tr>" for a, b in rows) + "</table></div>"
-                  + f'<p class="muted">{t["no_numbers"]}</p></section>')
+                  + ("" if any(re.search(r"\d", i.get("addr", "")) for i in o["info"]) else f'<p class="muted">{t["no_numbers"]}</p>') + "</section>")
             # контакты
             crow = []
             for i in o["info"]:
@@ -480,11 +528,15 @@ def build_city(city, d, recs):
                       + "".join(f"<tr><th scope='row'>{a}</th><td>{b}</td></tr>" for a, b in crow) + f'</table></div><p class="muted">{t["contacts_note"]}</p></section>')
             # как добраться
             if o["stops"]:
-                sl = "".join(f'<li>{E(x["name"]) if x["name"] else t["stop_noname"]} <span class="muted">· {x["m"]} {t["m"]}</span></li>' for x in o["stops"])
+                sl = "".join(f'<li>{E(x["name"]) if x["name"] and not ROUTE_LIST.match(x["name"]) else t["stop_noname"]} <span class="muted">· {x["m"]} {t["m"]}'
+                             + (f' · {t["lines"]}: {E(", ".join(x["lines"]))}' if x.get("lines") else "") + '</span></li>' for x in o["stops"])
                 tr = f'<h3>{t["stops"]}</h3><ul class="near">{sl}</ul>'
+                if any(x.get("lines") for x in o["stops"]):
+                    tr += f'<p class="muted">{t["lines_note"]}</p>'
             else:
                 tr = f'<p class="muted">{t["stops_none"]}</p>'
-            tr = f'<section class="card" id="como-llegar"><h2>{t["transit_h"]}</h2>{tr}<p class="muted">{t["no_routes"]}</p></section>'
+            tr = (f'<section class="card" id="como-llegar"><h2>{t["transit_h"]}</h2>{tr}'
+                  + ("" if any(x.get("lines") for x in o["stops"]) else f'<p class="muted">{t["no_lines_a"] if dist["zone"] == "A" else t["no_routes"]}</p>') + "</section>")
             # рядом
             lm = ""
             if o["landmarks"]:
@@ -536,8 +588,8 @@ def build_city(city, d, recs):
   <div class="terr-grid"><div class="terr-main">{wh}{ct}{tr}{near}{src}</div><aside class="terr-aside">{aside}</aside></div>
 </div>'''
             if lang == "ru":
-                title = f'{o["name"]} — {rl.lower()}, Энкарнасьон' + (f', {st["name"]}' if st else "")
-                desc = f'{o["name"]} ({rl.lower()}) в Энкарнасьоне' + (f": {re.sub('<[^>]+>', '', where)}" if where else "") + ". Как найти, остановки рядом, источники данных."
+                title = f'{o["name"]} — {rl.lower()}, {city_nm}' + (f', {st["name"]}' if st else "")
+                desc = f'{o["name"]} ({rl.lower()}) в {city_prep}' + (f": {re.sub('<[^>]+>', '', where)}" if where else "") + ". Как найти, остановки рядом, источники данных."
             else:
                 title = f'{o["name"]} — {rl}, {dist["name"]}' + (f', {st["name"]}' if st else "")
                 desc = f'{o["name"]} ({rl.lower()}) en {dist["name"]}' + (f": {re.sub('<[^>]+>', '', where)}" if where else "") + ". Cómo llegar, paradas cercanas y fuentes."
@@ -555,6 +607,92 @@ def build_city(city, d, recs):
                  nav_active="obekty", quiet=True, head_extra='<script defer src="{up}../assets/js/terr-map.js"></script>\n')
             count += 1
     return count
+
+# ------------------------------------------------------------------ наследие Асунсьона (этап 5)
+def fdate(d, lang):
+    p = d.split("-")
+    return ".".join(reversed(p)) if lang == "ru" else "/".join(reversed(p))
+
+def build_patrimonio(d, recs):
+    P = json.load(open(PAT_FILE, encoding="utf-8"))
+    S = d["streets"]; meta = d["meta"]
+    dcode = meta["districts"][0]; dist = recs[dcode]; mm_key = meta["map_key"]
+    # ближайший перекрёсток — по точкам пересечений улиц города
+    import math
+    cr = [(S[i]["name"], S[int(j)]["name"], pt) for i, s in enumerate(S) for j, pt in s["cross"] if i < int(j)]
+    def dist_m(a, b):
+        return math.hypot((a[0] - b[0]) * 100800, (a[1] - b[1]) * 111000)
+    def near_cross(lon, lat):
+        best = min(cr, key=lambda c: dist_m(c[2], (lon, lat)))
+        return best[0], best[1], round(dist_m(best[2], (lon, lat)))
+    obj_pts = [(o, o["lon"], o["lat"]) for o in d["objects"]]
+    # мини-карта: проекция как у объектов (по соседнему объекту — линейная интерполяция по 2 опорным)
+    import numpy as np
+    A = np.array([[o["lon"], o["lat"], 1] for o in d["objects"]]); X = np.array([o["mm"][0] for o in d["objects"]]); Y = np.array([o["mm"][1] for o in d["objects"]])
+    cx, *_ = np.linalg.lstsq(A, X, rcond=None); cy, *_ = np.linalg.lstsq(A, Y, rcond=None)
+    def mm(lon, lat):
+        return round(cx[0] * lon + cx[1] * lat + cx[2], 1), round(cy[0] * lon + cy[1] * lat + cy[2], 1)
+    n = 0
+    for lang in LANGS:
+        t = T[lang]
+        ps = slug("c:asuncion:patrimonio", lang)
+        dist_slug = slug(f"t:{dcode}", lang)
+        secs = []
+        pts = [x for x in P["items"] if x.get("loc")]
+        for grp, h in (("centro", t["pat_centro"]), ("decl", t["pat_decl"]), ("osm", t["pat_osm"])):
+            items = [x for x in P["items"] if x["group"] == grp]
+            lis = []
+            for x in items:
+                st = []
+                if "snc2014" in x["status"]:
+                    st.append(f'{t["pat_st_snc2014"]} — <a href="{P["sources"]["snc2014"]["url"]}" rel="nofollow noopener" target="_blank">{t["pat_doc"]}</a>')
+                if "decl" in x["status"]:
+                    st.append(f'{t["pat_st_decl"].format(d=fdate(x["decl"]["date"], lang))} — <a href="{E(x["decl"]["url"])}" rel="nofollow noopener" target="_blank">{t["pat_doc"]}</a>')
+                if "osm_heritage" in x["status"]:
+                    st.append(t["pat_st_osm"])
+                rows = "".join(f"<li>{v}</li>" for v in st)
+                if x.get("addr"):
+                    rows += f'<li>{t["pat_addr"]}: {E(x["addr"])}</li>'
+                if x.get("loc"):
+                    a, b2, m = near_cross(x["lon"], x["lat"])
+                    w = (t["landmark_cross_esq"] if m <= 35 else t["landmark_cross_casi"]).format(a=E(a), b=E(b2), m=m) if m <= 150 else t["coords"]
+                    near = sorted(((o, dist_m((ol, la), (x["lon"], x["lat"]))) for o, ol, la in obj_pts), key=lambda z: z[1])[:2]
+                    nl = ", ".join(f'<a href="{rel(ps, slug(f"c:asuncion:o:{o["id"]}", lang))}">{E(o["name"])}</a> ({round(dd)} {t["m"]})' for o, dd in near if dd <= 300)
+                    loc = t["pat_loc_osm"] if x["loc"] == "osm" else t["pat_loc_approx"]
+                    osm = f' · <a href="https://www.openstreetmap.org/{x["osm"]}" rel="nofollow">OSM</a>' if x.get("osm") else ""
+                    wd = f' · <a href="https://www.wikidata.org/wiki/{x["wikidata"]}" rel="nofollow">Wikidata</a>' if x.get("wikidata") else ""
+                    rows += f'<li>{w} <span class="muted">({loc}; {x["lat"]}, {x["lon"]}{osm}{wd})</span></li>'
+                    if nl:
+                        rows += f'<li><span class="muted">{t["pat_near"]}:</span> {nl}</li>'
+                else:
+                    rows += f'<li class="muted">{t["pat_loc_none"]}</li>'
+                lis.append(f'<li id="{x["id"]}"><b>{E(x["name"])}</b><ul class="near">{rows}</ul></li>')
+            secs.append(f'<section class="card"><h2>{h} <span class="count">{len(items)}</span></h2><ul class="list-rows">{"".join(lis)}</ul></section>')
+        za = []
+        for z in P.get("zona_a", []):
+            zc = next((c for c in CITIES if c == z["district"]), None)
+            zd = city_data(zc) if zc else None
+            zl = f' · <a href="{rel(ps, slug(f"t:{zd["meta"]["districts"][0]}", lang))}">{E(display_name(recs[zd["meta"]["districts"][0]]["name"]))}</a>' if zd else ""
+            za.append(f'<li><b>{E(z["name"])}</b>{zl} <span class="muted">· {t["pat_st_decl"].format(d=fdate(z["decl"]["date"], lang))} — <a href="{E(z["decl"]["url"])}" rel="nofollow noopener" target="_blank">{t["pat_doc"]}</a></span></li>')
+        if za:
+            secs.append(f'<section class="card"><h2>{t["pat_zona"]}</h2><ul class="list-rows">{"".join(za)}</ul></section>')
+        geo = {"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [x["lon"], x["lat"]]}, "properties": {}} for x in pts]}
+        lons = [x["lon"] for x in pts]; lats = [x["lat"] for x in pts]
+        svg = "".join(f'<circle cx="{mm(x["lon"], x["lat"])[0]}" cy="{mm(x["lon"], x["lat"])[1]}" r="3" class="mm-pt"/>' for x in pts)
+        aside = map_card(lang, ps, mm_key, svg, geo, [min(lons) - .003, min(lats) - .003, max(lons) + .003, max(lats) + .003],
+                         f't={dcode}#map=15/-25.2815/-57.6345')
+        crumbs = breadcrumbs([(t["country"], rel(ps, slug("territorii", lang))),
+                              (display_name(dist["name"]), rel(ps, dist_slug)), (t["places"], rel(ps, slug("c:asuncion:lugares", lang))), (t["pat_h1"], None)])
+        body = f'''<div class="layout terr">
+  {crumbs}
+  <header class="terr-head"><h1 class="page-h1">{t["pat_h1"]}</h1><p class="lead">{t["pat_lead"]}</p></header>
+  <div class="terr-grid"><div class="terr-main">{"".join(secs)}<p class="muted">{t["pat_note"]}</p></div><aside class="terr-aside">{aside}</aside></div>
+</div>'''
+        page("c:asuncion:patrimonio", lang, E(t["pat_title"]), E(t["pat_desc"]), body,
+             schema_breadcrumb([(t["country"], f"/{lang}/territorios/"), (dist["name"], f"/{lang}/{dist_slug[:-10]}"), (t["pat_h1"], f"/{lang}/{ps[:-10]}")]),
+             nav_active="obekty", quiet=True, head_extra='<script defer src="{up}../assets/js/terr-map.js"></script>\n')
+        n += 1
+    return n
 
 # ------------------------------------------------------------------ блоки для страниц территорий
 def district_streets(code, recs):

@@ -1,0 +1,545 @@
+{
+ "about": "Выборочная проверка точности, этап 5 (зона A без Энкарнасьона). 30 объектов: 10 из нескольких источников, 10 только OSM, 10 только Overture; seed 20261008. Google Street View, только визуально, 08.10.2026; точка обзора — ближайшая точка улицы объекта, взгляд на объект.",
+ "items": [
+  {
+   "city": "fernando-de-la-mora",
+   "id": 90,
+   "name": "4823 (14476) San Miguel Arcangel",
+   "rubric": "escuelas",
+   "lat": -25.34231,
+   "lon": -57.56177,
+   "where": "Ytayty Corá / J. M. Balaguer ~28m",
+   "src": "multi",
+   "vp": [
+    -25.34232,
+    -57.561775
+   ],
+   "heading": 24,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.342320,-57.561775&heading=24&pitch=5&fov=80",
+   "result": "не видно",
+   "note": "нет панорамы в точке"
+  },
+  {
+   "city": "asuncion",
+   "id": 243,
+   "name": "Plaza Nde Rendape Aju (Agustin Barboza)",
+   "rubric": "parques",
+   "lat": -25.28817,
+   "lon": -57.58824,
+   "where": "Máximo Ramón Lira Donoso / Andrade ~31m",
+   "src": "multi",
+   "vp": [
+    -25.28812,
+    -57.588359
+   ],
+   "heading": 115,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.288120,-57.588359&heading=115&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "зелёная площадь с деревьями у точки"
+  },
+  {
+   "city": "mariano-roque-alonso",
+   "id": 20,
+   "name": "Plaza Kurupa'y",
+   "rubric": "parques",
+   "lat": -25.21292,
+   "lon": -57.52118,
+   "where": "General F. Roa / Capitan S. Aviero ~86m",
+   "src": "multi",
+   "vp": [
+    -25.21419,
+    -57.5221
+   ],
+   "heading": 33,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.214190,-57.522100&heading=33&pitch=5&fov=80",
+   "result": "не видно",
+   "note": "грунтовая улица, площади в кадре нет"
+  },
+  {
+   "city": "asuncion",
+   "id": 2814,
+   "name": "Petrobras",
+   "rubric": "combustible",
+   "lat": -25.31574,
+   "lon": -57.60927,
+   "where": "Avenida Doctor Fernando de la Mora / Willian Richardson ~30m",
+   "src": "multi",
+   "vp": [
+    -25.315566,
+    -57.609101
+   ],
+   "heading": 221,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.315566,-57.609101&heading=221&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "за авеню — постройка с навесом, марку не прочесть"
+  },
+  {
+   "city": "asuncion",
+   "id": 1250,
+   "name": "Lomilito's",
+   "rubric": "gastronomia",
+   "lat": -25.27292,
+   "lon": -57.59883,
+   "where": "Santiago / De la Virgen ~14m",
+   "src": "multi",
+   "vp": [
+    -25.272813,
+    -57.598865
+   ],
+   "heading": 163,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.272813,-57.598865&heading=163&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "бар с вывеской Coca-Cola, название не читается"
+  },
+  {
+   "city": "capiata",
+   "id": 423,
+   "name": "IPS",
+   "rubric": "salud",
+   "lat": -25.36624,
+   "lon": -57.42123,
+   "where": "Ruta Nacional Mariscal Estigarribia / Rojas Caoada ~140m",
+   "src": "multi",
+   "vp": [
+    -25.366767,
+    -57.42156
+   ],
+   "heading": 29,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.366767,-57.421560&heading=29&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "медицинский комплекс за оградой, вывеска не читается"
+  },
+  {
+   "city": "asuncion",
+   "id": 545,
+   "name": "universidad americana",
+   "rubric": "escuelas",
+   "lat": -25.27838,
+   "lon": -57.5995,
+   "where": "Teniente Segundo Benigno Villamayor / Avenida Brasilia ~51m",
+   "src": "multi",
+   "vp": [
+    -25.278049,
+    -57.599452
+   ],
+   "heading": 187,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.278049,-57.599452&heading=187&pitch=5&fov=80",
+   "result": "да",
+   "note": "вывеска «Americana Posgrado»"
+  },
+  {
+   "city": "asuncion",
+   "id": 2442,
+   "name": "Colegio Nuevo Milenio",
+   "rubric": "escuelas",
+   "lat": -25.34349,
+   "lon": -57.63848,
+   "where": "Avenida Coronel Abrahan Schweizer / Avenida Peron ~84m",
+   "src": "multi",
+   "vp": [
+    -25.343129,
+    -57.638519
+   ],
+   "heading": 174,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.343129,-57.638519&heading=174&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "учебное здание с баннером"
+  },
+  {
+   "city": "fernando-de-la-mora",
+   "id": 389,
+   "name": "Lomilito's",
+   "rubric": "gastronomia",
+   "lat": -25.33715,
+   "lon": -57.5611,
+   "where": "11 de Setiembre / Jose G. Rodriguez de Francia ~33m",
+   "src": "multi",
+   "vp": [
+    -25.337262,
+    -57.561149
+   ],
+   "heading": 21,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.337262,-57.561149&heading=21&pitch=5&fov=80",
+   "result": "да",
+   "note": "вывеска «Lomilito's»"
+  },
+  {
+   "city": "asuncion",
+   "id": 2483,
+   "name": "Iglesia Medalla Milagrosa",
+   "rubric": "iglesias",
+   "lat": -25.23212,
+   "lon": -57.56337,
+   "where": "Felix Fortunato Trujillo / Benjamín Velilla ~39m",
+   "src": "multi",
+   "vp": [
+    -25.231936,
+    -57.563545
+   ],
+   "heading": 139,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.231936,-57.563545&heading=139&pitch=5&fov=80",
+   "result": "да",
+   "note": "церковь с образом Богородицы на фасаде"
+  },
+  {
+   "city": "asuncion",
+   "id": 2957,
+   "name": "Grido Helado",
+   "rubric": "gastronomia",
+   "lat": -25.28859,
+   "lon": -57.57637,
+   "where": "Doctor Eusebio Lillo Robles / Doctor Francisco Morra ~45m",
+   "src": "osm",
+   "vp": [
+    -25.288443,
+    -57.5763
+   ],
+   "heading": 203,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.288443,-57.576300&heading=203&pitch=5&fov=80",
+   "result": "нет",
+   "note": "на точке магазин одежды «Ceferina»"
+  },
+  {
+   "city": "asuncion",
+   "id": 1448,
+   "name": "CERENIF",
+   "rubric": "salud",
+   "lat": -25.27074,
+   "lon": -57.5603,
+   "where": "Vicente Flores / Teniente Coronel Cezar Lopez ~52m",
+   "src": "osm",
+   "vp": [
+    -25.270855,
+    -57.560377
+   ],
+   "heading": 31,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.270855,-57.560377&heading=31&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "одноэтажное здание с табличкой, похоже на клинику"
+  },
+  {
+   "city": "j-augusto-saldivar",
+   "id": 102,
+   "name": "Estación de Servicios Puma",
+   "rubric": "combustible",
+   "lat": -25.40607,
+   "lon": -57.45022,
+   "where": "",
+   "src": "osm",
+   "vp": [
+    -25.406039,
+    -57.450487
+   ],
+   "heading": 97,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.406039,-57.450487&heading=97&pitch=5&fov=80",
+   "result": "да",
+   "note": "АЗС Puma"
+  },
+  {
+   "city": "luque",
+   "id": 861,
+   "name": "Instituto Paraguayo De Telecomunicaciones- FIUNA, LUQUE",
+   "rubric": "escuelas",
+   "lat": -25.29505,
+   "lon": -57.49038,
+   "where": "Rca. de Colombia / Campo Via ~129m",
+   "src": "osm",
+   "vp": [
+    -25.29505,
+    -57.49038
+   ],
+   "heading": 0,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.295050,-57.490380&heading=0&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "университетский кампус (панорама пользователя)"
+  },
+  {
+   "city": "capiata",
+   "id": 343,
+   "name": "Capilla San Gregorio VII",
+   "rubric": "iglesias",
+   "lat": -25.38253,
+   "lon": -57.42152,
+   "where": "San Gregorio / Coronel Felipe Toledo ~222m",
+   "src": "osm",
+   "vp": [
+    -25.382462,
+    -57.421502
+   ],
+   "heading": 194,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.382462,-57.421502&heading=194&pitch=5&fov=80",
+   "result": "нет",
+   "note": "жилой дом; точка в 222 м от перекрёстка"
+  },
+  {
+   "city": "asuncion",
+   "id": 907,
+   "name": "Farmacenter",
+   "rubric": "farmacias",
+   "lat": -25.28748,
+   "lon": -57.54221,
+   "where": "Teniente Segundo Benigno Cáceres / Sinforiano Buzó Gómez ~103m",
+   "src": "osm",
+   "vp": [
+    -25.287517,
+    -57.54201
+   ],
+   "heading": 281,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.287517,-57.542010&heading=281&pitch=5&fov=80",
+   "result": "да",
+   "note": "аптека Farmacenter"
+  },
+  {
+   "city": "asuncion",
+   "id": 2906,
+   "name": "Shell",
+   "rubric": "combustible",
+   "lat": -25.32144,
+   "lon": -57.5734,
+   "where": "Teniente José Felix Lopez / Maestro Fermín López ~43m",
+   "src": "osm",
+   "vp": [
+    -25.321393,
+    -57.573553
+   ],
+   "heading": 109,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.321393,-57.573553&heading=109&pitch=5&fov=80",
+   "result": "не видно",
+   "note": "нет панорамы"
+  },
+  {
+   "city": "asuncion",
+   "id": 2733,
+   "name": "Centro de Educación Permanente",
+   "rubric": "gobierno",
+   "lat": -25.2787,
+   "lon": -57.65039,
+   "where": "Teniente Pedro Rodi / Río de La Plata ~50m",
+   "src": "osm",
+   "vp": [
+    -25.278664,
+    -57.650216
+   ],
+   "heading": 257,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.278664,-57.650216&heading=257&pitch=5&fov=80",
+   "result": "не видно",
+   "note": "панорама не загрузилась"
+  },
+  {
+   "city": "asuncion",
+   "id": 1959,
+   "name": "Restaurant Oriental",
+   "rubric": "gastronomia",
+   "lat": -25.29702,
+   "lon": -57.62176,
+   "where": "República Francesa / José Asunción Flores ~56m",
+   "src": "osm",
+   "vp": [
+    -25.29695,
+    -57.62186
+   ],
+   "heading": 128,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.296950,-57.621860&heading=128&pitch=5&fov=80",
+   "result": "да",
+   "note": "вывеска «Restaurant Oriental»"
+  },
+  {
+   "city": "asuncion",
+   "id": 2032,
+   "name": "It's coffee timwe",
+   "rubric": "gastronomia",
+   "lat": -25.30335,
+   "lon": -57.55868,
+   "where": "Coronel Juan Antonio Escurra / Carlos Guido Spano ~9m",
+   "src": "osm",
+   "vp": [
+    -25.303321,
+    -57.558724
+   ],
+   "heading": 126,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.303321,-57.558724&heading=126&pitch=5&fov=80",
+   "result": "нет",
+   "note": "угол со строительной площадкой"
+  },
+  {
+   "city": "asuncion",
+   "id": 5420,
+   "name": "La Vienesa Centro",
+   "rubric": "gastronomia",
+   "lat": -25.28275,
+   "lon": -57.63674,
+   "where": "Oliva / Juan Bautista Alberdi ~4m",
+   "src": "ov",
+   "vp": [
+    -25.282756,
+    -57.636743
+   ],
+   "heading": 28,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.282756,-57.636743&heading=28&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "кафе на углу, вывеска похожа"
+  },
+  {
+   "city": "lambare",
+   "id": 574,
+   "name": "Sing Bar Karaoke",
+   "rubric": "gastronomia",
+   "lat": -25.34106,
+   "lon": -57.60505,
+   "where": "Avenida Augusto Roa Bastos / Alejandro Ravizza ~21m",
+   "src": "ov",
+   "vp": [
+    -25.341063,
+    -57.605061
+   ],
+   "heading": 73,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.341063,-57.605061&heading=73&pitch=5&fov=80",
+   "result": "не видно",
+   "note": "объект далеко от дороги"
+  },
+  {
+   "city": "asuncion",
+   "id": 3562,
+   "name": "Western Union",
+   "rubric": "bancos",
+   "lat": -25.28959,
+   "lon": -57.6179,
+   "where": "Saturio Ríos / Río de Janeiro ~56m",
+   "src": "ov",
+   "vp": [
+    -25.289578,
+    -57.617915
+   ],
+   "heading": 131,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.289578,-57.617915&heading=131&pitch=5&fov=80",
+   "result": "нет",
+   "note": "жилые дома"
+  },
+  {
+   "city": "asuncion",
+   "id": 4650,
+   "name": "Capitão Bar Asunción",
+   "rubric": "gastronomia",
+   "lat": -25.28548,
+   "lon": -57.57683,
+   "where": "Avenida España / Melvin Jones ~10m",
+   "src": "ov",
+   "vp": [
+    -25.285388,
+    -57.576809
+   ],
+   "heading": 192,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.285388,-57.576809&heading=192&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "торговый ряд с баром (панорама пользователя)"
+  },
+  {
+   "city": "asuncion",
+   "id": 3839,
+   "name": "Machu Picchu Resto Bar",
+   "rubric": "gastronomia",
+   "lat": -25.29479,
+   "lon": -57.56028,
+   "where": "Doctor Antolín Irala / Coronel Felix Cabrera ~50m",
+   "src": "ov",
+   "vp": [
+    -25.29457,
+    -57.560162
+   ],
+   "heading": 206,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.294570,-57.560162&heading=206&pitch=5&fov=80",
+   "result": "нет",
+   "note": "жилой дом"
+  },
+  {
+   "city": "nemby",
+   "id": 286,
+   "name": "Colegio Técnico Pykasu",
+   "rubric": "escuelas",
+   "lat": -25.42537,
+   "lon": -57.53756,
+   "where": "Ruta Nacional Mariscal López (Acceso Sur) / 7 de Julio ~111m",
+   "src": "ov",
+   "vp": [
+    -25.425422,
+    -57.537851
+   ],
+   "heading": 79,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.425422,-57.537851&heading=79&pitch=5&fov=80",
+   "result": "нет",
+   "note": "магазины и салон красоты"
+  },
+  {
+   "city": "asuncion",
+   "id": 5449,
+   "name": "Cabildo de Asuncion",
+   "rubric": "gobierno",
+   "lat": -25.27964,
+   "lon": -57.63334,
+   "where": "Florencio Villamayor / Pasillo Maracana ~58m",
+   "src": "ov",
+   "vp": [
+    -25.279303,
+    -57.633115
+   ],
+   "heading": 211,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.279303,-57.633115&heading=211&pitch=5&fov=80",
+   "result": "не видно",
+   "note": "нет панорамы; это Кабильдо — дубль записи OSM в другой рубрике"
+  },
+  {
+   "city": "san-lorenzo",
+   "id": 1445,
+   "name": "Supermercado San Justo",
+   "rubric": "supermercados",
+   "lat": -25.30074,
+   "lon": -57.53017,
+   "where": "Cnel. Feliciano Duarte / 12 de Octubre ~13m",
+   "src": "ov",
+   "vp": [
+    -25.300786,
+    -57.530129
+   ],
+   "heading": 321,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.300786,-57.530129&heading=321&pitch=5&fov=80",
+   "result": "вероятно",
+   "note": "продуктовый магазин с акциями на витрине, название не читается"
+  },
+  {
+   "city": "itaugua",
+   "id": 170,
+   "name": "Estanzuela Eco Lodge",
+   "rubric": "alojamiento",
+   "lat": -25.33977,
+   "lon": -57.34656,
+   "where": "",
+   "src": "ov",
+   "vp": [
+    -25.33977,
+    -57.34656
+   ],
+   "heading": 0,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.339770,-57.346560&heading=0&pitch=5&fov=80",
+   "result": "не видно",
+   "note": "нет панорамы"
+  },
+  {
+   "city": "luque",
+   "id": 1005,
+   "name": "Ministerio Internacional Temporada de Gloria",
+   "rubric": "iglesias",
+   "lat": -25.28659,
+   "lon": -57.48153,
+   "where": "Félix Germán Pérez / Alejandro Guanes ~49m",
+   "src": "ov",
+   "vp": [
+    -25.286638,
+    -57.481531
+   ],
+   "heading": 1,
+   "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-25.286638,-57.481531&heading=1&pitch=5&fov=80",
+   "result": "не видно",
+   "note": "склад/зал без вывески"
+  }
+ ]
+}

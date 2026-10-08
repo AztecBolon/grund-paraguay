@@ -290,5 +290,12 @@
    "decision": "separate",
    "note": "разные названия"
   }
+ ],
+ "rubric_overrides": [
+  {
+   "name": "Serpyl Color",
+   "rubric": "other",
+   "note": "магазин красок, не торговый центр (проверка Street View 08.10.2026, объект №48)"
+  }
  ]
 }
