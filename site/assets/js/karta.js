@@ -586,8 +586,19 @@
         var o = all[0].items.filter(function (x) { return x.code === P.get('t'); })[0];
         if (!o) return;
         var item = { type: 'terr', o: o, title: o.name, alt: LANG === 'ru' ? o.name_ru : '', sub: T.k[o.kind] + (o.parent ? ' · ' + o.parent : ''), lon: o.lon, lat: o.lat, bbox: o.bbox, src: ['terr'] };
+        if (P.get('rb') && R[P.get('rb')]) {   // ссылка со страницы рубрики: территория + фильтр рубрики
+          if (!/map=/.test(location.hash)) map.fitBounds(o.bbox, { padding: panelPad(), maxZoom: 14, duration: 0 });
+          PYMap.highlight(map, o.code);
+          var chip = chipsEl.querySelector('[data-rb="' + P.get('rb') + '"]');
+          if (chip) map.once('idle', function () { chip.click(); });
+          return;
+        }
         select(item, !/map=/.test(location.hash));
       });
+    } else if (P.get('ll')) {   // точка объекта со страницы объекта
+      var ll = P.get('ll').split(',').map(Number);
+      if (ll.length === 2 && isFinite(ll[0]) && isFinite(ll[1]))
+        select({ type: 'obj', title: P.get('n') || T.point, rubric: 'other', lon: ll[0], lat: ll[1], src: [], o: null }, true);
     } else if (P.get('q')) {
       qEl.value = P.get('q');
       search(qEl.value);

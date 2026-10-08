@@ -6,7 +6,7 @@ raw → манифесты → OSM → INE → Overture (если есть) → 
 Сайт после этого: python3 site/build-scripts/build_all.py (только стандартная библиотека Python)."""
 import subprocess, sys, os, time
 HERE = os.path.dirname(os.path.abspath(__file__))
-for step in ["register_raw.py", "extract_osm.py", "normalize_ine.py", "normalize_overture.py", "measure.py", "prepare_site_territorios.py", "build_search.py"]:
+for step in ["register_raw.py", "extract_osm.py", "normalize_ine.py", "normalize_overture.py", "measure.py", "prepare_site_territorios.py", "prepare_site_ciudad.py", "build_search.py"]:
     t = time.time(); print(f"== {step}")
     r = subprocess.run([sys.executable, os.path.join(HERE, step)])
     if r.returncode:

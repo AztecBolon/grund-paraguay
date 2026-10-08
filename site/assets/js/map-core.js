@@ -15,6 +15,11 @@
     policia:       { color: '#1F3A93', ru: 'Полиция',        es: 'Policía' },
     gobierno:      { color: '#3B3FA6', ru: 'Госорганы',      es: 'Gobierno' },
     transporte:    { color: '#0E8A9A', ru: 'Транспорт',      es: 'Transporte' },
+    alojamiento:   { color: '#C2417A', ru: 'Гостиницы',      es: 'Alojamiento' },
+    combustible:   { color: '#5B6B2E', ru: 'АЗС',            es: 'Combustible' },
+    iglesias:      { color: '#7B5E3B', ru: 'Храмы',          es: 'Iglesias' },
+    compras:       { color: '#B4541F', ru: 'Торговые центры', es: 'Centros comerciales' },
+    parques:       { color: '#3E8E3A', ru: 'Парки',          es: 'Plazas y parques' },
     other:         { color: '#7A7F8C', ru: 'Другое',         es: 'Otros' }
   };
 
@@ -166,7 +171,7 @@
       container: container,
       style: style(opts.base, opts.lang),
       bounds: opts.bbox || [-62.65, -27.61, -54.25, -19.29],
-      fitBoundsOptions: { padding: opts.padding || 24 },
+      fitBoundsOptions: { padding: opts.padding || 24, maxZoom: opts.maxFitZoom || 22 },
       maxBounds: [-66, -30, -51, -16],
       hash: opts.hash || false,
       attributionControl: false,

@@ -22,8 +22,20 @@
         holder.innerHTML = '';
         holder.classList.add('on');
         var bb = JSON.parse(box.getAttribute('data-bbox'));
-        var map = PYMap.create(holder, { base: root, lang: document.documentElement.lang, bbox: bb, padding: 20, cooperative: true });
-        map.on('load', function () { PYMap.highlight(map, box.getAttribute('data-code')); });
+        var map = PYMap.create(holder, { base: root, lang: document.documentElement.lang, bbox: bb, padding: 20, cooperative: true, maxFitZoom: 17 });
+        var gj = box.querySelector('script[type="application/geo+json"]');
+        map.on('load', function () {
+          if (box.getAttribute('data-code')) PYMap.highlight(map, box.getAttribute('data-code'));
+          if (gj) {   // улица (линия) или объект (точка) — этап 4
+            map.addSource('feat', { type: 'geojson', data: JSON.parse(gj.textContent) });
+            map.addLayer({ id: 'feat-line-case', type: 'line', source: 'feat', filter: ['!=', ['geometry-type'], 'Point'],
+              layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#fff', 'line-width': 9 } });
+            map.addLayer({ id: 'feat-line', type: 'line', source: 'feat', filter: ['!=', ['geometry-type'], 'Point'],
+              layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#3B3FA6', 'line-width': 5 } });
+            map.addLayer({ id: 'feat-pt', type: 'circle', source: 'feat', filter: ['==', ['geometry-type'], 'Point'],
+              paint: { 'circle-radius': 9, 'circle-color': '#3B3FA6', 'circle-stroke-color': '#fff', 'circle-stroke-width': 3 } });
+          }
+        });
         btn.hidden = true;
       })
       .catch(function () { btn.disabled = false; });

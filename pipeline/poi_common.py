@@ -2,7 +2,8 @@
 # -*- coding: utf-8 -*-
 """Объекты для карты и поиска — отдельно по источникам (INE / OSM / Overture), только внутри Парагвая.
 
-Рубрики карты: escuelas, salud, farmacias, bancos, supermercados, gastronomia, policia, gobierno, transporte, other.
+Рубрики карты: escuelas, salud, farmacias, bancos, supermercados, gastronomia, policia, gobierno, transporte,
+alojamiento, combustible, iglesias, compras, parques (последние пять — пилот этапа 4, на согласование), other.
 Порог Overture (калибровка этапа 1): 0,5 — farmacias, bancos, salud, escuelas; 0,7 — остальные.
 Слияние источников не делается здесь (ODbL): дубликаты убираются при показе (≤150 м и похожее название).
 """
@@ -13,7 +14,8 @@ import geopandas as gpd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = lambda *p: os.path.join(ROOT, "data", "build", *p)
 
-INE_RUB = {"educacion": "escuelas", "salud_publica": "salud", "policia": "policia", "municipalidad": "gobierno", "gobernacion": "gobierno"}
+INE_RUB = {"educacion": "escuelas", "salud_publica": "salud", "policia": "policia", "municipalidad": "gobierno", "gobernacion": "gobierno",
+           "plaza_parque": "parques"}
 
 def osm_rubric(k, v):
     if k == "amenity":
@@ -25,6 +27,11 @@ def osm_rubric(k, v):
         if v == "police": return "policia"
         if v == "townhall": return "gobierno"
         if v in ("bus_station", "ferry_terminal"): return "transporte"
+        if v == "fuel": return "combustible"
+        if v == "place_of_worship": return "iglesias"
+    if k == "tourism" and v in ("hotel", "hostel", "guest_house", "motel", "apartment"): return "alojamiento"
+    if k == "leisure" and v in ("park", "nature_reserve"): return "parques"
+    if k == "shop" and v in ("mall", "department_store"): return "compras"
     if k == "healthcare": return "salud"
     if k == "shop" and v in ("supermarket", "convenience", "greengrocer", "butcher", "bakery"): return "supermercados"
     if k == "office" and v == "government": return "gobierno"
@@ -32,11 +39,15 @@ def osm_rubric(k, v):
 
 OV = {
     "escuelas": {"school", "elementary_school", "high_school", "preschool", "public_school", "private_school", "middle_school", "college_university"},
-    "salud": {"hospital", "doctors_office", "dental_clinic", "medical_center", "health_care", "pediatric_clinic", "clinic"},
+    "salud": {"hospital", "doctors_office", "dental_clinic", "medical_center", "health_care", "pediatric_clinic", "clinic",
+              "laboratory_testing", "diagnostic_imaging", "medical_laboratory"},
     "farmacias": {"pharmacy"}, "bancos": {"bank", "bank_or_credit_union", "atm", "currency_exchange"},
     "supermercados": {"grocery_store", "supermarket", "convenience_store"},
     "gastronomia": {"restaurant", "cafe", "coffee_shop", "fast_food_restaurant", "pizza_restaurant", "burger_restaurant", "bar"},
     "policia": {"police_station"}, "gobierno": {"government_office", "town_hall"}, "transporte": {"bus_station"},
+    "alojamiento": {"hotel", "lodging", "motel", "hostel", "bed_and_breakfast", "guest_house", "resort"},
+    "combustible": {"gas_station"}, "iglesias": {"christian_place_of_worship", "church_cathedral", "place_of_worship"},
+    "compras": {"shopping_mall", "department_store"}, "parques": {"park", "plaza"},
 }
 OV_THRESH = {"farmacias": 0.5, "bancos": 0.5, "salud": 0.5, "escuelas": 0.5}
 
@@ -57,6 +68,22 @@ def poi_sources():
     ine = gpd.read_parquet(B("ine", "ine_poi.parquet"))
     ine = ine[ine.rubric.isin(INE_RUB)].copy()
     ine["rubric_map"] = ine.rubric.map(INE_RUB)
+    # В слоях INE в поле name — название (школы) или место (медпункты, полиция), а вид учреждения — в поле type.
+    # Полное название = вид + название: «Escuela Basica Nro 660 San Francisco y San Blas», «Hospital Regional Encarnacion».
+    def compose(n, t, r):
+        n = n if isinstance(n, str) else ""
+        t = t if isinstance(t, str) else ""
+        if r == "municipalidad":
+            return f"{n} — {t}" if n and t and t.upper() not in n.upper() else (n or t)
+        if r in ("educacion", "salud_publica", "policia") and t and not n.upper().startswith(t.upper()):
+            return f"{t} {n}".strip()
+        return n
+    ine["name"] = [compose(n, t, r) for n, t, r in zip(ine["name"], ine["type"], ine.rubric)]
+    # у площадей и парков INE в названии нет слова «Plaza»/«Parque» — оно в поле типа; без названия — не объект
+    pl = ine.rubric == "plaza_parque"
+    ine.loc[pl & ine["name"].isna(), "name"] = ""
+    ine.loc[pl & (ine["name"] != ""), "name"] = [t.title() + " " + n if isinstance(t, str) and not n.upper().startswith(t.upper()) else n
+                                                 for t, n in zip(ine.loc[pl & (ine["name"] != ""), "type"], ine.loc[pl & (ine["name"] != ""), "name"])]
     ine = ine.reset_index(drop=True)
     out["poi_ine"] = pd.DataFrame({"id": "ine:" + ine.index.astype(str), "rubric": ine.rubric_map, "name": ine["name"].fillna(""),
                                    "type": ine["type"].fillna(""), "lon": ine.geometry.x, "lat": ine.geometry.y})

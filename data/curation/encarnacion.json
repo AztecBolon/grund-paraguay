@@ -1,0 +1,294 @@
+{
+ "_doc": "Ручная модерация пар-кандидатов в дубли (этап 4). merge — один и тот же объект в разных источниках; separate — разные объекты. Решения агента по названию и расстоянию, без выезда на место; спорные пары оставлены без решения и перечислены в отчёте.",
+ "date": "2026-10-06",
+ "pairs": [
+  {
+   "a": "Comisaría 1ra Encarnación",
+   "b": "Comisaría Primera",
+   "decision": "merge",
+   "note": "1ra = Primera, 14 м"
+  },
+  {
+   "a": "Comisaria 1ra de Encarnacion",
+   "b": "Comisaría Primera",
+   "decision": "merge",
+   "note": "1ra = Primera, 14 м"
+  },
+  {
+   "a": "Class Apart Hotel",
+   "b": "Clases Apart",
+   "decision": "merge",
+   "note": "опечатка, 15 м"
+  },
+  {
+   "a": "Casa de la Y",
+   "b": "Caaa de la Y",
+   "decision": "merge",
+   "note": "опечатка в OSM, 13 м"
+  },
+  {
+   "a": "Alojamiento Turistico Castillo",
+   "b": "Posada Turística Castillo",
+   "decision": "merge",
+   "note": "3 м, одно название заведения"
+  },
+  {
+   "a": "Plastienvase S.R.L",
+   "b": "Plastiembase",
+   "decision": "merge",
+   "note": "опечатка, 14 м"
+  },
+  {
+   "a": "Departamento de Identificaciones",
+   "b": "Policía Nacional Deparamento de Identificaciones",
+   "decision": "merge",
+   "note": "17 м"
+  },
+  {
+   "a": "Iglesia Catedral",
+   "b": "Catedral de Nuestra Señora de la Encarnación",
+   "decision": "merge",
+   "note": "19 м"
+  },
+  {
+   "a": "Hostel Travel",
+   "b": "HOTEL TRAVEL ENCARNACIÓN",
+   "decision": "merge",
+   "note": "5 м"
+  },
+  {
+   "a": "Iglesia Centro Familiar de Adoracion",
+   "b": "Iglesia CFA Enc",
+   "decision": "merge",
+   "note": "CFA — аббревиатура, 5 м"
+  },
+  {
+   "a": "parque nacional Quiteria Encarnacion",
+   "b": "Plaza QUITERIA",
+   "decision": "merge",
+   "note": "49 м, одно место"
+  },
+  {
+   "a": "Fusion Cheff Pizza & Roof",
+   "b": "Fusion Chef",
+   "decision": "merge",
+   "note": "17 м"
+  },
+  {
+   "a": "Hospedaje Los Amigos",
+   "b": "Hospedaje Florida",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Hotel Paraná",
+   "b": "Serpyl Plaza Hotel",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Cambios Alberdi",
+   "b": "Cambios Chaco",
+   "decision": "separate",
+   "note": "разные обменники"
+  },
+  {
+   "a": "Gardenia Hotel",
+   "b": "Apart Hotel del Río",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Dra. Liz Paola Ramírez - Odontología Integral",
+   "b": "Patricia  Semeniuk  Odontología Integral",
+   "decision": "separate",
+   "note": "разные врачи"
+  },
+  {
+   "a": "Sun Rooftop Encarnación",
+   "b": "Bruce Rooftop Bar",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Facultad de Ciencias y Tecnologia",
+   "b": "Facultad de Ciencias Juridicas",
+   "decision": "separate",
+   "note": "разные факультеты"
+  },
+  {
+   "a": "Torres Odontología",
+   "b": "Somel Clinic odontología",
+   "decision": "separate",
+   "note": "разные клиники"
+  },
+  {
+   "a": "Chomyn odontologia",
+   "b": "Dra. Natalia Cabral - Odontología",
+   "decision": "separate",
+   "note": "разные клиники"
+  },
+  {
+   "a": "Hospedaje Carlitos Encarnacion",
+   "b": "Hospedaje Los Amigos",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Hospedaje Carlitos Encarnacion",
+   "b": "Hospedaje Florida",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Dirección De Policía De Itapua",
+   "b": "JEFATURA DE LA POLICIA COMANDANCIA DE LA POLICIA NACIONAL-ITAPUA",
+   "decision": "merge",
+   "note": "одно здание департаментской полиции, 16 м"
+  },
+  {
+   "a": "Jefatura de la policia de Itapua",
+   "b": "JEFATURA DE LA POLICIA COMANDANCIA DE LA POLICIA NACIONAL-ITAPUA",
+   "decision": "merge",
+   "note": "то же учреждение"
+  },
+  {
+   "a": "Universidad Católica \"Nuestra Señora de la Asunción",
+   "b": "UNIVERSIDAD CATOLICA DE ITAPUA UCI",
+   "decision": "merge",
+   "note": "кампус UC в Итапуа, 37 м"
+  },
+  {
+   "a": "Colegio Luz y Vida",
+   "b": "ESCUELA BASICA NRO 6177 LUZ Y VIDA",
+   "decision": "merge",
+   "note": "7 м, одно учебное заведение"
+  },
+  {
+   "a": "Colegio Girasoles",
+   "b": "ESCUELA BASICA NRO 5930 GIRASOLES",
+   "decision": "merge",
+   "note": "9 м"
+  },
+  {
+   "a": "Formacion Docente Inicial y en Servicio del CREEncarnacion",
+   "b": "INSTITUTO DE FORMACION DOCENTE GENERAL PATRICIO ESCOBAR",
+   "decision": "merge",
+   "note": "институт при CRE Gral. Patricio Escobar, 17 м"
+  },
+  {
+   "a": "IPS - Encarnacion Hospital",
+   "b": "INSTITUTO DE PREVISION SOCIAL ENCARNACION",
+   "decision": "merge",
+   "note": "IPS = Instituto de Previsión Social, 21 м"
+  },
+  {
+   "a": "Consultorio Odontológico Petta Borecki",
+   "b": "R. Petta Odontologia Especializada",
+   "decision": "merge",
+   "note": "та же клиника, 17 м"
+  },
+  {
+   "a": "quincho del hotel",
+   "b": "De la Costa Hotel",
+   "decision": "merge",
+   "note": "часть гостиницы, не отдельный объект"
+  },
+  {
+   "a": "Tinglado De La Junta Municipal",
+   "b": "ENCARNACION — JUNTA MUNICIPAL",
+   "decision": "separate",
+   "note": "навес и само учреждение"
+  },
+  {
+   "a": "Hospital Policlinico",
+   "b": "HOSPITAL PEDIATRICO ENCARNACION",
+   "decision": "separate",
+   "note": "разные отделения"
+  },
+  {
+   "a": "Fusion Cheff Pizza & Roof",
+   "b": "Pizza Cheff Beach",
+   "decision": "separate",
+   "note": "разные заведения"
+  },
+  {
+   "a": "Policía Nacional Deparamento de Identificaciones",
+   "b": "Jefatura de Policia",
+   "decision": "separate",
+   "note": "разные службы"
+  },
+  {
+   "a": "Oficina De Policía del Interior",
+   "b": "Jefatura de Policia",
+   "decision": "separate",
+   "note": "разные службы"
+  },
+  {
+   "a": "ESCUELA BASICA NRO 6177 LUZ Y VIDA",
+   "b": "ESCUELA BASICA NRO 8288 COCOMIEL",
+   "decision": "separate",
+   "note": "разные номера школ"
+  },
+  {
+   "a": "ESCUELA BASICA NRO 3152 MARIA AUXILIADORA",
+   "b": "COLEGIO NACIONAL MARIA AUXILIADORA",
+   "decision": "separate",
+   "note": "в INE — разные уровни обучения, отдельные записи"
+  },
+  {
+   "a": "COLEGIO PRIVADO SUBVENCIONADO SAN ROQUE GONZALEZ DE SANTA CRUZ",
+   "b": "ESCUELA BASICA NRO 1102 SAN ROQUE GONZALEZ DE SANTA CRUZ",
+   "decision": "separate",
+   "note": "в INE — разные уровни обучения"
+  },
+  {
+   "a": "ESCUELA BASICA NRO 7615 ANTONIO PROVOLO",
+   "b": "CENTRO EDUCATIVO INTEGRAL NRO 25 PRIVADO SUBVENCIONADO ANTONIO PROVOLO",
+   "decision": "separate",
+   "note": "в INE — разные записи"
+  },
+  {
+   "a": "Clínica Dental Dra. Osar",
+   "b": "Dra. Luna Delgado Solis",
+   "decision": "separate",
+   "note": "разные врачи"
+  },
+  {
+   "a": "RH+ Laboratorio de Analisis Clinicos",
+   "b": "Laboratorio Irala Cantaluppi ",
+   "decision": "separate",
+   "note": "разные лаборатории"
+  },
+  {
+   "a": "Hospedaje buena vista",
+   "b": "Hospedaje Florida",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Hospedaje buena vista",
+   "b": "Hospedaje Los Amigos",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Hospedaje Carlitos Encarnacion",
+   "b": "Hospedaje buena vista",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Hotel Gardenia",
+   "b": "Apart Hotel del Río",
+   "decision": "separate",
+   "note": "разные названия"
+  },
+  {
+   "a": "Del Rio Apart Hotel",
+   "b": "Gardenia Hotel",
+   "decision": "separate",
+   "note": "разные названия"
+  }
+ ]
+}

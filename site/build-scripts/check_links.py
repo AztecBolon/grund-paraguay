@@ -52,7 +52,7 @@ for fname in html_files:
         if not os.path.exists(os.path.join(ROOT, rel)):
             errors.append(f"[{fname}] broken link -> {url}  (resolved: {rel})")
             continue
-        if anchor and anchor not in ids_of(rel):
+        if anchor and not anchor.startswith("map=") and anchor not in ids_of(rel):   # #map=z/lat/lon — положение карты, не якорь
             errors.append(f"[{fname}] broken anchor -> {url}  (#{anchor} not in {rel})")
 
 for fname in css_files:

@@ -32,11 +32,12 @@ SLUGS = {
     "o-dannykh": {"ru": "o-dannykh.html", "es": "sobre-los-datos.html"},
     "territorii": {"ru": "territorios/index.html", "es": "territorios/index.html"},
     "karta":     {"ru": "karta/index.html", "es": "mapa/index.html"},
+    "obekty":    {"ru": "calles-y-lugares/index.html", "es": "calles-y-lugares/index.html"},
 }
 
 # Пункты меню видны, только когда раздел опубликован (решение этапа 0, п.7).
 # Полный порядок: home, territorii, obekty, karta, immigrantam, o-dannykh.
-NAV_ORDER = ["home", "territorii", "karta", "o-dannykh"]
+NAV_ORDER = ["home", "territorii", "obekty", "karta", "o-dannykh"]
 
 NAV_LABELS = {
     "ru": {"home": "Главная", "territorii": "Территории", "obekty": "Улицы и объекты",

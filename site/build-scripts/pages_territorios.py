@@ -266,8 +266,20 @@ def muni_block(r, lang):
                   + f' <a class="muted" href="{osm(m)}" rel="nofollow">{t["on_osm"]}</a></li>' for m in ms)
     return f'<section class="card" id="municipalidad"><h2>{t["muni_h"]}</h2><p class="muted">{t["muni_txt"]}:</p><ul class="near">{lis}</ul></section>'
 
-def streets_block(r, lang):
+def streets_block(r, lang, ps=None):
     t = T[lang]; st = r.get("streets") or []
+    import pages_ciudad
+    city, linked = pages_ciudad.district_streets(r["code"], None)
+    if linked:   # у города свои страницы улиц (этап 4) — ссылки вместо простого списка INE
+        groups = defaultdict(list)
+        for n, pid in linked:
+            groups[first_letter(n) or "#"].append((n, pid))
+        det = "".join(f'<details><summary>{L} <span class="muted">{len(v)}</span></summary><ul class="cols">'
+                      + "".join(f'<li><a href="{rel(ps, slug(pid, lang))}">{E(n)}</a></li>' for n, pid in v) + "</ul></details>"
+                      for L, v in sorted(groups.items(), key=lambda kv: (kv[0] == "#", LETTERS.index(kv[0]) if kv[0] in LETTERS else 99)))
+        links = (f'<p><a href="{rel(ps, slug(f"c:{city}:calles", lang))}">{pages_ciudad.T[lang]["city_streets_link"].format(city=("Энкарнасьона" if city == "encarnacion" else r.get("name_ru") or r["name"]) if lang == "ru" else r["name"])}</a> · '
+                 f'<a href="{rel(ps, slug(f"c:{city}:lugares", lang))}">{pages_ciudad.T[lang]["city_places_link"]}</a></p>')
+        return f'<section class="card" id="calles"><h2>{t["streets_h"]} <span class="count">{fmt(len(linked), lang)}</span></h2>{links}{det}</section>' 
     if not st:
         return f'<section class="card" id="calles"><h2>{t["streets_h"]}</h2><p class="muted">{t["streets_none"]}</p></section>'
     groups = defaultdict(list)
@@ -302,6 +314,8 @@ def build():
         if code not in skip:
             register(f"t:{code}", {l: tslug(code) for l in LANGS})
     register("territorii", {l: "territorios/index.html" for l in LANGS})
+    import pages_ciudad
+    pages_ciudad.register_all(recs)
 
     n = 0
     for lang in LANGS:
@@ -330,7 +344,9 @@ def build():
             main += infra_block(r, lang)
             main += children_block(r, recs, lang, ps, tslug)
             if r["level"] == "distrito":
-                main += streets_block(r, lang)
+                main += streets_block(r, lang, ps)
+            if r["level"] == "barrio_localidad":
+                main += pages_ciudad.barrio_block(code, lang, ps)
             main += sources_block(r, meta, lang)
             up_root = "../" * ps.count("/") + "../"
             aside = (f'<div class="card mapcard" data-terr-map data-root="{up_root}" data-code="{r["code"]}" data-bbox="{json.dumps(r["bbox"])}">'
@@ -364,6 +380,7 @@ def build():
                  head_extra='<script defer src="{up}../assets/js/terr-map.js"></script>\n')
             n += 1
         build_index(recs, lang, tslug, skip)
+    pages_ciudad.build(recs, maps)
     print(f"territorios: {n} страниц")
 
 def build_index(recs, lang, tslug, skip):
