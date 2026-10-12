@@ -16,7 +16,7 @@
 import gzip, json, os, html, re
 from urllib.parse import quote
 from collections import defaultdict, Counter
-from build import (DOMAIN, LANGS, page, register, slug, rel, breadcrumbs, schema_breadcrumb, icon)
+from build import (DOMAIN, LANGS, page, register, slug, rel, breadcrumbs, schema_breadcrumb, icon, ad_slot)
 from pages_territorios import fmt, first_letter, LETTERS, display_name
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -45,6 +45,7 @@ RUB = {   # ключ: (slug ES, RU, ES, тип schema.org)
     "iglesias":      ("iglesias", "Храмы", "Iglesias y templos", "PlaceOfWorship"),
     "compras":       ("centros-comerciales", "Торговые центры", "Centros comerciales", "ShoppingCenter"),
     "parques":       ("plazas-y-parques", "Площади и парки", "Plazas y parques", "Park"),
+    "escribanias":   ("escribanias", "Нотариусы (escribanías)", "Escribanías", "Notary"),
 }
 RUB_ORDER = list(RUB)
 SRC = {
@@ -106,6 +107,7 @@ T = {
     pat_loc_osm="точка по OpenStreetMap", pat_loc_approx="точка приблизительная: по перекрёстку из адреса в документе", pat_loc_none="место на карте не указываем: в документе нет адреса или здание не удалось однозначно найти",
     pat_doc="документ", pat_addr="Адрес в документе", pat_near="Рядом", pat_note="Статус «объявлен наследием» указан по публикациям SNC. Возможны более поздние решения, которых нет на сайте SNC. Сайт не официальный.",
     pat_link="Наследие и исторический центр →",
+    immig_link="Иммигрантам: миграционная служба, документы, консульства, погранпереходы →",
 ),
 "es": dict(
     country="Paraguay", hub_title="Calles y lugares", streets="Calles", places="Lugares", street="Calle",
@@ -157,6 +159,7 @@ T = {
     pat_loc_osm="punto según OpenStreetMap", pat_loc_approx="punto aproximado: cruce de calles de la dirección del documento", pat_loc_none="sin punto en el mapa: el documento no tiene dirección o el edificio no se pudo ubicar con certeza",
     pat_doc="documento", pat_addr="Dirección en el documento", pat_near="Cerca", pat_note="El estado de «declarado» se basa en las publicaciones de la SNC; puede haber resoluciones posteriores no publicadas en su sitio. Este no es un sitio oficial.",
     pat_link="Patrimonio y Centro Histórico →",
+    immig_link="Para inmigrantes: Migraciones, documentos, consulados, pasos fronterizos →",
 ),
 }
 
@@ -420,7 +423,7 @@ def build_city(city, d, recs):
             body = f'''<div class="layout terr">
   {crumbs(ps, [(t["streets"], rel(ps, slug(f"c:{city}:calles", lang))), (E(s["name"]), None)])}
   <header class="terr-head"><p class="kicker">{kicker}</p><h1 class="page-h1">{E(s["name"])}</h1>{sub}<p class="lead">{lead}</p></header>
-  <div class="terr-grid"><div class="terr-main">{ob}{cr}{br}{src}</div><aside class="terr-aside">{aside}</aside></div>
+  <div class="terr-grid"><div class="terr-main">{ob}{cr}{br}{src}</div><aside class="terr-aside">{aside}{ad_slot(lang)}</aside></div>
 </div>'''
             if lang == "ru":
                 title = f'{s["name"]} — улица в {city_prep}: объекты, перекрёстки, барио'
@@ -445,6 +448,7 @@ def build_city(city, d, recs):
                 f'<p class="lead">{t["places_lead"].format(n=fmt(len(O), lang), r=len(by_rub))}</p><div class="hub-grid">{cards}</div>'
                 f'<p><a href="{rel(ps, slug(f"c:{city}:calles", lang))}">{t["city_streets_link"].format(city=city_gen)}</a></p>'
                 + (f'<p><a href="{rel(ps, slug("c:asuncion:patrimonio", lang))}">{t["pat_link"]}</a></p>' if city == "asuncion" and os.path.exists(PAT_FILE) else "")
+                + f'<p><a href="{rel(ps, slug("immigrantam", lang))}">{t["immig_link"]}</a></p>'
                 + f'<p class="muted">{t["obj_disclaimer"]}</p></div>')
         page(f"c:{city}:lugares", lang, E(title), E(t["places_desc"].format(city=city_gen, n=len(O), r=len(by_rub))), body,
              bc_schema([(t["places"], f"/{lang}/{ps[:-10]}")]), nav_active="obekty", quiet=True)
@@ -585,7 +589,7 @@ def build_city(city, d, recs):
             body = f'''<div class="layout terr">
   {crumbs(ps, [(t["places"], rel(ps, slug(f"c:{city}:lugares", lang))), (rl, rel(ps, slug(f"c:{city}:r:{o['rubric']}", lang))), (E(o["name"]), None)])}
   <header class="terr-head"><p class="kicker">{kicker}</p><h1 class="page-h1">{E(o["name"])}</h1>{sub}<p class="lead">{lead}</p></header>
-  <div class="terr-grid"><div class="terr-main">{wh}{ct}{tr}{near}{src}</div><aside class="terr-aside">{aside}</aside></div>
+  <div class="terr-grid"><div class="terr-main">{wh}{ct}{tr}{near}{src}</div><aside class="terr-aside">{aside}{ad_slot(lang)}</aside></div>
 </div>'''
             if lang == "ru":
                 title = f'{o["name"]} — {rl.lower()}, {city_nm}' + (f', {st["name"]}' if st else "")
@@ -686,7 +690,7 @@ def build_patrimonio(d, recs):
         body = f'''<div class="layout terr">
   {crumbs}
   <header class="terr-head"><h1 class="page-h1">{t["pat_h1"]}</h1><p class="lead">{t["pat_lead"]}</p></header>
-  <div class="terr-grid"><div class="terr-main">{"".join(secs)}<p class="muted">{t["pat_note"]}</p></div><aside class="terr-aside">{aside}</aside></div>
+  <div class="terr-grid"><div class="terr-main">{"".join(secs)}<p class="muted">{t["pat_note"]}</p></div><aside class="terr-aside">{aside}{ad_slot(lang)}</aside></div>
 </div>'''
         page("c:asuncion:patrimonio", lang, E(t["pat_title"]), E(t["pat_desc"]), body,
              schema_breadcrumb([(t["country"], f"/{lang}/territorios/"), (dist["name"], f"/{lang}/{dist_slug[:-10]}"), (t["pat_h1"], f"/{lang}/{ps[:-10]}")]),

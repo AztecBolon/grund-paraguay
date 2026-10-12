@@ -20,6 +20,7 @@
     iglesias:      { color: '#7B5E3B', ru: 'Храмы',          es: 'Iglesias' },
     compras:       { color: '#B4541F', ru: 'Торговые центры', es: 'Centros comerciales' },
     parques:       { color: '#3E8E3A', ru: 'Парки',          es: 'Plazas y parques' },
+    escribanias:   { color: '#6B4FA0', ru: 'Нотариусы',      es: 'Escribanías' },
     other:         { color: '#7A7F8C', ru: 'Другое',         es: 'Otros' }
   };
 

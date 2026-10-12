@@ -428,6 +428,7 @@ CENSUS_RUB = {
     "alojamiento": lambda d: d in ("HOTEL", "HOSPEDAJE", "HOSTAL", "POSADA", "APART HOTEL", "MOTEL", "HOSTEL", "PENSION"),
     "supermercados": lambda d: d in ("SUPERMERCADO", "AUTOSERVICIO", "MINI MERCADO", "MINIMERCADO", "HIPERMERCADO"),
     "bancos": lambda d: d in ("BANCO", "CASA DE CAMBIO", "CASA DE CAMBIOS", "CAMBIOS"),
+    "escribanias": lambda d: "ESCRIBAN" in d or "NOTAR" in d,   # «ESCRIBANIA», «ESCRIBANIA Y NOTARIA», «NOTARIADO»…
     "gastronomia": lambda d: d in ("RESTAURANTE", "PIZZERIA", "HAMBURGUESERIA", "COMEDOR", "LOMITERIA", "CAFETERIA", "BAR",
                                    "HELADERIA", "CHURRASQUERIA", "PARRILLADA", "COPETIN", "CONFITERIA", "SANDWICHERIA"),
 }

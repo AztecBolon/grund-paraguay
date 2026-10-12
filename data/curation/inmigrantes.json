@@ -1,0 +1,1015 @@
+{
+ "_about": "Раздел «Иммигрантам» (этап 6). Собрано вручную 12.10.2026. У каждой записи — источник (sources) и дата источника. Точки: osm — объект OpenStreetMap с тем же названием; approx — по перекрёстку из адреса в источнике; null — точку не ставим. Нет факта — поля нет.",
+ "sources": {
+  "dnm_oficinas": {
+   "title": "Dirección Nacional de Migraciones — Oficinas de Admisión de Extranjeros",
+   "url": "https://migraciones.gov.py/oficinas-de-admision-de-extranjeros/",
+   "date": "2026-09-08",
+   "date_kind": "modified"
+  },
+  "dnm_puestos": {
+   "title": "Dirección Nacional de Migraciones — Puestos de Control Migratorio",
+   "url": "https://migraciones.gov.py/puestos-de-control-migratorio/",
+   "date": "2026-09-24",
+   "date_kind": "modified"
+  },
+  "enc_transporte": {
+   "title": "Municipalidad de Encarnación — Servicios de Transporte",
+   "url": "https://encarnacion.gov.py/turismo/datos-utiles/servicios-de-transporte/",
+   "date": "2025-04-08",
+   "date_kind": "modified"
+  },
+  "asu_toa_2022": {
+   "title": "Municipalidad de Asunción — Terminal cuenta con una nueva línea de WhatsApp",
+   "url": "https://www.asuncion.gov.py/terminal-de-omnibus/terminal-cuenta-con-una-nueva-linea-de-whatsapp-para-consultas-y-sugerencias-de-sus-usuarios",
+   "date": "2022-05-18",
+   "date_kind": "published"
+  },
+  "osm": {
+   "title": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-10-03",
+   "date_kind": "data"
+  },
+  "asu_eba_2022": {
+   "title": "Municipalidad de Asunción — Terminal de Ómnibus (sección de noticias; cambio de nombre a «Estación de Buses de Asunción», 15/12/2022)",
+   "url": "https://www.asuncion.gov.py/category/terminal-de-omnibus",
+   "date": "2022-12-15",
+   "date_kind": "published"
+  },
+  "mre_integracion": {
+   "title": "Comisión Mixta Paraguayo-Brasileña del Segundo Puente Internacional sobre el Río Paraná — Comunicado (MRE)",
+   "url": "https://www.mre.gov.py/wp-content/uploads/2026/08/Comunicado-Comision-Mixta-Paraguayo-Brasilena-del-Segundo-Puente-Internacional-sobre-El-Rio-Parana.pdf",
+   "date": "2026-08-31",
+   "date_kind": "published"
+  },
+  "enc_pdf_2023": {
+   "title": "Municipalidad de Encarnación — Terminal de Ómnibus Encarnación, horario de salida (PDF, año 2023)",
+   "url": "https://encarnacion.gov.py/wp-content/uploads/2023/02/HORARIO-ACTUALIZADO-2023.pdf",
+   "date": "2023-02-01",
+   "date_kind": "published"
+  },
+  "mre_rusia": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Rusia",
+   "url": "https://www.mre.gov.py/rusia-federacion-de-rusia/",
+   "date": "2026-04-09",
+   "date_kind": "modified"
+  },
+  "mid_py": {
+   "title": "МИД России — Республика Парагвай (загранучреждения)",
+   "url": "https://mid.ru/ru/maps/py/",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "mre_ucrania": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Ucrania",
+   "url": "https://www.mre.gov.py/ucrania/",
+   "date": "2026-04-06",
+   "date_kind": "modified"
+  },
+  "mre_belarus": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Belarús",
+   "url": "https://www.mre.gov.py/belarus-republica-de-belarus/",
+   "date": "2026-04-08",
+   "date_kind": "modified"
+  },
+  "mre_kaz": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Kazajistán",
+   "url": "https://www.mre.gov.py/republica-de-kazajistan/",
+   "date": "2026-04-06",
+   "date_kind": "modified"
+  },
+  "mre_armenia": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Armenia",
+   "url": "https://www.mre.gov.py/armenia-republica-de-armenia/",
+   "date": "2026-04-08",
+   "date_kind": "modified"
+  },
+  "mre_georgia": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Georgia",
+   "url": "https://www.mre.gov.py/georgia/",
+   "date": "2026-04-06",
+   "date_kind": "modified"
+  },
+  "aa_py": {
+   "title": "Auswärtiges Amt — Paraguay: Vertretungen",
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/paraguay-node/paraguay-224968",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "diplo_asu": {
+   "title": "Embajada de Alemania en Asunción",
+   "url": "https://asuncion.diplo.de/py-es",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "mre_alemania": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Alemania",
+   "url": "https://www.mre.gov.py/4768-2/",
+   "date": "2026-05-05",
+   "date_kind": "modified"
+  },
+  "il_emb": {
+   "title": "Embajada de Israel en Paraguay",
+   "url": "https://new.embassies.gov.il/paraguay/es",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "mre_israel": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Israel",
+   "url": "https://www.mre.gov.py/israel-estado-de-israel/",
+   "date": "2026-09-07",
+   "date_kind": "modified"
+  },
+  "mre_argentina": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Argentina",
+   "url": "https://www.mre.gov.py/argentina-republica-argentina/",
+   "date": "2026-08-04",
+   "date_kind": "modified"
+  },
+  "mre_brasil": {
+   "title": "Ministerio de Relaciones Exteriores del Paraguay — representaciones de Brasil",
+   "url": "https://www.mre.gov.py/brasil-republica-federativa-del-brasil/",
+   "date": "2026-05-18",
+   "date_kind": "modified"
+  },
+  "basa_req": {
+   "title": "Banco Basa — Requisitos para Productos, Persona Física (PDF)",
+   "url": "https://www.bancobasa.com.py/storage/app/media/pdf/Requisitos/Requisitos_Productos-Personas_Fisicas.pdf",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "ueno_cuentas": {
+   "title": "ueno bank — ¿Qué tipos de cuenta hay?",
+   "url": "https://ayuda.ueno.com.py/article/que-tipos-de-cuenta-hay",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "pn_ident_contacto": {
+   "title": "Policía Nacional — Departamento de Identificaciones: Contacto",
+   "url": "https://www.policianacional.gov.py/identificaciones/contacto/",
+   "date": "2026-09-09",
+   "date_kind": "modified"
+  },
+  "pn_ident_horario": {
+   "title": "Policía Nacional — Identificaciones: Horario de atención",
+   "url": "https://www.policianacional.gov.py/identificaciones/horario-de-atencion/",
+   "date": "2026-02-27",
+   "date_kind": "modified"
+  },
+  "pn_ident_ext": {
+   "title": "Policía Nacional — Cédula de identidad por primera vez a extranjeros con radicación permanente",
+   "url": "https://www.policianacional.gov.py/identificaciones/cedula-de-identidad-por-primera-vez-a-extranjeros-con-radicacion-permanente/",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "pn_ident_itapua": {
+   "title": "Policía Nacional — Identificaciones, Departamento de Itapúa",
+   "url": "https://www.policianacional.gov.py/identificaciones/departamento-de-itapua/",
+   "date": "2022-08-10",
+   "date_kind": "modified"
+  },
+  "pn_ident_ap": {
+   "title": "Policía Nacional — Identificaciones, Departamento de Alto Paraná",
+   "url": "https://www.policianacional.gov.py/identificaciones/departamento-de-alto-parana/",
+   "date": "2025-03-21",
+   "date_kind": "modified"
+  },
+  "pn_antecedentes": {
+   "title": "Policía Nacional — Certificado de antecedentes policiales",
+   "url": "https://www.policianacional.gov.py/identificaciones/certificado-de-antecedentes-policiales/",
+   "date": "2026-02-17",
+   "date_kind": "modified"
+  },
+  "rc_home": {
+   "title": "Dirección General del Registro del Estado Civil — sitio oficial",
+   "url": "https://www.registrocivil.gov.py/",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "pj_rc_enc": {
+   "title": "Poder Judicial — Se habilitó oficina del Registro del Estado Civil en el Palacio de Justicia de Encarnación",
+   "url": "https://www.pj.gov.py/notas/27161-se-habilito-oficina-del-registro-del-estado-civil-en-el-palacio-de-justicia-de-encarnacion",
+   "date": "2024-11-14",
+   "date_kind": "published"
+  },
+  "pj_dgrp": {
+   "title": "Poder Judicial — Dirección General de los Registros Públicos",
+   "url": "https://www.pj.gov.py/contenido/154-direccion-general-de-los-registros-publicos/2344",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "pj_itapua": {
+   "title": "Poder Judicial — Tercera Circunscripción Judicial de Itapúa",
+   "url": "https://www.pj.gov.py/contenido/108-tercera-circunscripcion-itapua/108",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "pj_contactos": {
+   "title": "Poder Judicial — Contactos",
+   "url": "https://www.pj.gov.py/contactos/",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "pj_antecedentes": {
+   "title": "Poder Judicial — Certificado de antecedentes penales, judiciales y crediticios",
+   "url": "https://www.pj.gov.py/contenido/457-certificado-de-antecedentes-penalesjudiciales-y-crediticios/457",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "dnit_contacto": {
+   "title": "DNIT — Contáctenos",
+   "url": "https://www.dnit.gov.py/web/portal-institucional/cont%C3%A1ctenos",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "dnit_ruc_ext": {
+   "title": "DNIT — SET modifica normas para la inscripción en el RUC de extranjeros",
+   "url": "https://www.dnit.gov.py/web/portal-institucional/w/set-modifica-normas-para-la-inscripcion-en-el-ruc-de-extranjeros",
+   "date": "2023-07-19",
+   "date_kind": "published"
+  },
+  "mre_apostilla": {
+   "title": "Ministerio de Relaciones Exteriores — Legalizaciones / Apostilla",
+   "url": "https://www.mre.gov.py/legalizaciones-apostilla/",
+   "date": "2026-10-12",
+   "date_kind": "accessed"
+  },
+  "hcch_py": {
+   "title": "HCCH — Paraguay: autoridad competente (Apostilla)",
+   "url": "https://www.hcch.net/es/states/authorities/details3/?aid=970",
+   "date": "2023-09-12",
+   "date_kind": "modified"
+  },
+  "territorio_tren_2026": {
+   "title": "El Territorio — Sin servicio de tren entre Posadas y Encarnación",
+   "url": "https://www.elterritorio.com.ar/noticias/2026/06/16/892732-sin-servicio-de-tren-entre-posadas-y-encarnacion",
+   "date": "2026-06-16",
+   "date_kind": "published"
+  },
+  "pe_tren_2026": {
+   "title": "Primera Edición — Suspendieron el tren Posadas–Encarnación",
+   "url": "https://www.primeraedicion.com.ar/nota/101119606/suspendieron-tren-posadas-encarnacion-jueves-2-julio/",
+   "date": "2026-07-02",
+   "date_kind": "published"
+  }
+ },
+ "items": [
+  {
+   "id": "dnm-sede-central",
+   "group": "migraciones",
+   "city": "asuncion",
+   "name": "Dirección Nacional de Migraciones — Sede Central",
+   "addr": "Eligio Ayala esq. Caballero Nº 201",
+   "addr2": "Tte. Bliloff esq. Teniente Teófilo del Puerto",
+   "hours": "Lunes a Viernes, de 07:00 a 14:30 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "lon": -57.630879,
+   "lat": -25.283617,
+   "loc": "osm",
+   "osm": "node/3932923016",
+   "note": "two_addr"
+  },
+  {
+   "id": "dnm-expedicion",
+   "group": "migraciones",
+   "city": "asuncion",
+   "name": "Migraciones — Oficina de Expedición (retiro de carnets de residencia y documentos migratorios)",
+   "addr": "Azara N°304 esquina Iturbe",
+   "hours": "Lunes a Viernes, de 07:00 a 14:30 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "lon": -57.63339,
+   "lat": -25.28551,
+   "loc": "approx"
+  },
+  {
+   "id": "dnm-suace",
+   "group": "migraciones",
+   "city": "asuncion",
+   "name": "Migraciones — Oficina de SUACE (para inversionistas extranjeros)",
+   "addr": "Tte. Bliloff esq. Teniente Teófilo del Puerto",
+   "hours": "Lunes a Viernes, de 07:00 a 15:00 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "loc": null
+  },
+  {
+   "id": "dnm-encarnacion",
+   "group": "migraciones",
+   "city": "encarnacion",
+   "name": "Migraciones — Oficina de Admisión de Encarnación",
+   "addr": "25 de Mayo c/ Honorio González",
+   "hours": "Lunes a Viernes, de 07:00 a 15:00 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "lon": -55.86062,
+   "lat": -27.32856,
+   "loc": "approx"
+  },
+  {
+   "id": "dnm-ciudad-del-este",
+   "group": "migraciones",
+   "city": "Ciudad del Este",
+   "name": "Migraciones — Oficina de Admisión de Ciudad del Este",
+   "addr": "Avda. Rogelio Benítez casi 4 de Mayo",
+   "hours": "Lunes a Viernes, de 07:00 a 14:30 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "lon": -54.61916,
+   "lat": -25.52179,
+   "loc": "approx"
+  },
+  {
+   "id": "dnm-concepcion",
+   "group": "migraciones",
+   "city": "Concepción",
+   "name": "Migraciones — Oficina de Admisión de Concepción",
+   "addr": "Cnel. Martínez c/ Cerro Corá",
+   "hours": "Lunes a Viernes, de 07:00 hs a 15:00 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "loc": null
+  },
+  {
+   "id": "dnm-pedro-juan-caballero",
+   "group": "migraciones",
+   "city": "Pedro Juan Caballero",
+   "name": "Migraciones — Oficina de Admisión de Pedro Juan Caballero",
+   "addr": "Carlos Antonio López esquina Benjamín Aceval",
+   "hours": "Lunes a Viernes, de 07:00 hs a 15:00 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "loc": null
+  },
+  {
+   "id": "dnm-salto-del-guaira",
+   "group": "migraciones",
+   "city": "Salto del Guairá",
+   "name": "Migraciones — Oficina de Admisión de Salto del Guairá",
+   "addr": "Avda. Bernardino Caballero c/34 Curuguateños",
+   "hours": "Lunes a Viernes, de 07:00 hs a 15:00 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "loc": null
+  },
+  {
+   "id": "dnm-nueva-esperanza",
+   "group": "migraciones",
+   "city": "Nueva Esperanza",
+   "name": "Migraciones — Oficina de Admisión de Nueva Esperanza",
+   "addr": "Calle Guavira entre Chivato y Palmas",
+   "hours": "Lunes a Viernes, de 07:00 hs a 15:00 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "loc": null
+  },
+  {
+   "id": "dnm-santa-rita",
+   "group": "migraciones",
+   "city": "Santa Rita",
+   "name": "Migraciones — Oficina de Admisión de Santa Rita",
+   "addr": "Barrio la Amistad entre calle 1ra. y 2da.",
+   "hours": "Lunes a Viernes, de 07:00 hs a 15:00 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "loc": null
+  },
+  {
+   "id": "dnm-pilar",
+   "group": "migraciones",
+   "city": "Pilar",
+   "name": "Migraciones — Oficina de Admisión de Pilar",
+   "addr": "Avda. Capitán Bado | Puerto Nuevo",
+   "hours": "Lunes a Viernes, de 07:00 hs a 15:00 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "loc": null
+  },
+  {
+   "id": "dnm-mariscal-estigarribia",
+   "group": "migraciones",
+   "city": "Mariscal Estigarribia",
+   "name": "Migraciones — Oficina de Admisión de Mariscal Estigarribia",
+   "addr": "Ruta N° 9 \"Dr. Carlos A. López\" (al lado de Aduanas)",
+   "hours": "Lunes a Viernes, de 07:00 hs a 18:00 hs; Sábados, de 07:00 hs a 15:00 hs",
+   "src": [
+    "dnm_oficinas"
+   ],
+   "loc": null
+  },
+  {
+   "id": "puente-san-roque-gonzalez",
+   "group": "fronteras",
+   "city": "encarnacion",
+   "name": "Puente San Roque González de Santa Cruz (Encarnación — Posadas)",
+   "kind": "Terrestre",
+   "hours": "24 Horas - 7 Días",
+   "neighbor": "Posadas, Misiones (Argentina)",
+   "control": "Control unificado entre Argentina y Paraguay, operando actualmente en el Centro de Fronteras de Posadas, Prov. de Misiones (Argentina)",
+   "src": [
+    "dnm_puestos"
+   ],
+   "lon": -55.88004,
+   "lat": -27.37621,
+   "loc": "osm"
+  },
+  {
+   "id": "tren-encarnacion-posadas",
+   "group": "fronteras",
+   "city": "encarnacion",
+   "name": "Tren Encarnación — Posadas",
+   "kind": "Ferroviario",
+   "hours": "Lunes a Sábados, 07:00 a 19:00 horas",
+   "neighbor": "Posadas, Misiones (Argentina)",
+   "control": "Control unificado entre Argentina y Paraguay, operando actualmente en el Centro de Fronteras de Posadas, Prov. de Misiones (Argentina)",
+   "src": [
+    "dnm_puestos",
+    "enc_transporte",
+    "territorio_tren_2026",
+    "pe_tren_2026"
+   ],
+   "note": "tren_conflict",
+   "loc": null
+  },
+  {
+   "id": "aeropuerto-encarnacion",
+   "group": "fronteras",
+   "city": "encarnacion",
+   "name": "Aeropuerto Internacional Tte. Ramón Amín Ayub González — Encarnación",
+   "kind": "Aéreo",
+   "hours": "24 Horas - 7 Días",
+   "src": [
+    "dnm_puestos",
+    "enc_transporte"
+   ],
+   "lon": -55.83508,
+   "lat": -27.22427,
+   "loc": "osm",
+   "osm": "way/555445683",
+   "note": "enc_vuelos"
+  },
+  {
+   "id": "puente-de-la-amistad",
+   "group": "fronteras",
+   "city": "Ciudad del Este",
+   "name": "Puente Internacional de la Amistad (Ciudad del Este — Foz do Iguaçu)",
+   "kind": "Terrestre",
+   "hours": "24 Horas - 7 Días",
+   "neighbor": "Foz de Iguazú, Paraná (Brasil)",
+   "addr": "Ruta Internacional - Cabecera del Puente de la Amistad",
+   "src": [
+    "dnm_puestos"
+   ],
+   "lon": -54.6024,
+   "lat": -25.50951,
+   "loc": "osm"
+  },
+  {
+   "id": "puente-de-la-integracion",
+   "group": "fronteras",
+   "city": "Presidente Franco",
+   "name": "Puente Internacional de la Integración (Presidente Franco — Foz do Iguaçu)",
+   "kind": "Terrestre",
+   "neighbor": "Foz de Iguazú, Paraná (Brasil) y Puerto Iguazú, Misiones (Argentina)",
+   "addr": "Gral. Bernardino Caballero",
+   "hours": "Conforme al cronograma establecido a partir del 3 de agosto del 2026: líneas regulares internacionales de pasajeros — exclusivamente por el Puente de la Integración, las 24 horas; línea urbana Presidente Franco/Foz de Iguazú en modalidad vecinal — opcionalmente, de 7:00 a 19:00, con el Documento de Tránsito Vecinal Fronterizo",
+   "src": [
+    "dnm_puestos",
+    "mre_integracion"
+   ],
+   "lon": -54.59751,
+   "lat": -25.58874,
+   "loc": "osm",
+   "note": "integracion"
+  },
+  {
+   "id": "puerto-jose-falcon",
+   "group": "fronteras",
+   "city": "José Falcón",
+   "name": "Puerto José Falcón — Clorinda (Puente San Ignacio de Loyola)",
+   "kind": "Terrestre",
+   "hours": "24 Horas - 7 Días",
+   "neighbor": "Clorinda, Formosa (Argentina)",
+   "addr": "Paso puerto Falcón/Clorinda",
+   "src": [
+    "dnm_puestos"
+   ],
+   "lon": -57.72413,
+   "lat": -25.26422,
+   "loc": "osm"
+  },
+  {
+   "id": "aeropuerto-silvio-pettirossi",
+   "group": "fronteras",
+   "city": "Luque",
+   "name": "Aeropuerto Internacional Silvio Pettirossi",
+   "kind": "Aéreo",
+   "hours": "24 Horas - 7 Días",
+   "addr": "Autopista Aeropuerto Silvio Pettirossi",
+   "src": [
+    "dnm_puestos"
+   ],
+   "lon": -57.51434,
+   "lat": -25.2418,
+   "loc": "osm",
+   "osm": "way/130018386"
+  },
+  {
+   "id": "aeropuerto-guarani",
+   "group": "fronteras",
+   "city": "Minga Guazú",
+   "name": "Aeropuerto Internacional Guaraní",
+   "kind": "Aéreo",
+   "hours": "24 Horas - 7 Días",
+   "src": [
+    "dnm_puestos"
+   ],
+   "loc": null
+  },
+  {
+   "id": "bus-encarnacion-posadas",
+   "group": "transporte",
+   "city": "encarnacion",
+   "name": "Servicio internacional de autobús Encarnación — Posadas",
+   "hours": "Lunes a Sábado 06:00 a 22:00 hs, frecuencia 15 minutos; Domingo 06:00 a 22:00 hs, frecuencia 30 minutos",
+   "src": [
+    "enc_transporte"
+   ],
+   "loc": null
+  },
+  {
+   "id": "terminal-encarnacion",
+   "group": "transporte",
+   "city": "encarnacion",
+   "name": "Terminal de Ómnibus de Encarnación",
+   "addr": "calle General Cabañas, Mariscal Estigarribia, Jorge Memmel y Carlos A. López",
+   "schedule": "horarios-terminal-encarnacion.csv",
+   "src": [
+    "enc_transporte",
+    "enc_pdf_2023"
+   ],
+   "lon": -55.86486,
+   "lat": -27.340046,
+   "loc": "osm",
+   "osm": "way/286069713",
+   "note": "enc_pdf"
+  },
+  {
+   "id": "terminal-asuncion",
+   "group": "transporte",
+   "city": "asuncion",
+   "name": "Estación de Buses de Asunción (ex Terminal de Ómnibus de Asunción, TOA)",
+   "phone": "0974 40 40 20 (WhatsApp)",
+   "src": [
+    "asu_toa_2022",
+    "asu_eba_2022"
+   ],
+   "note": "no_schedule",
+   "lon": -57.59606,
+   "lat": -25.325984,
+   "loc": "osm",
+   "osm": "way/29341718"
+  },
+  {
+   "id": "terminal-ciudad-del-este",
+   "group": "transporte",
+   "city": "Ciudad del Este",
+   "name": "Terminal de Ómnibus de Ciudad del Este",
+   "src": [
+    "osm"
+   ],
+   "note": "no_schedule",
+   "lon": -54.614857,
+   "lat": -25.526934,
+   "loc": "osm",
+   "osm": "way/786042528"
+  },
+  {
+   "id": "rusia-embajada",
+   "group": "consulados",
+   "city": "asuncion",
+   "name": "Embajada de la Federación de Rusia (с консульским отделом / con sección consular)",
+   "addr": "Calle Molas Lopez 689, edificio \"Las Lomas\", Barrio Las Lomas, Asuncion",
+   "addr2": "Avenida Molas López 689 c/ San Martín, Asunción (MRE)",
+   "phone": "+595 21 62-37-33; +595 21 62-37-34; консульский отдел / sección consular: +595 21 62-37-32",
+   "email": "embruspar@ya.ru",
+   "src": [
+    "mid_py",
+    "mre_rusia"
+   ],
+   "lon": -57.56711,
+   "lat": -25.27568,
+   "loc": "approx",
+   "note": "ru_point"
+  },
+  {
+   "id": "ucrania-consulado-honorario",
+   "group": "consulados",
+   "city": "Fram (Itapúa)",
+   "name": "Consulado Honorario de Ucrania (jurisdicción: todo el Paraguay)",
+   "addr": "Ruta Graneros del Sur y Avda. Mcal. López, Km 18, Fram",
+   "phone": "+595 761 265-429",
+   "email": "consul@consulucra.org.py; consulado@consulucra.org.py",
+   "hours": "lunes a viernes 7:30 a 11:30",
+   "src": [
+    "mre_ucrania"
+   ],
+   "loc": null,
+   "note": "ua_emb"
+  },
+  {
+   "id": "kazajistan-consulado-honorario",
+   "group": "consulados",
+   "city": "asuncion",
+   "name": "Consulado Honorario de Kazajistán (jurisdicción: todo el Paraguay)",
+   "addr": "Avenida Eusebio Ayala N° 4196 e/ RI 1. 2 de Mayo",
+   "phone": "021-522774",
+   "email": "contacto@hckpy.com",
+   "src": [
+    "mre_kaz"
+   ],
+   "loc": null
+  },
+  {
+   "id": "georgia-consulado-honorario",
+   "group": "consulados",
+   "city": "asuncion",
+   "name": "Consulado Honorario de Georgia (jurisdicción: todo el Paraguay)",
+   "addr": "Coronel Carlos Bóveda N° 5614, Asunción",
+   "phone": "+595 21 729-4200",
+   "src": [
+    "mre_georgia"
+   ],
+   "loc": null
+  },
+  {
+   "id": "belarus-armenia",
+   "group": "consulados",
+   "city": "—",
+   "name": "Belarús y Armenia: sin representación en Paraguay",
+   "what_ru": "Беларусь представлена в Парагвае посольством в Бразилиа (SHIS QI 7, Conjunto 9, Casa 17, Lago Sul, Brasília; +55 61 3543-0481); Армения — посольством в Монтевидео (Ramón Masini 3178, Pocitos; +598 2-7068951). Посольство Украины — в Буэнос-Айресе (Olleros 2169).",
+   "what_es": "Belarús atiende al Paraguay desde su embajada en Brasilia (SHIS QI 7, Conjunto 9, Casa 17, Lago Sul; +55 61 3543-0481); Armenia, desde Montevideo (Ramón Masini 3178, Pocitos; +598 2-7068951). La embajada de Ucrania está en Buenos Aires (Olleros 2169).",
+   "src": [
+    "mre_belarus",
+    "mre_armenia",
+    "mre_ucrania"
+   ],
+   "loc": null,
+   "nopoint": true
+  },
+  {
+   "id": "alemania-embajada",
+   "group": "consulados",
+   "city": "asuncion",
+   "name": "Embajada de la República Federal de Alemania",
+   "addr": "Santa Teresa 2106, Paseo La Galería, Torre 2, Piso 21 y 22, Asunción",
+   "phone": "+595 21 695 710; +595 21 695 711; +595 21 695 712",
+   "hours": "Lu, Ma, Mi, Vi 08:00–11:30; Ju 13:00–15:00 (según asuncion.diplo.de / Auswärtiges Amt)",
+   "web": "https://asuncion.diplo.de",
+   "src": [
+    "aa_py",
+    "diplo_asu",
+    "mre_alemania"
+   ],
+   "lon": -57.563386,
+   "lat": -25.28471,
+   "loc": "osm",
+   "osm": "way/688979785",
+   "note": "de_hours"
+  },
+  {
+   "id": "alemania-consulado-encarnacion",
+   "group": "consulados",
+   "city": "encarnacion",
+   "name": "Consulado Honorario de Alemania en Encarnación",
+   "addr": "Calle Jorge Memmel 631, Encarnación",
+   "phone": "+595 71 20 40 41",
+   "email": "encarnacion@hk-diplo.de",
+   "src": [
+    "aa_py",
+    "mre_alemania"
+   ],
+   "loc": null
+  },
+  {
+   "id": "alemania-consulado-cde",
+   "group": "consulados",
+   "city": "Ciudad del Este",
+   "name": "Consulado Honorario de Alemania en Ciudad del Este",
+   "addr": "Calle Emilio Bobadilla, esquina Luis Alberto del Paraná, Edificio Artani, Piso 4",
+   "phone": "+595 61 57 77 37",
+   "email": "ciudad-del-este@hk-diplo.de",
+   "src": [
+    "aa_py"
+   ],
+   "lon": -54.62203,
+   "lat": -25.47994,
+   "loc": "approx"
+  },
+  {
+   "id": "israel-embajada",
+   "group": "consulados",
+   "city": "asuncion",
+   "name": "Embajada del Estado de Israel",
+   "addr": "Capitalis, Avenida Aviadores del Chaco, Asunción",
+   "addr2": "Aviadores del Chaco N° 2050, Edificio World Trade Center – Torre 4 (MRE)",
+   "phone": "+595 21 657 6507",
+   "email": "consular1@Asuncion.mfa.gov.il",
+   "src": [
+    "il_emb",
+    "mre_israel"
+   ],
+   "loc": null,
+   "note": "two_src_addr"
+  },
+  {
+   "id": "argentina-consulado-encarnacion",
+   "group": "consulados",
+   "city": "encarnacion",
+   "name": "Consulado General de la República Argentina en Encarnación",
+   "addr": "Artigas 960",
+   "phone": "+595 71 201-066 / 067",
+   "email": "cenca@mrecic.gov.ar",
+   "hours": "lunes a viernes 08:00 a 13:00",
+   "web": "https://cenca.cancilleria.gov.ar",
+   "src": [
+    "mre_argentina"
+   ],
+   "loc": null
+  },
+  {
+   "id": "argentina-consulado-cde",
+   "group": "consulados",
+   "city": "Ciudad del Este",
+   "name": "Consulado General de la República Argentina en Ciudad del Este",
+   "addr": "Boquerón esquina Adrián Jara, Edificio China, Piso 7°",
+   "phone": "+595 61 500-945 / 500-960",
+   "email": "ccest@mrecic.gov.ar",
+   "hours": "lunes a viernes 08:00 a 13:00",
+   "src": [
+    "mre_argentina"
+   ],
+   "lon": -54.612097,
+   "lat": -25.511148,
+   "loc": "osm",
+   "osm": "node/14060649561"
+  },
+  {
+   "id": "brasil-viceconsulado-encarnacion",
+   "group": "consulados",
+   "city": "encarnacion",
+   "name": "Viceconsulado del Brasil en Encarnación",
+   "addr": "Calle Jorge Memmel 452 e/ Mcal. López y Carlos Antonio López",
+   "phone": "+595 71 203-950 / 206-335",
+   "email": "admin.encarnacion@itamaraty.gov.br",
+   "src": [
+    "mre_brasil"
+   ],
+   "loc": null
+  },
+  {
+   "id": "brasil-consulado-cde",
+   "group": "consulados",
+   "city": "Ciudad del Este",
+   "name": "Consulado General del Brasil en Ciudad del Este",
+   "addr": "Calle Pampliega N° 205 esq. Paí Perez, Ciudad del Este",
+   "phone": "+595 61 500-984 / 500 986 / 504 300",
+   "email": "consulado.deleste@itamaraty.gov.br",
+   "src": [
+    "mre_brasil"
+   ],
+   "lon": -54.613761,
+   "lat": -25.51278,
+   "loc": "osm",
+   "osm": "way/138298563"
+  },
+  {
+   "id": "banco-basa",
+   "group": "bancos",
+   "city": "—",
+   "name": "Banco Basa — caja de ahorro y cuenta corriente (personas físicas)",
+   "docs": "«Extranjeros: Pasaporte visado por el Ministerio de Relaciones Exteriores o Consulado de la República del Paraguay, además del Carnet de Admisión Temporaria o Permanente vigente…» (autenticado por escribanía); comprobantes de ingresos",
+   "what_ru": "Счёт откроют иностранцу с временной или постоянной резиденцией: нужен паспорт с визой МИД или консульства Парагвая и действующая карта резидента, заверенная нотариусом.",
+   "what_es": "Abre cuentas a extranjeros con residencia temporal o permanente: pasaporte visado por el MRE o un consulado paraguayo y carnet de admisión vigente, autenticado por escribanía.",
+   "src": [
+    "basa_req"
+   ],
+   "loc": null,
+   "nopoint": true
+  },
+  {
+   "id": "ueno-bank",
+   "group": "bancos",
+   "city": "—",
+   "name": "ueno bank — cuenta corriente",
+   "docs": "«Tener tu cédula de identidad vigente o tu Carnet de Radicación Permanente si sos extranjero/a»; últimos 6 comprobantes de ingresos",
+   "what_ru": "Текущий счёт иностранцу — по карте постоянного резидента (Carnet de Radicación Permanente). Для сберегательного счёта на той же странице указана только парагвайская cédula.",
+   "what_es": "Cuenta corriente para extranjeros con Carnet de Radicación Permanente. Para la caja de ahorro, la misma página pide solo la cédula.",
+   "src": [
+    "ueno_cuentas"
+   ],
+   "loc": null,
+   "nopoint": true
+  },
+  {
+   "id": "identificaciones-asuncion",
+   "group": "documentos",
+   "city": "asuncion",
+   "name": "Policía Nacional — Departamento de Identificaciones, Sede Central (cédula de identidad)",
+   "what_ru": "Выдаёт и продлевает cédula — удостоверение личности — иностранцам с временной или постоянной резиденцией. Требования для первой cédula иностранца с постоянной резиденцией (Resolución N° 717/26): сертификат резиденции, нотариальные копии карты резидента и карты Registro de Extranjeros, апостилированное свидетельство о рождении, справки Interpol и Policía Nacional, справка о несудимости из страны происхождения, certificado de vida y residencia. Пошлина по странице — Gs. 8.500, срок — 90 рабочих дней.",
+   "what_es": "Emite y renueva la cédula para extranjeros con residencia temporal o permanente. Para la primera cédula con radicación permanente (Resolución N° 717/26) se pide, entre otros: certificado de radicación, copias autenticadas del carnet de radicación y del Registro de Extranjeros, partida de nacimiento apostillada, antecedentes de Interpol y de la Policía Nacional, antecedentes del país de origen y certificado de vida y residencia. Tarifa según la página: Gs. 8.500; entrega: 90 días hábiles.",
+   "addr": "Denis Roa esq. Avda Boggiani, Asunción",
+   "phone": "Call Center: +595 987 507556",
+   "email": "dpto.identificaciones@pn.gov.py",
+   "hours": "Lunes a viernes 06:00–18:00 (18:00–21:00 solo primera vez); sábado 06:00–18:00; domingo cerrado (página «Horario de atención»)",
+   "src": [
+    "pn_ident_contacto",
+    "pn_ident_horario",
+    "pn_ident_ext"
+   ],
+   "lon": -57.565794,
+   "lat": -25.301909,
+   "loc": "osm",
+   "osm": "node/13664212391",
+   "note": "ident_hours"
+  },
+  {
+   "id": "registro-extranjeros",
+   "group": "documentos",
+   "city": "asuncion",
+   "name": "Policía Nacional — Departamento de Registro de Extranjeros",
+   "what_ru": "Карта Registro de Extranjeros — её нотариальная копия нужна для первой cédula иностранца.",
+   "what_es": "Carnet del Registro de Extranjeros, cuya copia autenticada se pide para la primera cédula.",
+   "addr": "Guillermo Arias c/ Tte. Rodi – Al costado de la Comisaria Primera Bo. Sajonia – Asunción; en el subsuelo de INTERPOL",
+   "src": [
+    "pn_ident_ext"
+   ],
+   "lon": -57.650217,
+   "lat": -25.280835,
+   "loc": "osm",
+   "osm": "way/671163267"
+  },
+  {
+   "id": "identificaciones-encarnacion",
+   "group": "documentos",
+   "city": "encarnacion",
+   "name": "Policía Nacional — Identificaciones, Encarnación (Departamento de Itapúa)",
+   "what_ru": "Cédula в Энкарнасьоне.",
+   "what_es": "Cédula en Encarnación.",
+   "addr": "Padre Kreuser entre Lonas Valentinas y Carlos A. López – Bº Terminal",
+   "phone": "+59571 205 898",
+   "hours": "Lunes a viernes 07:00–15:00",
+   "src": [
+    "pn_ident_itapua"
+   ],
+   "lon": -55.863023,
+   "lat": -27.33784,
+   "loc": "osm",
+   "osm": "node/6462949801"
+  },
+  {
+   "id": "identificaciones-cde",
+   "group": "documentos",
+   "city": "Ciudad del Este",
+   "name": "Policía Nacional — Identificaciones, Ciudad del Este (Departamento de Alto Paraná)",
+   "addr": "Súper Carretera Área 1",
+   "phone": "061-573916",
+   "hours": "Lunes a viernes de 07:00 a 15:00 hs",
+   "src": [
+    "pn_ident_ap"
+   ],
+   "loc": null
+  },
+  {
+   "id": "registro-civil-asuncion",
+   "group": "documentos",
+   "city": "asuncion",
+   "name": "Dirección General del Registro del Estado Civil — sede central",
+   "what_ru": "Свидетельства о рождении, браке и смерти, регистрация брака. Свидетельство о рождении можно получить и онлайн через Portal Paraguay.",
+   "what_es": "Actas de nacimiento, matrimonio y defunción; inscripción de matrimonios. El acta de nacimiento también se emite en línea por Portal Paraguay.",
+   "addr": "Concepción entre Lapacho y Cedro, Asunción",
+   "phone": "+595 21 560 400",
+   "hours": "De lunes a viernes de 7 a 16 h - Sábados, Domingos y Feriados 7 a 15 h",
+   "src": [
+    "rc_home"
+   ],
+   "lon": -57.59163,
+   "lat": -25.320068,
+   "loc": "osm",
+   "osm": "way/1356277615"
+  },
+  {
+   "id": "palacio-justicia-encarnacion",
+   "group": "documentos",
+   "city": "encarnacion",
+   "name": "Palacio de Justicia de Encarnación — Registro Civil y Registros Públicos",
+   "what_ru": "В здании суда с 14.11.2024 работает офис Registro Civil — выдаёт свидетельства о рождении, браке и смерти. Здесь же, по схеме отделений на странице Poder Judicial, — отделение реестров Registros Públicos (тел. (071) 219 2000, доб. 62872–62873).",
+   "what_es": "Desde el 14/11/2024 funciona en el Palacio una oficina del Registro Civil (certificados de nacimiento, matrimonio y defunción). Según el esquema de sedes de la página del Poder Judicial, aquí está también la sede de los Registros Públicos (tel. (071) 219 2000, int. 62872–62873).",
+   "addr": "Luis María Argaña y Jóvenes por la Democracia – Barrio La Paz. Encarnación",
+   "phone": "(071) 21 92 000 - (071) 21 92 500",
+   "src": [
+    "pj_itapua",
+    "pj_rc_enc",
+    "pj_dgrp"
+   ],
+   "lon": -55.854396,
+   "lat": -27.326351,
+   "loc": "osm",
+   "osm": "node/13745643197"
+  },
+  {
+   "id": "registros-publicos-asuncion",
+   "group": "documentos",
+   "city": "asuncion",
+   "name": "Dirección General de los Registros Públicos (Poder Judicial) — Asunción",
+   "addr": "Avda. Eusebio Ayala y de la Victoria",
+   "addr2": "Eusebio Ayala c/ Capitán Román García (imagen de sedes en la misma página)",
+   "phone": "(021) 518-6000",
+   "hours": "Lunes a Viernes de 7:00 a 13:00 horas",
+   "src": [
+    "pj_dgrp"
+   ],
+   "loc": null,
+   "note": "dgrp_addr"
+  },
+  {
+   "id": "dnit-asuncion",
+   "group": "documentos",
+   "city": "asuncion",
+   "name": "DNIT — Dirección General de Recaudación y Asistencia al Contribuyente (RUC)",
+   "what_ru": "Налоговый номер RUC. Иностранцу с временной или постоянной резиденцией RUC присваивается по номеру cédula; заявка подаётся онлайн в системе Marangatu.",
+   "what_es": "RUC. Para extranjeros con residencia temporal o permanente, el número de RUC coincide con el de la cédula; la solicitud se hace en línea en Marangatu.",
+   "addr": "Yegros entre Eligio Ayala y Mcal. López",
+   "phone": "(021) 729 7000",
+   "hours": "Atención telefónica: 07:30 a 12:00 y 13:00 a 16:00, de lunes a viernes",
+   "src": [
+    "dnit_contacto",
+    "dnit_ruc_ext"
+   ],
+   "lon": -57.632376,
+   "lat": -25.282092,
+   "loc": "osm",
+   "osm": "node/13698263853"
+  },
+  {
+   "id": "dnit-encarnacion",
+   "group": "documentos",
+   "city": "encarnacion",
+   "name": "DNIT — Coordinación Regional Impositiva Sur (Encarnación)",
+   "addr": "San José c/ Ruta Internacional Barrio Buena Vista",
+   "phone": "(021) 727 2424 / 727 2300 / 727 2111 / 0983 765963",
+   "src": [
+    "dnit_contacto"
+   ],
+   "loc": null
+  },
+  {
+   "id": "mre-legalizaciones",
+   "group": "documentos",
+   "city": "asuncion",
+   "name": "Ministerio de Relaciones Exteriores — Legalizaciones y Apostilla",
+   "what_ru": "Апостиль парагвайских документов для использования за границей (Gs. 234.200 за документ по странице МИД). Приём 7:30–13:00, выдача 7:30–15:00. Документы миграционной службы (сертификат резиденции, справка о въездах и выездах) по странице МИД легализуют на Boggiani y Ytororo (Ministerio del Interior и МИД).",
+   "what_es": "Apostilla de documentos paraguayos para usar en el exterior (Gs. 234.200 por documento según el MRE). Recepción 7:30–13:00, entrega 7:30–15:00. Los documentos de Migraciones (certificado de radicación, constancia de entrada y salida), según el MRE, se legalizan en Boggiani y Ytororo (Ministerio del Interior y MRE).",
+   "addr": "Sede Central: Alberdi esquina Haedo; sede en Identificaciones: Boggiani esquina Ytororo; sede en el Registro Civil central: Lapacho y Concepción",
+   "addr2": "14 de Mayo e/ Estrella y Palma (HCCH, 12/09/2023)",
+   "phone": "(021) 414 8776/7; (+595 21) 414 8000",
+   "src": [
+    "mre_apostilla",
+    "hcch_py"
+   ],
+   "loc": null,
+   "note": "mre_addr"
+  },
+  {
+   "id": "antecedentes",
+   "group": "documentos",
+   "city": "asuncion",
+   "name": "Certificados de antecedentes policiales y judiciales",
+   "what_ru": "Справка Policía Nacional о несудимости (по странице полиции нужна действующая cédula) и судебная справка Poder Judicial: оплата Gs. 43.051 в банке или платёжной сети, затем получение на csj.gov.py/informesjudiciales. На странице суда сказано, что иностранцу оплачивать не нужно («No es necesario liquidar cuando se trata de un extranjero») — уточняйте порядок. Для использования за границей справку легализуют во Дворце правосудия и апостилируют в МИД. Для cédula иностранцу нужна отдельная справка «antecedente para extranjero».",
+   "what_es": "Antecedentes policiales (la página de la Policía pide cédula vigente) y judiciales del Poder Judicial: pago de Gs. 43.051 en bancos o redes de pago y descarga en csj.gov.py/informesjudiciales. La página del Poder Judicial indica: «No es necesario liquidar cuando se trata de un extranjero»; consultá el procedimiento. Para usar en el exterior: legalización en el Palacio de Justicia y apostilla en el MRE. Para la cédula se pide además el «antecedente para extranjero».",
+   "src": [
+    "pn_antecedentes",
+    "pj_antecedentes",
+    "pn_ident_ext"
+   ],
+   "lon": -57.654972,
+   "lat": -25.287339,
+   "loc": "osm",
+   "osm": "way/274356586",
+   "addr": "Palacio de Justicia, Alonso y Testanova, Planta Baja (oficina indicada en la página del Poder Judicial)"
+  }
+ ]
+}

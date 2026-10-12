@@ -61,7 +61,7 @@ def build():
     for lang, t in T.items():
         cards = []
         for pid, h, p in t["cards"]:
-            target = href_to(pid, lang) if pid in ("o-dannykh", "territorii", "karta", "obekty") else None
+            target = href_to(pid, lang) if pid in ("o-dannykh", "territorii", "karta", "obekty", "immigrantam") else None
             if target and target.endswith("index.html"):
                 target = target[:-len("index.html")]
             status = f'<span class="status ready">{t["ready"]}</span>' if target else f'<span class="status">{t["soon"]}</span>'

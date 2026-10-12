@@ -147,7 +147,7 @@ td .pending{color:var(--muted);font-style:italic;}
 .facts code{font-family:ui-monospace,Menlo,monospace;font-size:13px;}
 table.kv th{font-family:var(--font-body);font-weight:500;color:var(--ink-soft);background:none;white-space:normal;font-size:13.5px;}
 table.kv td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
-table.kv-text td{white-space:normal;overflow-wrap:anywhere;}
+table.kv-text td{white-space:normal;overflow-wrap:anywhere;text-align:left;}
 table.kv-text th{width:38%;}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
 .stat{background:var(--accent-tint);border-radius:var(--r-md);padding:12px 14px;}
@@ -283,3 +283,11 @@ body.map-page main{flex:1;min-height:0;}
   .footer-inner{grid-template-columns:1fr;padding:36px 16px 24px;gap:24px;}
   .footer-bottom{padding:14px 16px;}
 }
+
+/* этап 6: «Иммигрантам» — расписание и место под рекламу */
+table.sched td,table.sched th{font-size:13.5px;white-space:normal;}
+table.sched td:first-child{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap;}
+.card.grund{border-color:var(--accent-tint-2);}
+.ad-slot{margin:16px 0;border:1px dashed var(--line);border-radius:var(--r-lg);padding:10px 14px;min-height:120px;background:var(--surface);}
+.ad-slot .ad-label{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+.ad-slot.ad-hub{min-height:90px;}

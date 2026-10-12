@@ -33,11 +33,12 @@ SLUGS = {
     "territorii": {"ru": "territorios/index.html", "es": "territorios/index.html"},
     "karta":     {"ru": "karta/index.html", "es": "mapa/index.html"},
     "obekty":    {"ru": "calles-y-lugares/index.html", "es": "calles-y-lugares/index.html"},
+    "immigrantam": {"ru": "immigrantam/index.html", "es": "inmigrantes/index.html"},
 }
 
 # Пункты меню видны, только когда раздел опубликован (решение этапа 0, п.7).
 # Полный порядок: home, territorii, obekty, karta, immigrantam, o-dannykh.
-NAV_ORDER = ["home", "territorii", "obekty", "karta", "o-dannykh"]
+NAV_ORDER = ["home", "territorii", "obekty", "karta", "immigrantam", "o-dannykh"]
 
 NAV_LABELS = {
     "ru": {"home": "Главная", "territorii": "Территории", "obekty": "Улицы и объекты",
@@ -85,6 +86,19 @@ ICONS = {
 
 def icon(name):
     return ICONS[name]
+
+# ------------------------------------------------------------------ рекламный блок (этап 6)
+# Место под рекламу по макету SofiaMap: на хабе «Иммигрантам», в боковой колонке страниц разделов,
+# улиц и объектов. Содержание — решение заказчика; пока AD_SLOTS = False блок не выводится вовсе
+# (никаких пустых рамок и «реклама скоро»). Предпросмотр мест — site/_dev/reklama.html.
+AD_SLOTS = False
+AD_LABEL = {"ru": "Реклама", "es": "Publicidad"}
+
+def ad_slot(lang, where="aside", force=False):
+    if not (AD_SLOTS or force):
+        return ""
+    return (f'<aside class="ad-slot ad-{where}" aria-label="{AD_LABEL[lang]}"><span class="ad-label">{AD_LABEL[lang]}</span>'
+            f'<div class="ad-body" data-ad-slot="{where}"></div></aside>')
 
 # Декоративный мотив вместо силуэта Софии: абстрактные холмы и излучина реки.
 # Без госсимволики; только фон шапки главной и подвала (как правило SofiaMap).

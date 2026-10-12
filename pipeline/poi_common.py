@@ -3,7 +3,7 @@
 """Объекты для карты и поиска — отдельно по источникам (INE / OSM / Overture), только внутри Парагвая.
 
 Рубрики карты: escuelas, salud, farmacias, bancos, supermercados, gastronomia, policia, gobierno, transporte,
-alojamiento, combustible, iglesias, compras, parques (последние пять — пилот этапа 4, на согласование), other.
+alojamiento, combustible, iglesias, compras, parques (пилот этапа 4, приняты 08.10.2026), escribanias (этап 6), other.
 Порог Overture (калибровка этапа 1): 0,5 — farmacias, bancos, salud, escuelas; 0,7 — остальные.
 Слияние источников не делается здесь (ODbL): дубликаты убираются при показе (≤150 м и похожее название).
 """
@@ -35,6 +35,7 @@ def osm_rubric(k, v):
     if k == "healthcare": return "salud"
     if k == "shop" and v in ("supermarket", "convenience", "greengrocer", "butcher", "bakery"): return "supermercados"
     if k == "office" and v == "government": return "gobierno"
+    if k == "office" and v == "notary": return "escribanias"   # этап 6: escribanías — нужны иммигрантам
     return "other"
 
 OV = {
@@ -48,6 +49,7 @@ OV = {
     "alojamiento": {"hotel", "lodging", "motel", "hostel", "bed_and_breakfast", "guest_house", "resort"},
     "combustible": {"gas_station"}, "iglesias": {"christian_place_of_worship", "church_cathedral", "place_of_worship"},
     "compras": {"shopping_mall", "department_store"}, "parques": {"park", "plaza"},
+    "escribanias": {"notary_public"},
 }
 OV_THRESH = {"farmacias": 0.5, "bancos": 0.5, "salud": 0.5, "escuelas": 0.5}
 
@@ -113,6 +115,12 @@ def poi_sources():
         if k == "poi_osm":
             bad &= df["type"] != "mall"
         out[k].loc[bad, "rubric"] = "other"
+    # Escribanías (этап 6): в OSM и Overture часть нотариусов помечена как office=lawyer / lawyer и т. п. —
+    # берём только тех, у кого в названии «escribanía»/«escribano(a)».
+    ESC = _re.compile(r"escriban", _re.I)
+    for k in ("poi_osm", "poi_ov"):
+        df = out[k]
+        out[k].loc[(df.rubric == "other") & df["name"].fillna("").str.contains(ESC), "rubric"] = "escribanias"
     for k in out:  # пустые геометрии (есть в слоях INE) не годятся ни для карты, ни для поиска
         out[k] = out[k][out[k].lon.notna() & out[k].lat.notna()].reset_index(drop=True)
     return out

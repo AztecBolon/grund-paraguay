@@ -55,3 +55,12 @@ python3 test_karta.py [--valhalla http://127.0.0.1:8002]   # 30 поисковы
 OSM (ODbL) хранится отдельным слоем; дедупликация — таблицей соответствий
 `osm_id ↔ overture_id ↔ id госреестра`, без слияния записей; всё производное от OSM публикуется
 открыто под ODbL. Госданные — Декрет 4064/2015, ст. 38 (источник + дата, без впечатления официальности).
+
+## Раздел «Иммигрантам» и связь с Grund Paraguay (этап 6)
+
+- Данные — `data/curation/inmigrantes.json` (вручную, у каждой записи источник и дата) и
+  `data/curation/horarios-terminal-encarnacion.csv` (расписание автовокзала с сайта муниципалитета).
+  Страницы — `site/build-scripts/pages_inmigrantes.py`. Нотариусы — рубрика `escribanias` городов.
+- Рекламный блок: `AD_SLOTS` в `build.py` (выключен; предпросмотр мест — `site/_dev/reklama.html`).
+- Сайт Grund: модуль `map_link.py` в его `build-scripts` генерируется `python3 tools/export_grund_map.py <build-scripts Grund>`.
+  Блоки на сайте Grund включаются флагом `MAP_LIVE = True` в `map_link.py` после публикации карты.

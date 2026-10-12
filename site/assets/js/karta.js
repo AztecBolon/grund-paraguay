@@ -590,7 +590,7 @@
           if (!/map=/.test(location.hash)) map.fitBounds(o.bbox, { padding: panelPad(), maxZoom: 14, duration: 0 });
           PYMap.highlight(map, o.code);
           var chip = chipsEl.querySelector('[data-rb="' + P.get('rb') + '"]');
-          if (chip) map.once('idle', function () { chip.click(); });
+          if (chip) chip.click();   // границы уже выставлены (duration 0); ждать 'idle' нельзя — если карта уже отрисована, событие не придёт
           return;
         }
         select(item, !/map=/.test(location.hash));

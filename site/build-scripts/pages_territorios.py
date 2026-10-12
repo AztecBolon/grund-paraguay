@@ -314,8 +314,9 @@ def build():
         if code not in skip:
             register(f"t:{code}", {l: tslug(code) for l in LANGS})
     register("territorii", {l: "territorios/index.html" for l in LANGS})
-    import pages_ciudad
+    import pages_ciudad, pages_inmigrantes
     pages_ciudad.register_all(recs)
+    pages_inmigrantes.register_all()
 
     n = 0
     for lang in LANGS:
@@ -381,6 +382,7 @@ def build():
             n += 1
         build_index(recs, lang, tslug, skip)
     pages_ciudad.build(recs, maps)
+    pages_inmigrantes.build(recs, maps)
     print(f"territorios: {n} страниц")
 
 def build_index(recs, lang, tslug, skip):

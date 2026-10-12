@@ -37,6 +37,7 @@ T = {
         ("Overture Maps — Places", "Объекты (организации), с фильтром по уровню уверенности", "CDLA-Permissive 2.0", "05.10.2026 (релиз 2026-09-23.1)"),
         ("Google Open Buildings", "Контуры зданий в Энкарнасьоне и Большом Асунсьоне, где их нет в OSM", "CC BY 4.0", None),
         ("Valhalla (ПО с открытым кодом) на данных OpenStreetMap", "Маршруты на машине и пешком на карте", "MIT (ПО), ODbL 1.0 (данные)", "граф маршрутов собран 05.10.2026 из выгрузки OSM"),
+        ("Сайты госучреждений, муниципалитетов, посольств и банков (DNM, МИД Парагвая, муниципалитеты Энкарнасьона и Асунсьона, МИД России, Auswärtiges Amt и др.)", "Раздел «Иммигрантам»: адреса, часы, телефоны, расписание автовокзала Энкарнасьона — у каждой записи своя ссылка и дата", "Декрет 4064/2015 (госданные Парагвая); прочие — факты со ссылкой на источник", "12.10.2026 (даты страниц — у каждой записи)"),
     ],
     h_not="Что мы не используем",
     not_used=[
@@ -100,6 +101,7 @@ T = {
         ("Overture Maps — Places", "Lugares (organizaciones), filtrados por nivel de confianza", "CDLA-Permissive 2.0", "05/10/2026 (versión 2026-09-23.1)"),
         ("Google Open Buildings", "Contornos de edificios en Encarnación y Gran Asunción donde faltan en OSM", "CC BY 4.0", None),
         ("Valhalla (software libre) con datos de OpenStreetMap", "Rutas en auto y a pie en el mapa", "MIT (software), ODbL 1.0 (datos)", "red de rutas generada el 05/10/2026 desde la descarga de OSM"),
+        ("Sitios de instituciones públicas, municipalidades, embajadas y bancos (DNM, MRE, Municipalidades de Encarnación y Asunción, cancillerías de Rusia y Alemania, etc.)", "Sección «Para inmigrantes»: direcciones, horarios, teléfonos y horarios de la terminal de Encarnación, con enlace y fecha en cada registro", "Decreto 4064/2015 (datos públicos del Paraguay); el resto, hechos citados con su fuente", "12/10/2026 (fecha de cada página en su registro)"),
     ],
     h_not="Qué no usamos",
     not_used=[
