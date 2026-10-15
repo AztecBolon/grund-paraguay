@@ -8,6 +8,23 @@
 Атрибуция по Декрету 4064/2015, ст. 38: источник, по возможности дата обновления,
 без впечатления официальности; OSM — «© OpenStreetMap contributors» (ODbL)."""
 from build import page, icon, href_to, breadcrumbs, schema_breadcrumb, SITE_NAME
+import json as _json, os as _os
+# Открытые данные, производные от OSM (ODbL) — tools/export_opendata.py; если архива нет, ссылки не ставим
+_OD = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "data", "datos-abiertos.json")
+OD = _json.load(open(_OD, encoding="utf-8")) if _os.path.exists(_OD) else None
+def _od(lang):
+    if not OD:
+        return ("Производные данные OSM будут опубликованы отдельно на тех же условиях." if lang == "ru"
+                else "Los datos derivados de OSM se publicarán por separado en las mismas condiciones.")
+    c = OD["counts"]; mb = f'{OD["bytes"] / 1e6:.1f}'.replace(".", ",")
+    href = f'../datos-abiertos/{OD["file"]}'
+    if lang == "ru":
+        return (f'Производные данные OSM опубликованы на тех же условиях (ODbL 1.0): <a href="{href}">архив GeoJSON</a> ({mb} МБ, собран '
+                f'{".".join(reversed(OD["date"].split("-")))}) — {c["calles"]} улиц, {c["lugares"]} объектов с идентификаторами всех источников, '
+                f'{c["lineas"]} автобусных линий, {c["numeros_casa"]} номеров домов и скрипты, которыми собраны данные и тайлы карты.')
+    return (f'Los datos derivados de OSM se publican en las mismas condiciones (ODbL 1.0): <a href="{href}">archivo GeoJSON</a> ({mb} MB, generado el '
+            f'{"/".join(reversed(OD["date"].split("-")))}): {c["calles"]} calles, {c["lugares"]} lugares con los identificadores de todas las fuentes, '
+            f'{c["lineas"]} líneas de ómnibus, {c["numeros_casa"]} números de casa y los scripts con los que se generaron los datos y las teselas.')
 
 OSM_COPYRIGHT = "https://www.openstreetmap.org/copyright"
 
@@ -35,7 +52,7 @@ T = {
         ("INE — слои объектов", "Учебные заведения, публичные медучреждения, полиция, муниципальные здания", "Декрет 4064/2015", "05.10.2026 (слои: 14.12.2023 – 05.02.2026)"),
         ("INE — «Vías Paraguay 2022»", "Названия городских улиц", "Декрет 4064/2015", "05.10.2026 (слой: 06.11.2023)"),
         ("Overture Maps — Places", "Объекты (организации), с фильтром по уровню уверенности", "CDLA-Permissive 2.0", "05.10.2026 (релиз 2026-09-23.1)"),
-        ("Google Open Buildings", "Контуры зданий в Энкарнасьоне и Большом Асунсьоне, где их нет в OSM", "CC BY 4.0", None),
+        ("Google Open Buildings v3 (слой INE «OPEN_BUILDINGS_PY_1»)", "Контуры зданий в Энкарнасьоне и Большом Асунсьоне, где их нет в OSM: 522 797 контуров с уверенностью модели ≥ 0,70, не пересекающихся со зданиями OSM", "CC BY 4.0 (Google); public_domain в метаданных INE", "13.10.2026 (слой INE: 05.01.2024 / 12.03.2026)"),
         ("Valhalla (ПО с открытым кодом) на данных OpenStreetMap", "Маршруты на машине и пешком на карте", "MIT (ПО), ODbL 1.0 (данные)", "граф маршрутов собран 05.10.2026 из выгрузки OSM"),
         ("Сайты госучреждений, муниципалитетов, посольств и банков (DNM, МИД Парагвая, муниципалитеты Энкарнасьона и Асунсьона, МИД России, Auswärtiges Amt и др.)", "Раздел «Иммигрантам»: адреса, часы, телефоны, расписание автовокзала Энкарнасьона — у каждой записи своя ссылка и дата", "Декрет 4064/2015 (госданные Парагвая); прочие — факты со ссылкой на источник", "12.10.2026 (даты страниц — у каждой записи)"),
     ],
@@ -46,7 +63,7 @@ T = {
     ],
     h_attr="Атрибуция",
     attr=[
-        f'Данные карты © <a href="{OSM_COPYRIGHT}">участники OpenStreetMap</a> (OpenStreetMap contributors), лицензия ODbL. Тайлы карты собраны из OSM, INE и Overture; слои каждого источника в тайлах раздельные. Производные данные OSM будут опубликованы отдельно на тех же условиях — ссылка появится здесь.',
+        f'Данные карты © <a href="{OSM_COPYRIGHT}">участники OpenStreetMap</a> (OpenStreetMap contributors), лицензия ODbL. Тайлы карты собраны из OSM, INE и Overture; слои каждого источника в тайлах раздельные. ' + _od("ru"),
         'Государственные данные Парагвая используются по Декрету 4064/2015 (ст. 38) и <a href="https://www.ine.gov.py/microdatos/license.php">лицензии INE на публичную информацию</a>: с указанием источника и даты последнего обновления. Использование не означает поддержки сайта государством. Границы INE приблизительные и не имеют юридической силы.',
         "Overture Maps — по лицензии CDLA-Permissive 2.0; Google Open Buildings — по лицензии CC BY 4.0.",
     ],
@@ -99,7 +116,7 @@ T = {
         ("INE — capas de lugares", "Locales educativos, establecimientos de salud públicos, policía, edificios municipales", "Decreto 4064/2015", "05/10/2026 (capas: 14/12/2023 – 05/02/2026)"),
         ("INE — «Vías Paraguay 2022»", "Nombres de calles urbanas", "Decreto 4064/2015", "05/10/2026 (capa: 06/11/2023)"),
         ("Overture Maps — Places", "Lugares (organizaciones), filtrados por nivel de confianza", "CDLA-Permissive 2.0", "05/10/2026 (versión 2026-09-23.1)"),
-        ("Google Open Buildings", "Contornos de edificios en Encarnación y Gran Asunción donde faltan en OSM", "CC BY 4.0", None),
+        ("Google Open Buildings v3 (capa del INE «OPEN_BUILDINGS_PY_1»)", "Contornos de edificios en Encarnación y Gran Asunción donde faltan en OSM: 522 797 contornos con confianza del modelo ≥ 0,70 que no se superponen a edificios de OSM", "CC BY 4.0 (Google); public_domain en los metadatos del INE", "13/10/2026 (capa del INE: 05/01/2024 / 12/03/2026)"),
         ("Valhalla (software libre) con datos de OpenStreetMap", "Rutas en auto y a pie en el mapa", "MIT (software), ODbL 1.0 (datos)", "red de rutas generada el 05/10/2026 desde la descarga de OSM"),
         ("Sitios de instituciones públicas, municipalidades, embajadas y bancos (DNM, MRE, Municipalidades de Encarnación y Asunción, cancillerías de Rusia y Alemania, etc.)", "Sección «Para inmigrantes»: direcciones, horarios, teléfonos y horarios de la terminal de Encarnación, con enlace y fecha en cada registro", "Decreto 4064/2015 (datos públicos del Paraguay); el resto, hechos citados con su fuente", "12/10/2026 (fecha de cada página en su registro)"),
     ],
@@ -110,7 +127,7 @@ T = {
     ],
     h_attr="Atribución",
     attr=[
-        f'Datos del mapa © <a href="{OSM_COPYRIGHT}">colaboradores de OpenStreetMap</a> (OpenStreetMap contributors), licencia ODbL. Las teselas del mapa combinan OSM, INE y Overture, con capas separadas por fuente. Los datos derivados de OSM se publicarán por separado en las mismas condiciones; el enlace aparecerá aquí.',
+        f'Datos del mapa © <a href="{OSM_COPYRIGHT}">colaboradores de OpenStreetMap</a> (OpenStreetMap contributors), licencia ODbL. Las teselas del mapa combinan OSM, INE y Overture, con capas separadas por fuente. ' + _od("es"),
         'Los datos públicos del Paraguay se usan conforme al Decreto 4064/2015 (art. 38) y a la <a href="https://www.ine.gov.py/microdatos/license.php">licencia de uso de la información pública del INE</a>, citando la fuente y la fecha de la última actualización. Su uso no implica respaldo del Estado a este sitio. Los límites del INE son aproximados y no tienen alcance legal.',
         "Overture Maps, con licencia CDLA-Permissive 2.0; Google Open Buildings, con licencia CC BY 4.0.",
     ],

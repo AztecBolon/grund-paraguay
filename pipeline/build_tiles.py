@@ -145,6 +145,10 @@ def tiles():
            "--drop-densest-as-needed", "--extend-zooms-if-still-dropping", "--no-tile-size-limit" if False else "--maximum-tile-bytes=1500000",
            "--attribution=© OpenStreetMap contributors; INE Paraguay; Overture Maps Foundation", "--name=Paraguay Map", "-q",
            "-j", json.dumps(ZOOM_FILTER)]
+    if os.path.exists(os.path.join(W, "l_buildings_ob.geojsonseq")):   # здания Google Open Buildings — отдельным слоем
+        layers.insert(layers.index("buildings") + 1, "buildings_ob")
+        cmd[cmd.index("--attribution=© OpenStreetMap contributors; INE Paraguay; Overture Maps Foundation")] = \
+            "--attribution=© OpenStreetMap contributors; INE Paraguay; Overture Maps Foundation; Google Open Buildings"
     for l in layers:
         cmd += ["-L", f"{l}:{os.path.join(W, 'l_' + l + '.geojsonseq')}"]
     run(cmd)

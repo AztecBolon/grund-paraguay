@@ -69,3 +69,11 @@ OSM (ODbL) хранится отдельным слоем; дедупликац�
 - Рекламный блок: `AD_SLOTS` в `build.py` (выключен; предпросмотр мест — `site/_dev/reklama.html`).
 - Сайт Grund: модуль `map_link.py` в его `build-scripts` генерируется `python3 tools/export_grund_map.py <build-scripts Grund>`.
   Блоки на сайте Grund включаются флагом `MAP_LIVE = True` в `map_link.py` после публикации карты.
+
+## Здания Google Open Buildings и открытые данные (13–15.10.2026)
+
+- Здания: выгрузка слоя INE `OPEN_BUILDINGS_PY_1` кусками по bbox (`data/raw/open-buildings/<дата>/`, manifest.json),
+  затем `python3 pipeline/ob_buildings.py` (уверенность ≥ 0,70, без пересечений со зданиями OSM) и
+  `python3 pipeline/build_tiles.py tiles` — слой `buildings_ob` отдельно от OSM.
+- Открытые данные, производные от OSM (ODbL): `python3 tools/export_opendata.py` → `site/datos-abiertos/`;
+  ссылка — на странице «О данных».

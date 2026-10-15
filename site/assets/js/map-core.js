@@ -34,7 +34,7 @@
     terr: { label: 'INE Paraguay — Cartografía 2022/2025', license: 'Decreto 4064/2015' }
   };
 
-  var ATTRIB = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · INE Paraguay · Overture Maps Foundation';
+  var ATTRIB = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · INE Paraguay · Overture Maps Foundation · Google Open Buildings';
 
   var protocolAdded = false;
   function addProtocol() {
@@ -96,6 +96,9 @@
           paint: { 'fill-color': '#3B3FA6', 'fill-opacity': 0.07 } },
         { id: 'buildings', type: 'fill', source: 'py', 'source-layer': 'buildings', minzoom: 14,
           paint: { 'fill-color': '#E3E0D9', 'fill-outline-color': '#D6D2CA' } },
+        // Google Open Buildings — только там, где нет зданий OSM (Энкарнасьон и Большой Асунсьон)
+        { id: 'buildings-ob', type: 'fill', source: 'py', 'source-layer': 'buildings_ob', minzoom: 14,
+          paint: { 'fill-color': '#E6E3DD', 'fill-outline-color': '#D9D5CE' } },
         { id: 'admin-bar', type: 'line', source: 'py', 'source-layer': 'admin', minzoom: 12, filter: ['==', ['get', 'level'], 'barrio_localidad'],
           paint: { 'line-color': '#B9BBDB', 'line-width': 0.8, 'line-dasharray': [3, 2] } },
         { id: 'road-case', type: 'line', source: 'py', 'source-layer': 'roads', minzoom: 11,

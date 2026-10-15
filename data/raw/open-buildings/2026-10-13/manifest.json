@@ -1,0 +1,120 @@
+{
+ "source": "INE Paraguay — GeoNode, capa geonode:OPEN_BUILDINGS_PY_1 (Google Open Buildings v3 republicado)",
+ "url": "https://geonode.ine.gov.py/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:OPEN_BUILDINGS_PY_1&outputFormat=SHAPE-ZIP&bbox=<bbox>,EPSG:4326",
+ "fetched": "2026-10-13/2026-10-15",
+ "license": "Google Open Buildings: CC BY 4.0 / ODbL; INE metadata: public_domain",
+ "crs": "EPSG:32721",
+ "note": "22 bbox pieces (zone A Gran Asunción + Encarnación); duplicates at edges removed by id",
+ "files": [
+  {
+   "file": "ob-asu-00.zip",
+   "bytes": 13771,
+   "sha256": "9962aa63ef79a1196449a086ce1160e4d6dfd23af734280e98a59b2179cf2a9d"
+  },
+  {
+   "file": "ob-asu-01.zip",
+   "bytes": 9521326,
+   "sha256": "15f9b471feb461b0d9ad0de67ed0273934b3de9a482d21eccd71a817f7c70a9e"
+  },
+  {
+   "file": "ob-asu-02.zip",
+   "bytes": 277596,
+   "sha256": "61690bee4877e1053bc523ce230d1237bb4360c1223844f556a37b15efb6ab69"
+  },
+  {
+   "file": "ob-asu-100.zip",
+   "bytes": 143867,
+   "sha256": "a10c03c8afc34cccc0a83b93fabb72c6a9257ef448c30aef7f2f4ef4d294a7ab"
+  },
+  {
+   "file": "ob-asu-101.zip",
+   "bytes": 5234022,
+   "sha256": "b4b71dde78786036c0f2289da827ae31325a2745c89720aef02754113cb02ac9"
+  },
+  {
+   "file": "ob-asu-102.zip",
+   "bytes": 7686565,
+   "sha256": "1ad4e64fa018b3cda50118b8564748f3e90e053d44f093f645b028012eddb538"
+  },
+  {
+   "file": "ob-asu-103.zip",
+   "bytes": 13786491,
+   "sha256": "ca91a18f708fc253a8b67a3b20cc4a19f9b9ce24a7afe16d34012ab2f9e18422"
+  },
+  {
+   "file": "ob-asu-1100.zip",
+   "bytes": 4945444,
+   "sha256": "ce9e44ba96aee096a8d5062952062fadcc9fddafec45f30dcea87b1d810b9c15"
+  },
+  {
+   "file": "ob-asu-1101.zip",
+   "bytes": 5576188,
+   "sha256": "0125096415ec077d4abf32f6e01543d7eefe9aac574d0a75d6b09da00985c6ac"
+  },
+  {
+   "file": "ob-asu-1102.zip",
+   "bytes": 6021941,
+   "sha256": "699439e99a7d5d0a8aa2a0af050c9f9f18454a20a387885e4d9fbc92918c88ca"
+  },
+  {
+   "file": "ob-asu-1103.zip",
+   "bytes": 5062378,
+   "sha256": "6a8ae26b766a5fed3fffe1a10be5f6284f2a4453bd654e1a15f81b47309a3341"
+  },
+  {
+   "file": "ob-asu-111.zip",
+   "bytes": 16321312,
+   "sha256": "1eb5a7ada3d7d8a5244e5e46493e2b23cf1bc2e795a6b970455cb5e2b0873403"
+  },
+  {
+   "file": "ob-asu-112.zip",
+   "bytes": 13120005,
+   "sha256": "194d14a5cbd91698f23cf1081623ea2cc8d6007d9b3891fe25052e47e2396de1"
+  },
+  {
+   "file": "ob-asu-113.zip",
+   "bytes": 12208567,
+   "sha256": "ad834560ae360cb5c2fd1d01bbd7329f2b6032ef4176f6388d5e1bf4996ae3f1"
+  },
+  {
+   "file": "ob-asu-12.zip",
+   "bytes": 13656416,
+   "sha256": "de024f5fd782072434f7b6500944450c7af619c2f0b6573c20262f18d05d6136"
+  },
+  {
+   "file": "ob-asu-200.zip",
+   "bytes": 4554227,
+   "sha256": "123d6e4b406e475126f080fc3ce107b72291fbed291c457e23f9c5468f237a93"
+  },
+  {
+   "file": "ob-asu-201.zip",
+   "bytes": 1945441,
+   "sha256": "6c16cfbd61860592569ec1d24ba35472e1bd4916c1692f2d56a7772303ecfa6a"
+  },
+  {
+   "file": "ob-asu-202.zip",
+   "bytes": 8745245,
+   "sha256": "d4ac6bbcb4fcbaf43b3fed8ebfc5ad493a620c99b6f4a8a4667453abe5f8c1b5"
+  },
+  {
+   "file": "ob-asu-203.zip",
+   "bytes": 4333522,
+   "sha256": "2335a927e4f7e268277cee75414620671fb4d159d7d4bfc1fcb087196f4f9142"
+  },
+  {
+   "file": "ob-asu-21.zip",
+   "bytes": 13878418,
+   "sha256": "1ebe818183ba9bb53b6c635dcfe33cb41fc0793bc5395bc107375751a6a19660"
+  },
+  {
+   "file": "ob-asu-22.zip",
+   "bytes": 6328720,
+   "sha256": "24dc0d32d8b160390ebb2bf46285581d0a4d267be795fbe9174b00a7427e31e8"
+  },
+  {
+   "file": "ob-enc.zip",
+   "bytes": 10416708,
+   "sha256": "682c6cc6deea95bf588ce8288f65fc9562bb00654da3c1d580511437022a4e43"
+  }
+ ]
+}
