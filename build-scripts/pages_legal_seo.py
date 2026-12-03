@@ -69,7 +69,6 @@ OFERTA = {
     ],
     h2_details="9. Реквизиты Исполнителя",
     p_details='Fortuna Vida E.A.S.<br>Адрес: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay<br>Email: <a href="mailto:office@fortuna-vida.com.py">office@fortuna-vida.com.py</a><br>Телефон: <a href="tel:+595983955504">+595 98 39 555 04</a><br>Telegram: <a href="https://t.me/grundparaguay">@grundparaguay</a>',
-    p_note="Регистрационный номер (RUC) и прочие корпоративные реквизиты пока не заполнены реальными данными — юридический адрес и остальные контакты уже реальные (см. внутренний чек-лист проекта).",
 ),
 "es": dict(
     title="Oferta pública — Grund Paraguay",
@@ -102,7 +101,6 @@ OFERTA = {
     ],
     h2_details="9. Datos del Prestador",
     p_details='Fortuna Vida E.A.S.<br>Dirección: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay<br>Email: <a href="mailto:office@fortuna-vida.com.py">office@fortuna-vida.com.py</a><br>Teléfono: <a href="tel:+595983955504">+595 98 39 555 04</a><br>Telegram: <a href="https://t.me/grundparaguay">@grundparaguay</a>',
-    p_note="El número de registro (RUC) y otros datos corporativos aún no se completaron con datos reales — el domicilio legal y el resto de los contactos ya son reales (ver la lista de verificación interna del proyecto).",
 ),
 "en": dict(
     title="Public Offer — Grund Paraguay",
@@ -135,7 +133,6 @@ OFERTA = {
     ],
     h2_details="9. Provider details",
     p_details='Fortuna Vida E.A.S.<br>Address: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay<br>Email: <a href="mailto:office@fortuna-vida.com.py">office@fortuna-vida.com.py</a><br>Phone: <a href="tel:+595983955504">+595 98 39 555 04</a><br>Telegram: <a href="https://t.me/grundparaguay">@grundparaguay</a>',
-    p_note="The registration number (RUC) and other corporate details haven't been filled in with real data yet — the legal address and the rest of the contact details are already real (see the project's internal checklist).",
 ),
 "de": dict(
     title="Öffentliches Angebot — Grund Paraguay",
@@ -168,7 +165,6 @@ OFERTA = {
     ],
     h2_details="9. Angaben zum Auftragnehmer",
     p_details='Fortuna Vida E.A.S.<br>Adresse: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay<br>E-Mail: <a href="mailto:office@fortuna-vida.com.py">office@fortuna-vida.com.py</a><br>Telefon: <a href="tel:+595983955504">+595 98 39 555 04</a><br>Telegram: <a href="https://t.me/grundparaguay">@grundparaguay</a>',
-    p_note="Registrierungsnummer (RUC) und weitere Unternehmensangaben sind noch nicht mit echten Daten ausgefüllt — Geschäftssitz und die übrigen Kontaktdaten sind bereits echt (siehe die interne Checkliste des Projekts).",
 ),
 }
 
@@ -190,7 +186,6 @@ for lang in ["ru","es","en","de"]:
 
     <h2>{t["h2_details"]}</h2>
     <p>{t["p_details"]}</p>
-    <p class="confidence-note">{t["p_note"]}</p>
   </div>
 </section>
 '''
@@ -220,7 +215,6 @@ POLITIKA = {
         ["Технические (обязательные)","Базовая работа сайта","Сессия"],
         ["Аналитические","Статистика посещений (если аналитика подключена)","До 12 месяцев"],
     ],
-    p_3_note="Точный список и провайдер аналитики (например, Яндекс.Метрика) будет указан здесь после технического подключения аналитики — см. внутренний чек-лист проекта, блок D.",
     h2_4="4. Передача данных третьим лицам",
     p_4_1="4.1. Мы не передаём данные, собранные через сайт, третьим лицам, за исключением сервисов, технически необходимых для работы сайта (хостинг, сервис аналитики, сервис приёма формы/CRM) — и только в объёме, необходимом для их работы.",
     h2_5="5. Ваши права",
@@ -249,7 +243,6 @@ POLITIKA = {
         ["Técnicas (obligatorias)","Funcionamiento básico del sitio","Sesión"],
         ["Analíticas","Estadísticas de visitas (si la analítica está conectada)","Hasta 12 meses"],
     ],
-    p_3_note="La lista exacta y el proveedor de analítica (por ejemplo, Yandex.Metrica) se indicarán aquí tras la conexión técnica de la analítica — ver la lista de verificación interna del proyecto, bloque D.",
     h2_4="4. Transferencia de datos a terceros",
     p_4_1="4.1. No transferimos los datos recopilados a través del sitio a terceros, salvo a los servicios técnicamente necesarios para el funcionamiento del sitio (hosting, servicio de analítica, servicio de recepción de formularios/CRM) — y solo en la medida necesaria para su funcionamiento.",
     h2_5="5. Sus derechos",
@@ -278,7 +271,6 @@ POLITIKA = {
         ["Technical (required)","Basic site operation","Session"],
         ["Analytics","Visit statistics (if analytics is enabled)","Up to 12 months"],
     ],
-    p_3_note="The exact list and analytics provider (e.g. Yandex.Metrica) will be specified here once analytics is technically integrated — see the project's internal checklist, Block D.",
     h2_4="4. Sharing data with third parties",
     p_4_1="4.1. We do not share data collected through the site with third parties, except for services technically necessary for the site to operate (hosting, analytics service, form-intake/CRM service) — and only to the extent needed for them to function.",
     h2_5="5. Your rights",
@@ -307,7 +299,6 @@ POLITIKA = {
         ["Technisch (erforderlich)","Grundlegender Betrieb der Website","Sitzung"],
         ["Analytics","Besuchsstatistiken (falls Analytics aktiviert ist)","Bis zu 12 Monate"],
     ],
-    p_3_note="Die genaue Liste und der Analytics-Anbieter (z. B. Yandex.Metrica) werden hier nach der technischen Einbindung von Analytics angegeben — siehe die interne Checkliste des Projekts, Block D.",
     h2_4="4. Weitergabe von Daten an Dritte",
     p_4_1="4.1. Wir geben über die Website erhobene Daten nicht an Dritte weiter, ausgenommen an Dienste, die für den Betrieb der Website technisch erforderlich sind (Hosting, Analytics-Dienst, Formular-/CRM-Dienst) — und nur in dem für deren Funktion erforderlichen Umfang.",
     h2_5="5. Ihre Rechte",
@@ -350,7 +341,6 @@ for lang in ["ru","es","en","de"]:
         {table_rows_html}
       </tbody>
     </table>
-    <p class="confidence-note">{t["p_3_note"]}</p>
 
     <h2>{t["h2_4"]}</h2>
     <p>{t["p_4_1"]}</p>

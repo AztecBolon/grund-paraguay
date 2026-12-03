@@ -343,8 +343,8 @@ DOCS_LABEL = {"ru": "Документы", "es": "Documentos", "en": "Documents",
 
 # контактные данные — язык-независимые, используются и в служебной строке хедера, и в подвале
 # (12.08.2026 — реальные реквизиты от заказчика: название, адрес, телефон, email. Telegram
-# заказчик не присылал — @grundparaguay остаётся тем же плейсхолдером, что был; см. пометку
-# ниже в FOOTER_DRAFT_NOTE, которая теперь сужена именно до этого пункта, а не до всех контактов).
+# заказчик не присылал — @grundparaguay остаётся тем же плейсхолдером, что был. Публичная пометка
+# об этом (FOOTER_DRAFT_NOTE) убрана 03.12.2026 при запуске на grandparaguay.com — вопрос открыт).
 CONTACT_PHONE = "+595 98 39 555 04"
 CONTACT_TELEGRAM_HANDLE = "@grundparaguay"
 CONTACT_TELEGRAM_URL = "https://t.me/grundparaguay"
@@ -363,15 +363,6 @@ FOOTER_DOCS_LABEL = {"ru": "Документы", "es": "Documentos", "en": "Docu
 FOOTER_CONTACT_LABEL = {"ru": "Связь", "es": "Contacto", "en": "Get in touch", "de": "Kontakt"}
 FOOTER_HOURS = {"ru": "Будни, 9:00–18:00 (PYT)", "es": "Días hábiles, 9:00–18:00 (PYT)", "en": "Weekdays, 9:00 AM–6:00 PM (PYT)", "de": "Werktags, 9:00–18:00 Uhr (PYT)"}
 FOOTER_COPY = {"ru": f"© 2026 {CONTACT_LEGAL_NAME}", "es": f"© 2026 {CONTACT_LEGAL_NAME}", "en": f"© 2026 {CONTACT_LEGAL_NAME}", "de": f"© 2026 {CONTACT_LEGAL_NAME}"}
-# 12.08.2026 — было общей пометкой «юр. название и контакты пока заглушка»; название, адрес,
-# телефон и email теперь реальные (реквизиты от заказчика), сужено до Telegram и рег. номера —
-# единственных двух пунктов, которые пока не подтверждены.
-FOOTER_DRAFT_NOTE = {
-    "ru": "Тестовая (черновая) версия сайта — Telegram и регистрационный номер компании пока не подтверждены, см. внутренний чек-лист",
-    "es": "Versión de prueba (borrador) del sitio — el Telegram y el número de registro de la empresa aún no están confirmados, ver la lista de verificación interna",
-    "en": "Draft/test version of the site — the Telegram handle and the company's registration number aren't confirmed yet, see internal checklist",
-    "de": "Test-/Entwurfsversion der Website — Telegram-Handle und Handelsregisternummer sind noch nicht bestätigt, siehe interne Checkliste",
-}
 
 def slug(page_id, lang):
     """Возвращает slug страницы на языке lang, либо None, если страница на этом языке не
@@ -496,7 +487,6 @@ def footer(lang):
     </div>
     <div class="foot-bottom">
       <span>{FOOTER_COPY[lang]}</span>
-      <span>{FOOTER_DRAFT_NOTE[lang]}</span>
     </div>
   </div>
 </footer>

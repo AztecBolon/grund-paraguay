@@ -162,7 +162,6 @@ CONTACTS = {
     p_address='Юридический адрес: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay.',
     badge="Данные защищены соглашением о конфиденциальности",
     p_confidential='Ваши данные защищены <a href="{konfidentsialnost}">соглашением о конфиденциальности</a>, которое мы подписываем с каждым клиентом как часть основного соглашения. Мы не обещаем гражданство за год и не смешиваем государственную пошлину с нашим гонораром — это отражено в письменной договорённости, а не только в разговоре на консультации; полная стоимость — на странице <a href="{stoimost}">«Стоимость и тарифы»</a>.',
-    p_note="Telegram — прежний плейсхолдер, не подтверждённый заказчиком; остальные реквизиты (название, адрес, email, телефон) реальные (см. внутренний чек-лист проекта).",
     schema_name="Контакты Grund Paraguay",
 ),
 "es": dict(
@@ -185,7 +184,6 @@ CONTACTS = {
     p_address='Domicilio legal: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay.',
     badge="Datos protegidos por el acuerdo de confidencialidad",
     p_confidential='Sus datos están protegidos por el <a href="{konfidentsialnost}">acuerdo de confidencialidad</a> que firmamos con cada cliente como parte del acuerdo principal. No prometemos la ciudadanía en un año ni mezclamos el arancel estatal con nuestros honorarios — esto consta en el acuerdo por escrito, no solo en la conversación durante la consulta; el costo completo está en la página <a href="{stoimost}">«Costos y tarifas»</a>.',
-    p_note="El Telegram sigue siendo un marcador de posición sin confirmar; el resto de los datos (nombre, domicilio, email, teléfono) son reales (ver la lista de verificación interna del proyecto).",
     schema_name="Contacto de Grund Paraguay",
 ),
 "en": dict(
@@ -208,7 +206,6 @@ CONTACTS = {
     p_address='Registered address: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay.',
     badge="Data protected by a confidentiality agreement",
     p_confidential='Your data is protected by the <a href="{konfidentsialnost}">confidentiality agreement</a> we sign with every client as part of the main agreement. We don\'t promise citizenship in a year, and we don\'t blend the government fee with our own fee — that\'s reflected in the written agreement, not just in the consultation conversation; the full cost is on the <a href="{stoimost}">"Costs and Rates"</a> page.',
-    p_note="The Telegram handle is still an unconfirmed placeholder; the other details (legal name, address, email, phone) are real (see the project's internal checklist).",
     schema_name="Grund Paraguay Contact",
 ),
 "de": dict(
@@ -231,7 +228,6 @@ CONTACTS = {
     p_address='Geschäftssitz: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay.',
     badge="Daten durch Vertraulichkeitsvereinbarung geschützt",
     p_confidential='Ihre Daten sind durch die <a href="{konfidentsialnost}">Vertraulichkeitsvereinbarung</a> geschützt, die wir mit jedem Mandanten als Teil der Hauptvereinbarung unterzeichnen. Wir versprechen keine Staatsbürgerschaft in einem Jahr und vermischen nicht die staatliche Gebühr mit unserem Honorar — das ist in der schriftlichen Vereinbarung festgehalten, nicht nur im Beratungsgespräch; die vollständigen Kosten stehen auf der Seite <a href="{stoimost}">„Preise"</a>.',
-    p_note="Der Telegram-Handle ist weiterhin ein unbestätigter Platzhalter; die übrigen Angaben (Firmenname, Adresse, E-Mail, Telefon) sind echt (siehe interne Checkliste des Projekts).",
     schema_name="Kontakt Grund Paraguay",
 ),
 }
@@ -303,7 +299,6 @@ for lang in ["ru","es","en","de"]:
         <p>{t["p_address"]}</p>
         <div class="seal seal-float">{seal_svg(conf_icon, conf_top, conf_bottom, "seal-"+conf_color, conf_aria, uid=f"kontakty-{lang}")}</div>
         <p>{t["p_confidential"].format(**l)}</p>
-        <p class="confidence-note">{t["p_note"]}</p>
       </div>
     </div>
   </div>
