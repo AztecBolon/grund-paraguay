@@ -82,19 +82,49 @@
     <div class="grid grid-2">
       <div class="prose" style="padding:0;max-width:100%;width:100%;">
         <h2 style="margin-top:0;">Request form</h2>
-        <form onsubmit="event.preventDefault(); this.querySelector('.form-note').style.display='block';" style="display:flex;flex-direction:column;gap:14px;max-width:100%;">
+        <form id="zayavka" class="zayavka-form" action="/api/zayavka.php" method="post" style="display:flex;flex-direction:column;gap:14px;max-width:100%;"
+              data-msg-sending="Sending…" data-msg-ok="Thank you! Your request has been sent — we'll get in touch during business hours (weekdays, 9:00 AM–6:00 PM PYT)." data-msg-error="We couldn't send your request. Please try again or contact us via Telegram or email on the right." data-msg-rate="Too many requests in a row. Please wait a few minutes or contact us directly.">
+          <input type="hidden" name="lang" value="en">
+          <input type="hidden" name="ts" value="">
+          <div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">
+            <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
           <label style="font-size:14px;font-weight:600;color:var(--ink);">Name
-            <input type="text" name="name" required style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
+            <input type="text" name="name" required maxlength="200" autocomplete="name" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
           </label>
           <label style="font-size:14px;font-weight:600;color:var(--ink);">Telegram or email
-            <input type="text" name="contact" required style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
+            <input type="text" name="contact" required maxlength="200" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
           </label>
           <label style="font-size:14px;font-weight:600;color:var(--ink);">Briefly describe your situation
-            <textarea name="message" rows="4" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;"></textarea>
+            <textarea name="message" rows="4" maxlength="5000" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;"></textarea>
           </label>
+          <p style="font-size:13px;color:var(--ink-muted);margin:0;">By sending this request, you agree to the <a href="site-privacy-policy.html">site privacy policy</a>.</p>
           <button class="btn" type="submit" style="align-self:flex-start;border:none;cursor:pointer;">Send request</button>
-          <p class="form-note" style="display:none;font-size:13px;color:var(--ink-muted);">Draft version of the form: request intake isn't yet connected to a real channel (email / Telegram bot / CRM) — that's a technical task under Block D of the MVP checklist. For now, use the Telegram or email on the right.</p>
+          <p class="form-note" role="status" aria-live="polite" style="display:none;font-size:14px;margin:0;"></p>
         </form>
+        <script>
+        (function () {
+          var f = document.getElementById('zayavka'); if (!f) return;
+          var note = f.querySelector('.form-note'), btn = f.querySelector('button[type=submit]');
+          f.elements.ts.value = Date.now();
+          function show(msg, ok) { note.textContent = msg; note.style.display = 'block'; note.style.color = ok ? 'var(--ink)' : '#b3261e'; }
+          var q = new URLSearchParams(location.search).get('zayavka');
+          if (q === 'ok') show(f.dataset.msgOk, true); else if (q === 'error') show(f.dataset.msgError, false);
+          if (!window.fetch || !window.FormData) return;
+          f.addEventListener('submit', function (e) {
+            e.preventDefault();
+            btn.disabled = true; show(f.dataset.msgSending, true);
+            fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
+              .then(function (r) { return r.json().catch(function () { return { ok: false, code: 'server' }; }); })
+              .then(function (d) {
+                if (d.ok) { show(f.dataset.msgOk, true); f.reset(); f.elements.ts.value = Date.now(); }
+                else { show(d.code === 'rate' ? f.dataset.msgRate : f.dataset.msgError, false); }
+              })
+              .catch(function () { show(f.dataset.msgError, false); })
+              .then(function () { btn.disabled = false; });
+          });
+        })();
+        </script>
       </div>
       <div class="prose" style="padding:0;max-width:100%;">
         <h2 style="margin-top:0;">Direct contact</h2>

@@ -22,7 +22,7 @@ CONFIDENTIALITY_SEAL = {
 
 def L(lang):
     return {pid: href_to(pid, lang) for pid in
-            ["home","uslugi","protsess","riski","stoimost","o-kompanii","konfidentsialnost","keisy","kontakty","terminologiya"]}
+            ["home","uslugi","protsess","riski","stoimost","o-kompanii","konfidentsialnost","keisy","kontakty","terminologiya","politika"]}
 
 # ================================================== КЕЙСЫ И ОТЗЫВЫ / CASE STUDIES
 
@@ -152,7 +152,11 @@ CONTACTS = {
     label_contact="Telegram или email",
     label_message="Коротко о ситуации",
     btn_submit="Отправить заявку",
-    form_note="Черновая версия формы: приём заявок пока не подключён к реальному каналу (email/Telegram-бот/CRM) — это техническая задача блока D чек-листа MVP. Пока используйте Telegram или email справа.",
+    form_consent='Отправляя заявку, вы соглашаетесь с <a href="{politika}">политикой конфиденциальности сайта</a>.',
+    msg_sending="Отправляем…",
+    msg_ok="Спасибо! Заявка отправлена — мы свяжемся с вами в рабочее время (будни, 9:00–18:00 PYT).",
+    msg_error="Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в Telegram или на email справа.",
+    msg_rate="Слишком много заявок подряд. Подождите несколько минут или напишите нам напрямую.",
     direct_h2="Прямая связь",
     p_direct='Основной канал коммуникации — Telegram: <a href="https://t.me/grundparaguay">@grundparaguay</a>. Форма заявки на сайте дублирует эту возможность для тех, кто предпочитает не переходить в мессенджер сразу. Также можно написать на <a href="mailto:office@fortuna-vida.com.py">office@fortuna-vida.com.py</a> или позвонить по телефону +595 98 39 555 04 — отвечаем в будни, 9:00–18:00 по времени Парагвая (PYT).',
     p_address='Юридический адрес: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay.',
@@ -171,7 +175,11 @@ CONTACTS = {
     label_contact="Telegram o email",
     label_message="Breve descripción de su situación",
     btn_submit="Enviar solicitud",
-    form_note="Versión de prueba del formulario: la recepción de solicitudes todavía no está conectada a un canal real (email/bot de Telegram/CRM) — es una tarea técnica del bloque D de la lista de verificación del MVP. Mientras tanto, use el Telegram o el email de la derecha.",
+    form_consent='Al enviar la solicitud, acepta la <a href="{politika}">política de privacidad del sitio</a>.',
+    msg_sending="Enviando…",
+    msg_ok="¡Gracias! Su solicitud fue enviada: nos pondremos en contacto en horario laboral (días hábiles, 9:00–18:00 PYT).",
+    msg_error="No se pudo enviar la solicitud. Inténtelo de nuevo o escríbanos por Telegram o email (a la derecha).",
+    msg_rate="Demasiadas solicitudes seguidas. Espere unos minutos o escríbanos directamente.",
     direct_h2="Contacto directo",
     p_direct='El canal principal de comunicación es Telegram: <a href="https://t.me/grundparaguay">@grundparaguay</a>. El formulario del sitio duplica esta opción para quienes prefieren no pasar directamente a un mensajero. También puede escribir a <a href="mailto:office@fortuna-vida.com.py">office@fortuna-vida.com.py</a> o llamar al +595 98 39 555 04 — respondemos en días hábiles, de 9:00 a 18:00 hora de Paraguay (PYT).',
     p_address='Domicilio legal: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay.',
@@ -190,7 +198,11 @@ CONTACTS = {
     label_contact="Telegram or email",
     label_message="Briefly describe your situation",
     btn_submit="Send request",
-    form_note="Draft version of the form: request intake isn't yet connected to a real channel (email / Telegram bot / CRM) — that's a technical task under Block D of the MVP checklist. For now, use the Telegram or email on the right.",
+    form_consent='By sending this request, you agree to the <a href="{politika}">site privacy policy</a>.',
+    msg_sending="Sending…",
+    msg_ok="Thank you! Your request has been sent — we'll get in touch during business hours (weekdays, 9:00 AM–6:00 PM PYT).",
+    msg_error="We couldn't send your request. Please try again or contact us via Telegram or email on the right.",
+    msg_rate="Too many requests in a row. Please wait a few minutes or contact us directly.",
     direct_h2="Direct contact",
     p_direct='Our main communication channel is Telegram: <a href="https://t.me/grundparaguay">@grundparaguay</a>. The form on the site duplicates this option for those who\'d rather not switch to a messenger right away. You can also write to <a href="mailto:office@fortuna-vida.com.py">office@fortuna-vida.com.py</a> or call +595 98 39 555 04 — we respond on weekdays, 9:00 AM–6:00 PM Paraguay time (PYT).',
     p_address='Registered address: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay.',
@@ -209,7 +221,11 @@ CONTACTS = {
     label_contact="Telegram oder E-Mail",
     label_message="Kurz zur Situation",
     btn_submit="Anfrage senden",
-    form_note="Entwurfsversion des Formulars: Die Annahme von Anfragen ist noch nicht mit einem echten Kanal verbunden (E-Mail/Telegram-Bot/CRM) — das ist eine technische Aufgabe von Block D der MVP-Checkliste. Nutzen Sie vorerst Telegram oder E-Mail rechts.",
+    form_consent='Mit dem Absenden stimmen Sie der <a href="{politika}">Datenschutzerklärung der Website</a> zu.',
+    msg_sending="Wird gesendet…",
+    msg_ok="Vielen Dank! Ihre Anfrage wurde gesendet — wir melden uns während der Geschäftszeiten (werktags, 9:00–18:00 Uhr PYT).",
+    msg_error="Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns per Telegram oder E-Mail (rechts).",
+    msg_rate="Zu viele Anfragen hintereinander. Bitte warten Sie einige Minuten oder kontaktieren Sie uns direkt.",
     direct_h2="Direkter Kontakt",
     p_direct='Der Hauptkommunikationskanal ist Telegram: <a href="https://t.me/grundparaguay">@grundparaguay</a>. Das Formular auf der Website dupliziert diese Möglichkeit für diejenigen, die nicht sofort zu einem Messenger wechseln möchten. Sie können auch an <a href="mailto:office@fortuna-vida.com.py">office@fortuna-vida.com.py</a> schreiben oder unter +595 98 39 555 04 anrufen — wir antworten werktags, 9:00–18:00 Uhr paraguayischer Zeit (PYT).',
     p_address='Geschäftssitz: ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay.',
@@ -237,19 +253,49 @@ for lang in ["ru","es","en","de"]:
     <div class="grid grid-2">
       <div class="prose" style="padding:0;max-width:100%;width:100%;">
         <h2 style="margin-top:0;">{t["form_h2"]}</h2>
-        <form onsubmit="event.preventDefault(); this.querySelector('.form-note').style.display='block';" style="display:flex;flex-direction:column;gap:14px;max-width:100%;">
+        <form id="zayavka" class="zayavka-form" action="/api/zayavka.php" method="post" style="display:flex;flex-direction:column;gap:14px;max-width:100%;"
+              data-msg-sending="{t["msg_sending"]}" data-msg-ok="{t["msg_ok"]}" data-msg-error="{t["msg_error"]}" data-msg-rate="{t["msg_rate"]}">
+          <input type="hidden" name="lang" value="{lang}">
+          <input type="hidden" name="ts" value="">
+          <div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">
+            <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
           <label style="font-size:14px;font-weight:600;color:var(--ink);">{t["label_name"]}
-            <input type="text" name="name" required style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
+            <input type="text" name="name" required maxlength="200" autocomplete="name" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
           </label>
           <label style="font-size:14px;font-weight:600;color:var(--ink);">{t["label_contact"]}
-            <input type="text" name="contact" required style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
+            <input type="text" name="contact" required maxlength="200" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
           </label>
           <label style="font-size:14px;font-weight:600;color:var(--ink);">{t["label_message"]}
-            <textarea name="message" rows="4" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;"></textarea>
+            <textarea name="message" rows="4" maxlength="5000" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;"></textarea>
           </label>
+          <p style="font-size:13px;color:var(--ink-muted);margin:0;">{t["form_consent"].format(**l)}</p>
           <button class="btn" type="submit" style="align-self:flex-start;border:none;cursor:pointer;">{t["btn_submit"]}</button>
-          <p class="form-note" style="display:none;font-size:13px;color:var(--ink-muted);">{t["form_note"]}</p>
+          <p class="form-note" role="status" aria-live="polite" style="display:none;font-size:14px;margin:0;"></p>
         </form>
+        <script>
+        (function () {{
+          var f = document.getElementById('zayavka'); if (!f) return;
+          var note = f.querySelector('.form-note'), btn = f.querySelector('button[type=submit]');
+          f.elements.ts.value = Date.now();
+          function show(msg, ok) {{ note.textContent = msg; note.style.display = 'block'; note.style.color = ok ? 'var(--ink)' : '#b3261e'; }}
+          var q = new URLSearchParams(location.search).get('zayavka');
+          if (q === 'ok') show(f.dataset.msgOk, true); else if (q === 'error') show(f.dataset.msgError, false);
+          if (!window.fetch || !window.FormData) return;
+          f.addEventListener('submit', function (e) {{
+            e.preventDefault();
+            btn.disabled = true; show(f.dataset.msgSending, true);
+            fetch(f.action, {{ method: 'POST', body: new FormData(f), headers: {{ 'Accept': 'application/json' }} }})
+              .then(function (r) {{ return r.json().catch(function () {{ return {{ ok: false, code: 'server' }}; }}); }})
+              .then(function (d) {{
+                if (d.ok) {{ show(f.dataset.msgOk, true); f.reset(); f.elements.ts.value = Date.now(); }}
+                else {{ show(d.code === 'rate' ? f.dataset.msgRate : f.dataset.msgError, false); }}
+              }})
+              .catch(function () {{ show(f.dataset.msgError, false); }})
+              .then(function () {{ btn.disabled = false; }});
+          }});
+        }})();
+        </script>
       </div>
       <div class="prose" style="padding:0;max-width:100%;">
         <h2 style="margin-top:0;">{t["direct_h2"]}</h2>

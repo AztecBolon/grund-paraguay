@@ -12,4 +12,5 @@ deployment:
     - /usr/bin/rsync -a --delete en/ $DEPLOYPATH/en/
     - /usr/bin/rsync -a --delete de/ $DEPLOYPATH/de/
     - /usr/bin/rsync -a --delete assets/ $DEPLOYPATH/assets/
+    - /usr/bin/rsync -a --delete api/ $DEPLOYPATH/api/
     - /bin/cp -f index.html robots.txt sitemap.xml .htaccess $DEPLOYPATH/

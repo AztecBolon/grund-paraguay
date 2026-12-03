@@ -82,19 +82,49 @@
     <div class="grid grid-2">
       <div class="prose" style="padding:0;max-width:100%;width:100%;">
         <h2 style="margin-top:0;">Форма заявки</h2>
-        <form onsubmit="event.preventDefault(); this.querySelector('.form-note').style.display='block';" style="display:flex;flex-direction:column;gap:14px;max-width:100%;">
+        <form id="zayavka" class="zayavka-form" action="/api/zayavka.php" method="post" style="display:flex;flex-direction:column;gap:14px;max-width:100%;"
+              data-msg-sending="Отправляем…" data-msg-ok="Спасибо! Заявка отправлена — мы свяжемся с вами в рабочее время (будни, 9:00–18:00 PYT)." data-msg-error="Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в Telegram или на email справа." data-msg-rate="Слишком много заявок подряд. Подождите несколько минут или напишите нам напрямую.">
+          <input type="hidden" name="lang" value="ru">
+          <input type="hidden" name="ts" value="">
+          <div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">
+            <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
           <label style="font-size:14px;font-weight:600;color:var(--ink);">Имя
-            <input type="text" name="name" required style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
+            <input type="text" name="name" required maxlength="200" autocomplete="name" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
           </label>
           <label style="font-size:14px;font-weight:600;color:var(--ink);">Telegram или email
-            <input type="text" name="contact" required style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
+            <input type="text" name="contact" required maxlength="200" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;">
           </label>
           <label style="font-size:14px;font-weight:600;color:var(--ink);">Коротко о ситуации
-            <textarea name="message" rows="4" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;"></textarea>
+            <textarea name="message" rows="4" maxlength="5000" style="display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid rgba(20,33,59,.25);border-radius:4px;font-family:inherit;font-size:15px;"></textarea>
           </label>
+          <p style="font-size:13px;color:var(--ink-muted);margin:0;">Отправляя заявку, вы соглашаетесь с <a href="politika-konfidentsialnosti.html">политикой конфиденциальности сайта</a>.</p>
           <button class="btn" type="submit" style="align-self:flex-start;border:none;cursor:pointer;">Отправить заявку</button>
-          <p class="form-note" style="display:none;font-size:13px;color:var(--ink-muted);">Черновая версия формы: приём заявок пока не подключён к реальному каналу (email/Telegram-бот/CRM) — это техническая задача блока D чек-листа MVP. Пока используйте Telegram или email справа.</p>
+          <p class="form-note" role="status" aria-live="polite" style="display:none;font-size:14px;margin:0;"></p>
         </form>
+        <script>
+        (function () {
+          var f = document.getElementById('zayavka'); if (!f) return;
+          var note = f.querySelector('.form-note'), btn = f.querySelector('button[type=submit]');
+          f.elements.ts.value = Date.now();
+          function show(msg, ok) { note.textContent = msg; note.style.display = 'block'; note.style.color = ok ? 'var(--ink)' : '#b3261e'; }
+          var q = new URLSearchParams(location.search).get('zayavka');
+          if (q === 'ok') show(f.dataset.msgOk, true); else if (q === 'error') show(f.dataset.msgError, false);
+          if (!window.fetch || !window.FormData) return;
+          f.addEventListener('submit', function (e) {
+            e.preventDefault();
+            btn.disabled = true; show(f.dataset.msgSending, true);
+            fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
+              .then(function (r) { return r.json().catch(function () { return { ok: false, code: 'server' }; }); })
+              .then(function (d) {
+                if (d.ok) { show(f.dataset.msgOk, true); f.reset(); f.elements.ts.value = Date.now(); }
+                else { show(d.code === 'rate' ? f.dataset.msgRate : f.dataset.msgError, false); }
+              })
+              .catch(function () { show(f.dataset.msgError, false); })
+              .then(function () { btn.disabled = false; });
+          });
+        })();
+        </script>
       </div>
       <div class="prose" style="padding:0;max-width:100%;">
         <h2 style="margin-top:0;">Прямая связь</h2>
