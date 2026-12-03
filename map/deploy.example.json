@@ -1,7 +1,10 @@
 {
-  "ftp_host": "grandparaguay.com",
-  "tls_hostname": "prod.sxb1.secureserver.net",
+  "ftp_host": "sxb1plzcpnl507414.prod.sxb1.secureserver.net",
+  "tls_hostname": "sxb1plzcpnl507414.prod.sxb1.secureserver.net",
   "ftp_user": "deploy-map@grandparaguay.com",
   "ftp_password": "",
-  "site_url": "https://map.grandparaguay.com"
+  "site_url": "https://map.grandparaguay.com",
+  "cpanel_host": "sxb1plzcpnl507414.prod.sxb1.secureserver.net",
+  "cpanel_user": "k70mg18guesm",
+  "cpanel_api_token": ""
 }

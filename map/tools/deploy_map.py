@@ -219,9 +219,30 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--skip-tiles", action="store_true", help="не проверять и не заливать тайлы")
+    ap.add_argument("--reuse-zip", action="store_true",
+                    help="взять уже собранный .deploy/site.zip (если сайт с тех пор не пересобирался)")
+    ap.add_argument("--upload-only", action="store_true", help="только залить по FTP, распаковку не запускать")
+    ap.add_argument("--extract-only", action="store_true", help="только распаковать ранее залитое (--upload-only)")
     a = ap.parse_args()
+    token_file = os.path.join(WORK, "extract.token")
 
-    zip_path, tops = build_zip()
+    if a.extract_only:
+        c = load_config()
+        if not os.path.exists(token_file):
+            sys.exit("нет .deploy/extract.token — сначала --upload-only")
+        extract_remote(c, open(token_file).read().strip())
+        os.remove(token_file)
+        return
+
+    if a.reuse_zip:
+        zip_path = os.path.join(WORK, "site.zip")
+        if not os.path.exists(zip_path):
+            sys.exit("нет .deploy/site.zip — запустите без --reuse-zip")
+        with zipfile.ZipFile(zip_path) as z:
+            tops = sorted({n.split("/", 1)[0] for n in z.namelist()})
+            print(f"архив: {len(z.namelist())} файлов (собран ранее)")
+    else:
+        zip_path, tops = build_zip()
     tiles = os.path.join(SITE, *TILES_REL.split("/"))
     tiles_sha = sha256(tiles) if os.path.exists(tiles) and not a.skip_tiles else None
     if not a.skip_tiles and not tiles_sha:
@@ -259,6 +280,16 @@ def main():
             f.storbinary("STOR /tiles/paraguay.pmtiles.sha256", io.BytesIO(tiles_sha.encode()))
     f.quit()
 
+    with open(token_file, "w") as fh:
+        fh.write(token)
+    if a.upload_only:
+        print("залито; распаковка: python tools/deploy_map.py --extract-only")
+        return
+    extract_remote(c, token)
+    os.remove(token_file)
+
+
+def extract_remote(c, token):
     info = call(c, token, step="info")
     total = info["entries"]
     print(f"распаковка на сервере (PHP {info.get('php')}): {total} файлов")
