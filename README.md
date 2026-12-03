@@ -41,3 +41,15 @@ python3 check_links.py
 ```
 
 Проверяет все href/src во всех собранных HTML-файлах на битые ссылки и якоря.
+
+## Деплой (https://grandparaguay.com)
+
+Хостинг — GoDaddy Web Hosting Economy (cPanel), IP 92.205.174.190. DNS домена — в GoDaddy.
+
+1. Пересобрать страницы (см. выше), проверить `check_links.py`, закоммитить и запушить в `main`.
+2. cPanel → **Git Version Control** → репозиторий `grund-paraguay` → **Manage** → **Pull or Deploy**:
+   «Update from Remote», затем «Deploy HEAD Commit».
+3. Что копируется в `public_html`, описано в `.cpanel.yml` (языковые папки, `assets/`, корневые файлы,
+   `.htaccess`). `build-scripts/` на хостинг не попадает.
+
+`.htaccess` делает 301 с `http://` и `www.` на `https://grandparaguay.com/`.

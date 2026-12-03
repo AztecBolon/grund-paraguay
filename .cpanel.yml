@@ -1,0 +1,15 @@
+---
+# Деплой на GoDaddy cPanel (Git Version Control → Deploy HEAD Commit).
+# Копирует в public_html только собранный сайт; build-scripts/, README и служебные
+# файлы на хостинг не попадают. rsync --delete — только внутри языковых папок и assets,
+# чтобы не трогать .well-known (AutoSSL) и cgi-bin в корне public_html.
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/k70mg18guesm/public_html
+    - /bin/mkdir -p $DEPLOYPATH
+    - /usr/bin/rsync -a --delete ru/ $DEPLOYPATH/ru/
+    - /usr/bin/rsync -a --delete es/ $DEPLOYPATH/es/
+    - /usr/bin/rsync -a --delete en/ $DEPLOYPATH/en/
+    - /usr/bin/rsync -a --delete de/ $DEPLOYPATH/de/
+    - /usr/bin/rsync -a --delete assets/ $DEPLOYPATH/assets/
+    - /bin/cp -f index.html robots.txt sitemap.xml .htaccess $DEPLOYPATH/
