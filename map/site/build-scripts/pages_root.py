@@ -43,15 +43,28 @@ var m={{{dests}}};if(!/[?&]stay/.test(location.search))location.replace(m[t]);}}
 {cards}
 </div></body></html>''')
 
+SITEMAP_CHUNK = 10000  # лимит протокола — 50 000 URL и 50 МБ на файл; с hreflang 10 000 ≈ 4–5 МБ
+
 def build_sitemap():
+    """sitemap.xml — индекс (sitemapindex), сами адреса — в sitemap-1.xml, sitemap-2.xml, …"""
+    import glob
     from build import page_url as url
     entries = []
     for pid, lang in PAGES_BUILT:
         alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{url(pid, l)}"/>' for l in LANGS if slug(pid, l))
         entries.append(f"  <url>\n    <loc>{url(pid, lang)}</loc>\n    <lastmod>{BUILD_DATE}</lastmod>{alts}\n  </url>")
+    for old in glob.glob(os.path.join(ROOT, "sitemap-*.xml")):
+        os.remove(old)
+    parts = [entries[i:i + SITEMAP_CHUNK] for i in range(0, len(entries), SITEMAP_CHUNK)]
+    for n, chunk in enumerate(parts, 1):
+        _write(f"sitemap-{n}.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+               + "\n".join(chunk) + "\n</urlset>\n")
     _write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-           + "\n".join(entries) + "\n</urlset>\n")
+           '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+           + "\n".join(f"  <sitemap>\n    <loc>{DOMAIN}/sitemap-{n}.xml</loc>\n    <lastmod>{BUILD_DATE}</lastmod>\n  </sitemap>"
+                       for n in range(1, len(parts) + 1))
+           + "\n</sitemapindex>\n")
     _write("robots.txt", f"User-agent: *\nDisallow: /_dev/\n\nSitemap: {DOMAIN}/sitemap.xml\n")
 
 SPECIMENS = [

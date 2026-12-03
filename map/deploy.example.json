@@ -1,0 +1,7 @@
+{
+  "ftp_host": "grandparaguay.com",
+  "tls_hostname": "prod.sxb1.secureserver.net",
+  "ftp_user": "deploy-map@grandparaguay.com",
+  "ftp_password": "",
+  "site_url": "https://map.grandparaguay.com"
+}

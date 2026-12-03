@@ -17,6 +17,7 @@ __pycache__/
 /site/assets/img/favicon.svg
 /site/index.html
 /site/sitemap.xml
+/site/sitemap-*.xml
 /site/robots.txt
 /site/_dev/
 
@@ -26,3 +27,7 @@ __pycache__/
 /site/search/
 /site/datos-abiertos/
 /data/raw/*.zip
+
+# деплой карты: доступы FTP и рабочая папка архива — не в git
+/deploy.local.json
+/.deploy/

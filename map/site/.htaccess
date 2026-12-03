@@ -1,0 +1,54 @@
+# map.grandparaguay.com — настройки Apache (GoDaddy cPanel). Выкладывается tools/deploy_map.py.
+
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset utf-8
+AddType application/json .json
+AddType application/geo+json .geojson
+AddType application/octet-stream .pmtiles
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Проверки сертификатов (AutoSSL) не редиректим.
+RewriteCond %{REQUEST_URI} ^/\.well-known/ [NC]
+RewriteRule ^ - [L]
+
+# http → https
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^(.*)$ https://map.grandparaguay.com/$1 [R=301,L]
+
+# Служебное: сборочные скрипты, черновые страницы, временные файлы деплоя (кроме распаковщика).
+RewriteRule ^(build-scripts|_dev|\.git)(/|$) - [F,L]
+RewriteCond %{REQUEST_URI} !^/_deploy/extract\.php$
+RewriteRule ^_deploy(/|$) - [F,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+# Тайлы читаются диапазонами (HTTP Range) — без сжатия на лету.
+<FilesMatch "\.pmtiles$">
+  Header set Accept-Ranges bytes
+  SetEnv no-gzip 1
+</FilesMatch>
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/html "access plus 0 seconds"
+ExpiresByType text/css "access plus 7 days"
+ExpiresByType application/javascript "access plus 7 days"
+ExpiresByType application/json "access plus 1 day"
+ExpiresByType application/geo+json "access plus 1 day"
+ExpiresByType application/octet-stream "access plus 1 day"
+ExpiresByType image/svg+xml "access plus 30 days"
+ExpiresByType image/png "access plus 30 days"
+ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json application/geo+json application/xml text/xml image/svg+xml text/plain
+</IfModule>
