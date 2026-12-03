@@ -8,39 +8,13 @@ def L(lang):
     return {pid: href_to(pid, lang) for pid in
             ["home","uslugi","protsess","riski","stoimost","o-kompanii","konfidentsialnost","keisy","kontakty","terminologiya"]}
 
-DRAFT_BANNER = {
-"ru": '''
-<div class="callout" style="border-color:var(--red);">
-  <span class="callout-label" style="color:var(--red-deep);">Черновик — не публиковать без юридической вычитки</span>
-  Этот документ подготовлен как рабочий черновик для запуска первой версии сайта и пока не проверен юристом. Перед публичным запуском его нужно показать юристу (желательно — практикующему в Парагвае и знакомому с применимым к сайту правом), а также заменить тестовые реквизиты компании на реальные.
-</div>
-''',
-"es": '''
-<div class="callout" style="border-color:var(--red);">
-  <span class="callout-label" style="color:var(--red-deep);">Borrador — no publicar sin revisión legal</span>
-  Este documento se preparó como borrador de trabajo para el lanzamiento de la primera versión del sitio y todavía no fue revisado por un abogado. Antes del lanzamiento público debe mostrarse a un abogado (idealmente con ejercicio en Paraguay y conocimiento del derecho aplicable al sitio), y los datos de prueba de la empresa deben reemplazarse por datos reales.
-</div>
-''',
-"en": '''
-<div class="callout" style="border-color:var(--red);">
-  <span class="callout-label" style="color:var(--red-deep);">Draft — do not publish without legal review</span>
-  This document was prepared as a working draft for launching the first version of the site and has not yet been reviewed by a lawyer. Before a public launch it needs to be shown to a lawyer (ideally one practicing in Paraguay and familiar with the law applicable to the site), and the company's placeholder details need to be replaced with real ones.
-</div>
-''',
-"de": '''
-<div class="callout" style="border-color:var(--red);">
-  <span class="callout-label" style="color:var(--red-deep);">Entwurf — nicht ohne rechtliche Prüfung veröffentlichen</span>
-  Dieses Dokument wurde als Arbeitsentwurf für den Start der ersten Version der Website erstellt und wurde noch nicht von einem Anwalt geprüft. Vor einer öffentlichen Veröffentlichung muss es einem Anwalt vorgelegt werden (idealerweise einem in Paraguay tätigen Anwalt, der mit dem auf die Website anwendbaren Recht vertraut ist), und die Platzhalterangaben des Unternehmens müssen durch echte Daten ersetzt werden.
-</div>
-''',
-}
 
 # ==================================================== ОФЕРТА / PUBLIC OFFER
 
 OFERTA = {
 "ru": dict(
     title="Публичная оферта — Grund Paraguay",
-    description="Публичная оферта на оказание консультационных услуг по переезду, резидентуре и бизнесу в Парагвае. Черновик, требует юридической вычитки.",
+    description="Публичная оферта на оказание консультационных услуг по переезду, резидентуре и бизнесу в Парагвае.",
     h1="Публичная оферта на оказание консультационных услуг",
     p_scope='Действует в отношении услуг, описанных на странице <a href="{uslugi}">«Услуги»</a>: резидентура, сопровождение и комплаенс, гражданство, инвесторский путь, проверка недвижимости, открытие компании, сопровождение сделок купли-продажи бизнеса. Не заменяет индивидуальное соглашение с клиентом, которое фиксирует объём и стоимость конкретной услуги (см. страницу <a href="{o-kompanii}">«О компании»</a>).',
     sections=[
@@ -72,7 +46,7 @@ OFERTA = {
 ),
 "es": dict(
     title="Oferta pública — Grund Paraguay",
-    description="Oferta pública para la prestación de servicios de consultoría sobre mudanza, residencia y negocios en Paraguay. Borrador, requiere revisión legal.",
+    description="Oferta pública para la prestación de servicios de consultoría sobre mudanza, residencia y negocios en Paraguay.",
     h1="Oferta pública para la prestación de servicios de consultoría",
     p_scope='Aplica a los servicios descritos en la página <a href="{uslugi}">«Servicios»</a>: residencia, acompañamiento y cumplimiento, ciudadanía, vía de inversor, due diligence inmobiliario, constitución de empresas, acompañamiento en la compraventa de negocios. No reemplaza el acuerdo individual con el cliente, que fija el alcance y el costo del servicio concreto (ver la página <a href="{o-kompanii}">«Sobre nosotros»</a>).',
     sections=[
@@ -104,7 +78,7 @@ OFERTA = {
 ),
 "en": dict(
     title="Public Offer — Grund Paraguay",
-    description="Public offer for consulting services on relocation, residency, and business in Paraguay. Draft, requires legal review.",
+    description="Public offer for consulting services on relocation, residency, and business in Paraguay.",
     h1="Public offer for the provision of consulting services",
     p_scope='This applies to the services described on the <a href="{uslugi}">"Services"</a> page: residency, ongoing support and compliance, citizenship, the investor route, real-estate due diligence, company formation, and support for business purchase/sale deals. It does not replace the individual agreement with the client, which fixes the scope and cost of a specific service (see the <a href="{o-kompanii}">"About Us"</a> page).',
     sections=[
@@ -136,7 +110,7 @@ OFERTA = {
 ),
 "de": dict(
     title="Öffentliches Angebot — Grund Paraguay",
-    description="Öffentliches Angebot für Beratungsleistungen zu Umzug, Aufenthaltsrecht und Geschäftstätigkeit in Paraguay. Entwurf, erfordert rechtliche Prüfung.",
+    description="Öffentliches Angebot für Beratungsleistungen zu Umzug, Aufenthaltsrecht und Geschäftstätigkeit in Paraguay.",
     h1="Öffentliches Angebot zur Erbringung von Beratungsleistungen",
     p_scope='Gilt für die auf der Seite <a href="{uslugi}">„Leistungen"</a> beschriebenen Dienstleistungen: Aufenthaltsrecht, laufende Begleitung und Compliance, Staatsbürgerschaft, der Investorenweg, Immobilien-Due-Diligence, Unternehmensgründung und Begleitung beim Kauf/Verkauf von Unternehmen. Es ersetzt nicht die individuelle Vereinbarung mit dem Mandanten, die Umfang und Kosten der konkreten Leistung festlegt (siehe die Seite <a href="{o-kompanii}">„Über uns"</a>).',
     sections=[
@@ -179,7 +153,6 @@ for lang in ["ru","es","en","de"]:
 </section>
 <section style="padding-top:0;">
   <div class="prose">
-    {DRAFT_BANNER[lang]}
     <p class="confidence-note">{t["p_scope"].format(**l)}</p>
 
     {sections_html}
@@ -198,7 +171,7 @@ for lang in ["ru","es","en","de"]:
 POLITIKA = {
 "ru": dict(
     title="Политика конфиденциальности сайта — Grund Paraguay",
-    description="Как сайт grandparaguay.com обрабатывает данные посетителей: формы, куки, аналитика. Черновик, требует юридической вычитки.",
+    description="Как сайт grandparaguay.com обрабатывает данные посетителей: формы, куки, аналитика.",
     h1="Политика конфиденциальности сайта",
     p_scope='Этот документ описывает обработку данных посетителей и пользователей самого сайта grandparaguay.com — куки, формы, аналитика. Это не то же самое, что клиентское <a href="{konfidentsialnost}">соглашение о конфиденциальности</a>, которое защищает данные иммиграционного дела уже подписавших соглашение клиентов, — оба документа нужны и решают разные задачи (см. пояснение на странице «Конфиденциальность»).',
     h2_1="1. Какие данные мы собираем",
@@ -226,7 +199,7 @@ POLITIKA = {
 ),
 "es": dict(
     title="Política de privacidad del sitio — Grund Paraguay",
-    description="Cómo trata el sitio grandparaguay.com los datos de sus visitantes: formularios, cookies, analítica. Borrador, requiere revisión legal.",
+    description="Cómo trata el sitio grandparaguay.com los datos de sus visitantes: formularios, cookies, analítica.",
     h1="Política de privacidad del sitio",
     p_scope='Este documento describe el tratamiento de los datos de los visitantes y usuarios del propio sitio grandparaguay.com — cookies, formularios, analítica. No es lo mismo que el <a href="{konfidentsialnost}">acuerdo de confidencialidad</a> con el cliente, que protege los datos del trámite migratorio de los clientes que ya firmaron el acuerdo — ambos documentos son necesarios y cumplen funciones distintas (ver la explicación en la página «Confidencialidad»).',
     h2_1="1. Qué datos recopilamos",
@@ -254,7 +227,7 @@ POLITIKA = {
 ),
 "en": dict(
     title="Site Privacy Policy — Grund Paraguay",
-    description="How the grandparaguay.com site handles visitor data: forms, cookies, analytics. Draft, requires legal review.",
+    description="How the grandparaguay.com site handles visitor data: forms, cookies, analytics.",
     h1="Site Privacy Policy",
     p_scope='This document describes how data from visitors and users of the grandparaguay.com site itself is handled — cookies, forms, analytics. It is not the same as the client <a href="{konfidentsialnost}">confidentiality agreement</a>, which protects the immigration-case data of clients who have already signed an agreement — both documents are needed and serve different purposes (see the explanation on the "Confidentiality" page).',
     h2_1="1. What data we collect",
@@ -282,7 +255,7 @@ POLITIKA = {
 ),
 "de": dict(
     title="Datenschutzerklärung der Website — Grund Paraguay",
-    description="Wie die Website grandparaguay.com Besucherdaten verarbeitet: Formulare, Cookies, Analytics. Entwurf, erfordert rechtliche Prüfung.",
+    description="Wie die Website grandparaguay.com Besucherdaten verarbeitet: Formulare, Cookies, Analytics.",
     h1="Datenschutzerklärung der Website",
     p_scope='Dieses Dokument beschreibt die Verarbeitung von Daten der Besucher und Nutzer der Website grandparaguay.com selbst — Cookies, Formulare, Analytics. Es ist nicht dasselbe wie die <a href="{konfidentsialnost}">Vertraulichkeitsvereinbarung</a> mit dem Mandanten, die die Daten des Einwanderungsverfahrens von Mandanten mit bereits unterzeichneter Vereinbarung schützt — beide Dokumente sind erforderlich und erfüllen unterschiedliche Zwecke (siehe die Erläuterung auf der Seite „Vertraulichkeit").',
     h2_1="1. Welche Daten wir erheben",
@@ -321,7 +294,6 @@ for lang in ["ru","es","en","de"]:
 </section>
 <section style="padding-top:0;">
   <div class="prose">
-    {DRAFT_BANNER[lang]}
     <p class="confidence-note">{t["p_scope"].format(**l)}</p>
 
     <h2>{t["h2_1"]}</h2>
