@@ -203,9 +203,9 @@ for lang in ["ru","es","en","de"]:
 POLITIKA = {
 "ru": dict(
     title="Политика конфиденциальности сайта — Grund Paraguay",
-    description="Как сайт grundparaguay.com обрабатывает данные посетителей: формы, куки, аналитика. Черновик, требует юридической вычитки.",
+    description="Как сайт grandparaguay.com обрабатывает данные посетителей: формы, куки, аналитика. Черновик, требует юридической вычитки.",
     h1="Политика конфиденциальности сайта",
-    p_scope='Этот документ описывает обработку данных посетителей и пользователей самого сайта grundparaguay.com — куки, формы, аналитика. Это не то же самое, что клиентское <a href="{konfidentsialnost}">соглашение о конфиденциальности</a>, которое защищает данные иммиграционного дела уже подписавших соглашение клиентов, — оба документа нужны и решают разные задачи (см. пояснение на странице «Конфиденциальность»).',
+    p_scope='Этот документ описывает обработку данных посетителей и пользователей самого сайта grandparaguay.com — куки, формы, аналитика. Это не то же самое, что клиентское <a href="{konfidentsialnost}">соглашение о конфиденциальности</a>, которое защищает данные иммиграционного дела уже подписавших соглашение клиентов, — оба документа нужны и решают разные задачи (см. пояснение на странице «Конфиденциальность»).',
     h2_1="1. Какие данные мы собираем",
     p_1_1='1.1. Данные, которые вы указываете сами: имя, контакт для связи (Telegram, email, телефон), текст сообщения — при заполнении формы заявки на странице <a href="{kontakty}">«Контакты»</a>.',
     p_1_2="1.2. Технические данные о посещении сайта: обезличенные данные веб-аналитики (страницы, длительность визита, источник перехода) — при условии, что аналитика подключена (см. пункт 4).",
@@ -232,9 +232,9 @@ POLITIKA = {
 ),
 "es": dict(
     title="Política de privacidad del sitio — Grund Paraguay",
-    description="Cómo trata el sitio grundparaguay.com los datos de sus visitantes: formularios, cookies, analítica. Borrador, requiere revisión legal.",
+    description="Cómo trata el sitio grandparaguay.com los datos de sus visitantes: formularios, cookies, analítica. Borrador, requiere revisión legal.",
     h1="Política de privacidad del sitio",
-    p_scope='Este documento describe el tratamiento de los datos de los visitantes y usuarios del propio sitio grundparaguay.com — cookies, formularios, analítica. No es lo mismo que el <a href="{konfidentsialnost}">acuerdo de confidencialidad</a> con el cliente, que protege los datos del trámite migratorio de los clientes que ya firmaron el acuerdo — ambos documentos son necesarios y cumplen funciones distintas (ver la explicación en la página «Confidencialidad»).',
+    p_scope='Este documento describe el tratamiento de los datos de los visitantes y usuarios del propio sitio grandparaguay.com — cookies, formularios, analítica. No es lo mismo que el <a href="{konfidentsialnost}">acuerdo de confidencialidad</a> con el cliente, que protege los datos del trámite migratorio de los clientes que ya firmaron el acuerdo — ambos documentos son necesarios y cumplen funciones distintas (ver la explicación en la página «Confidencialidad»).',
     h2_1="1. Qué datos recopilamos",
     p_1_1='1.1. Datos que usted proporciona: nombre, medio de contacto (Telegram, email, teléfono), texto del mensaje — al completar el formulario de solicitud en la página <a href="{kontakty}">«Contacto»</a>.',
     p_1_2="1.2. Datos técnicos de la visita al sitio: datos analíticos anonimizados (páginas, duración de la visita, origen del acceso) — siempre que la analítica esté conectada (ver el punto 4).",
@@ -261,9 +261,9 @@ POLITIKA = {
 ),
 "en": dict(
     title="Site Privacy Policy — Grund Paraguay",
-    description="How the grundparaguay.com site handles visitor data: forms, cookies, analytics. Draft, requires legal review.",
+    description="How the grandparaguay.com site handles visitor data: forms, cookies, analytics. Draft, requires legal review.",
     h1="Site Privacy Policy",
-    p_scope='This document describes how data from visitors and users of the grundparaguay.com site itself is handled — cookies, forms, analytics. It is not the same as the client <a href="{konfidentsialnost}">confidentiality agreement</a>, which protects the immigration-case data of clients who have already signed an agreement — both documents are needed and serve different purposes (see the explanation on the "Confidentiality" page).',
+    p_scope='This document describes how data from visitors and users of the grandparaguay.com site itself is handled — cookies, forms, analytics. It is not the same as the client <a href="{konfidentsialnost}">confidentiality agreement</a>, which protects the immigration-case data of clients who have already signed an agreement — both documents are needed and serve different purposes (see the explanation on the "Confidentiality" page).',
     h2_1="1. What data we collect",
     p_1_1='1.1. Data you provide yourself: name, contact method (Telegram, email, phone), and message text — when filling out the request form on the <a href="{kontakty}">"Contact"</a> page.',
     p_1_2="1.2. Technical data about your site visit: anonymized web-analytics data (pages, visit duration, referral source) — provided analytics is enabled (see item 4).",
@@ -290,9 +290,9 @@ POLITIKA = {
 ),
 "de": dict(
     title="Datenschutzerklärung der Website — Grund Paraguay",
-    description="Wie die Website grundparaguay.com Besucherdaten verarbeitet: Formulare, Cookies, Analytics. Entwurf, erfordert rechtliche Prüfung.",
+    description="Wie die Website grandparaguay.com Besucherdaten verarbeitet: Formulare, Cookies, Analytics. Entwurf, erfordert rechtliche Prüfung.",
     h1="Datenschutzerklärung der Website",
-    p_scope='Dieses Dokument beschreibt die Verarbeitung von Daten der Besucher und Nutzer der Website grundparaguay.com selbst — Cookies, Formulare, Analytics. Es ist nicht dasselbe wie die <a href="{konfidentsialnost}">Vertraulichkeitsvereinbarung</a> mit dem Mandanten, die die Daten des Einwanderungsverfahrens von Mandanten mit bereits unterzeichneter Vereinbarung schützt — beide Dokumente sind erforderlich und erfüllen unterschiedliche Zwecke (siehe die Erläuterung auf der Seite „Vertraulichkeit").',
+    p_scope='Dieses Dokument beschreibt die Verarbeitung von Daten der Besucher und Nutzer der Website grandparaguay.com selbst — Cookies, Formulare, Analytics. Es ist nicht dasselbe wie die <a href="{konfidentsialnost}">Vertraulichkeitsvereinbarung</a> mit dem Mandanten, die die Daten des Einwanderungsverfahrens von Mandanten mit bereits unterzeichneter Vereinbarung schützt — beide Dokumente sind erforderlich und erfüllen unterschiedliche Zwecke (siehe die Erläuterung auf der Seite „Vertraulichkeit").',
     h2_1="1. Welche Daten wir erheben",
     p_1_1='1.1. Von Ihnen selbst angegebene Daten: Name, Kontaktmethode (Telegram, E-Mail, Telefon), Nachrichtentext — beim Ausfüllen des Anfrageformulars auf der Seite <a href="{kontakty}">„Kontakt"</a>.',
     p_1_2="1.2. Technische Daten zu Ihrem Website-Besuch: anonymisierte Web-Analytics-Daten (Seiten, Besuchsdauer, Zugriffsquelle) — sofern Analytics aktiviert ist (siehe Punkt 4).",

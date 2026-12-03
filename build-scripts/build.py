@@ -9,7 +9,7 @@ import os, re, json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # site root, one level above build-scripts/
 
 SITE_NAME = "Grund Paraguay"
-DOMAIN = "https://grundparaguay.com"
+DOMAIN = "https://grandparaguay.com"
 LANGS = ["ru", "es", "en", "de"]
 DEFAULT_LANG = "ru"  # x-default / корневой редирект — первая целевая аудитория проекта
 
@@ -235,7 +235,7 @@ SLUGS = {
     # --- «Карта Парагвая» — новая подстраница хаба «Парагвай для переезда» (15.10.2026, правки
     # партнёра на месте, октябрь 2026; design/promt-vnedrenie-izmeneniy-sayt-okt2026.md, раздел
     # «Новый раздел — Karte von Paraguay»). Содержательная страница со схемой — не то же самое,
-    # что связка с map.grundparaguay.com в map_link.py (там MAP_LIVE = False).
+    # что связка с map.grandparaguay.com в map_link.py (там MAP_LIVE = False).
     "karta-paragvaya":     {"ru": "karta-paragvaya.html", "es": "mapa-de-paraguay.html",
                              "en": "map-of-paraguay.html", "de": "karte-von-paraguay.html"},
 
@@ -451,6 +451,11 @@ def footer(lang):
         f'<li><a href="{href_to(pid, lang)}">{NAV_LABELS[lang][pid]}</a></li>'
         for pid in NAV_ORDER if href_to(pid, lang) is not None
     )
+    # Ссылка на справочник и карту map.grandparaguay.com (этап 6 проекта карты). Пустая, пока
+    # map_link.MAP_LIVE = False, — до публикации карты подвал не меняется.
+    import map_link
+    if map_link.footer_link(lang):
+        main_items += "\n        " + map_link.footer_link(lang)
     legal_items_list = []
     for pid in FOOTER_LEGAL_ORDER:
         target = href_to(pid, lang)

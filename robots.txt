@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://grundparaguay.com/sitemap.xml
+Sitemap: https://grandparaguay.com/sitemap.xml

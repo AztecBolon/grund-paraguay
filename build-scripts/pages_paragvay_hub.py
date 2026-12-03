@@ -20,6 +20,7 @@ Numbeo/Expatistan ссылаются на #numbeo/#expatistan, т.к. там э�
 для исходных 12 страниц.
 """
 from build import page, breadcrumbs, schema_breadcrumb, href_to, NAV_LABELS, chart_slider, LANGS
+import map_link   # связка с map.grandparaguay.com; блоки пустые, пока MAP_LIVE = False
 from chart_data import build_topics, render_topic, UI_LABELS
 
 
@@ -878,7 +879,7 @@ def build_zhizn():
   <div class="prose">
     {ZHIZN_PROSE[lang]}
   </div>
-</section>
+</section>{map_link.MAP_CSS if map_link.MAP_LIVE else ""}{map_link.paraguay_map_block(lang)}
 '''
         page("zhizn-v-paragvae", lang, TITLE_ZHIZN[lang], lead, body,
              extra_schema=schema_crumbs(lang, BREADCRUMB_LABEL[lang]["zhizn-v-paragvae"], "zhizn-v-paragvae"))
@@ -1479,7 +1480,7 @@ def build_viza():
   <div class="prose">
     {VIZA_PROSE[lang].format(terminologiya=l["terminologiya"], dokumenty=l["dokumenty"])}
   </div>
-</section>
+</section>{map_link.immigrant_links_block(lang)}
 '''
         page("viza-vyezd", lang, TITLE_VIZA[lang], lead, body,
              extra_schema=schema_crumbs(lang, BREADCRUMB_LABEL[lang]["viza-vyezd"], "viza-vyezd"))
@@ -2567,7 +2568,7 @@ def build_rabota():
 # безопасности и модель размещения подтверждены в design/arkhiv-nesoglasovannykh-punktov-okt2026.md,
 # п. 6). Только подтверждённый контент: обязательные отметки, колонии, новая волна миграции, зоны
 # безопасности, офис в Encarnación. Схема условная — координаты городов приблизительные, это не
-# картографическая карта. Отдельно от map_link.py (связка с map.grundparaguay.com, MAP_LIVE = False):
+# картографическая карта. Отдельно от map_link.py (связка с map.grandparaguay.com, MAP_LIVE = False):
 # ссылаться ли отсюда на интерактивную карту — решить, когда её опубликуют.
 
 # Приблизительный контур Парагвая (долгота, широта) — для условной схемы, не для навигации.
