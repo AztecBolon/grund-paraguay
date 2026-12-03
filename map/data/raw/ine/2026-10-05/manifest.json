@@ -1,0 +1,202 @@
+{
+ "source": "INE Paraguay — Portal Geoestadístico (GeoNode/WFS)",
+ "url": "https://geonode.ine.gov.py/geoserver/ows (WFS 1.0/2.0, SHAPE-ZIP/GeoJSON, EPSG:4326)",
+ "license": "Decreto 4064/2015; metadatos: public_domain (distritos: not specified); nota «uso exclusivo para fines estadísticos»",
+ "source_date": "по слоям — см. SOURCE_DATES в pipeline/normalize_ine.py",
+ "fetched_at": "2026-10-05",
+ "note": "vias и unidades_economicas выгружены по департаментам (CQL_FILTER по dpto): целиком сервер не отдаёт",
+ "files": {
+  "Diccionario_de_Variables.xlsx": {
+   "bytes": 13628,
+   "sha256": "89713d2830e5fad8b6deb9a6cc7f58aeb35aa67a9c4f4c550a3efe1f75640177"
+  },
+  "py-ine-barrios_localidades-2026-10-05.zip": {
+   "bytes": 30699363,
+   "sha256": "14628cd03e8037483e586bed27d3e92c42ce14178a31f7d7e8dc8e89060ace4e"
+  },
+  "py-ine-censo2022_barloc-2026-10-05.zip": {
+   "bytes": 31558360,
+   "sha256": "6915844c15e24440ee1c11cba65c93071b5e7e6880cdb0865e8a1dbeb252da43"
+  },
+  "py-ine-censo2022_distritos-2026-10-05.zip": {
+   "bytes": 12431095,
+   "sha256": "4ef4348b5bb2a7bd2d220a5df40b67a34465787f4724682ef3dbbccbfe086294"
+  },
+  "py-ine-departamentos-2026-10-05.geojson": {
+   "bytes": 7554221,
+   "sha256": "0d5e712fdc636320ce3ed4089c0ad4012d89aedeaa771de4ef78a9073960cd28"
+  },
+  "py-ine-distritos-2026-10-05.zip": {
+   "bytes": 12412041,
+   "sha256": "95261fbde9e2cad96c1e21da514978ba3a80f69a795bf4a06ea16b1ead02599b"
+  },
+  "py-ine-gobernaciones-2026-10-05.zip": {
+   "bytes": 2952,
+   "sha256": "705748739bf841f171cb330f27be49cdbb2565bb21256808b05c557d1dd61267"
+  },
+  "py-ine-locales_educativos-2026-10-05.zip": {
+   "bytes": 772980,
+   "sha256": "5bfb98be3582dbcee464c2cf9fbaa373d82b83217b7d3264a1c007ab08d5945a"
+  },
+  "py-ine-municipalidades-2026-10-05.zip": {
+   "bytes": 24492,
+   "sha256": "1e3028740eb44db191e9a29c3279e10558bfd127ddb9b58f694f4440cb39d9a6"
+  },
+  "py-ine-plazas_parques-2026-10-05.zip": {
+   "bytes": 176147,
+   "sha256": "60692294382460bbf94b0bf8710ab07b90a6302f92a0eac38fd7af78d164ca2f"
+  },
+  "py-ine-puestos_policiales-2026-10-05.zip": {
+   "bytes": 85002,
+   "sha256": "edf6038e5ffb18a26964ecdb6c161265d4bb3b58de63d51d75cbd0cdaa4a63f5"
+  },
+  "py-ine-puestos_salud_publicos-2026-10-05.zip": {
+   "bytes": 128244,
+   "sha256": "21f4edcc72e34fc9a3519a5b895cab171e642e5fa7743fca2a7df70dd22def6b"
+  },
+  "py-ine-unidades_economicas-00-2026-10-05.zip": {
+   "bytes": 1070022,
+   "sha256": "a845b40ddede7c3a9e28dbced54d891743a1d1eaf51d6796ffd0d36cedf8c549"
+  },
+  "py-ine-unidades_economicas-01-2026-10-05.zip": {
+   "bytes": 390764,
+   "sha256": "4e6c3b7db3e98ccb892175c046f150507aceb0ee3d7105ae5ec1a7931d2beed6"
+  },
+  "py-ine-unidades_economicas-02-2026-10-05.zip": {
+   "bytes": 784544,
+   "sha256": "1fd3fc7def18896d334a4352cd010468341a4cb0de599d1c2b54d195bc8e1c44"
+  },
+  "py-ine-unidades_economicas-03-2026-10-05.zip": {
+   "bytes": 584027,
+   "sha256": "25c23aff92591879d26fa72325fd70d74d4f25a77ef00ea59a48d248148ed4e4"
+  },
+  "py-ine-unidades_economicas-04-2026-10-05.zip": {
+   "bytes": 481316,
+   "sha256": "4db1ecfaac9a524af5e84f08fb309c95f3c9ff8aa206e0ab5d34c03eb79f862c"
+  },
+  "py-ine-unidades_economicas-05-2026-10-05.zip": {
+   "bytes": 877316,
+   "sha256": "8b58ebe89302435a5a1e4f6dba2a337d276fabe6c1cdcd09df52017149273439"
+  },
+  "py-ine-unidades_economicas-06-2026-10-05.zip": {
+   "bytes": 261805,
+   "sha256": "30f2862554e8700425ba16e74f515fe3b8e429540025e610c73a95d11a8fd78f"
+  },
+  "py-ine-unidades_economicas-07-2026-10-05.zip": {
+   "bytes": 1200219,
+   "sha256": "a60162dee14d166df37f24896f7bfdf116ec49224da81e8c72a2f061ba863e96"
+  },
+  "py-ine-unidades_economicas-08-2026-10-05.zip": {
+   "bytes": 244427,
+   "sha256": "ca292ef025854fada4b3bc22d5e0fecd64c7062b8d2602f9efdf93d4af9ea242"
+  },
+  "py-ine-unidades_economicas-09-2026-10-05.zip": {
+   "bytes": 364609,
+   "sha256": "494e07f1d5565c436bbb6d075418cad59cd8e83662daabd7f6fd57ba66b54eae"
+  },
+  "py-ine-unidades_economicas-10-2026-10-05.zip": {
+   "bytes": 1919642,
+   "sha256": "faebb02a385d6aeade7dfd29356c9343d4932cae4990bfd335aa968f2e67866c"
+  },
+  "py-ine-unidades_economicas-11-2026-10-05.zip": {
+   "bytes": 3867154,
+   "sha256": "5ce0862edb5dd6885091decfc56430da049da23cb4c216ef65573ec96ca1a637"
+  },
+  "py-ine-unidades_economicas-12-2026-10-05.zip": {
+   "bytes": 198571,
+   "sha256": "bc4a3527513e18f8e23e736abcb31121e3cefea8cecfacdc49cf0e6c86503e96"
+  },
+  "py-ine-unidades_economicas-13-2026-10-05.zip": {
+   "bytes": 385324,
+   "sha256": "62a14ac31430629ff0ac8b360580a8dbff5b4262cf895671fd30df2a6548ff23"
+  },
+  "py-ine-unidades_economicas-14-2026-10-05.zip": {
+   "bytes": 437054,
+   "sha256": "1a5b8b9e95f51798ce89ac0a2a41a0f22bd7dbdb78ff56d786761228de6bf803"
+  },
+  "py-ine-unidades_economicas-15-2026-10-05.zip": {
+   "bytes": 151964,
+   "sha256": "9a0681a7ad0ab5b85e075d2ebd7a5c891678f0f17995752f7b6c0b25d9d15ce0"
+  },
+  "py-ine-unidades_economicas-16-2026-10-05.zip": {
+   "bytes": 87867,
+   "sha256": "7a9f4b1f1d81ac3a5e02367bc29ed533041a5fa37a9952c850830dda03d51554"
+  },
+  "py-ine-unidades_economicas-17-2026-10-05.zip": {
+   "bytes": 25645,
+   "sha256": "b4c4d881933da337e9b5542a7e9a4e0c572dbd7e1810639f6062bb9dca77c891"
+  },
+  "py-ine-vias-00-2026-10-05.zip": {
+   "bytes": 1091269,
+   "sha256": "dce931188f86f328fa46071f149f9bc360e2348a96fde43c937a59a959e87ede"
+  },
+  "py-ine-vias-01-2026-10-05.zip": {
+   "bytes": 1441897,
+   "sha256": "d1d1ed39cfab5fdab9264e9fce772ff28b36c15ebff0ea9f70477ab7c99bd1eb"
+  },
+  "py-ine-vias-02-2026-10-05.zip": {
+   "bytes": 2723219,
+   "sha256": "b83b850ecda43ce11141bfee07788f1d09ec5851f9bec0bb0eeb788a608e5af0"
+  },
+  "py-ine-vias-03-2026-10-05.zip": {
+   "bytes": 2765372,
+   "sha256": "cb00125e61dd684097af52ab89eaea17f0af00c588fa22fc537418f99838774a"
+  },
+  "py-ine-vias-04-2026-10-05.zip": {
+   "bytes": 1653267,
+   "sha256": "ebf2ace7db7d1470508431fc2abb00c82b73261ac3a4ec53ef1a66210e90c632"
+  },
+  "py-ine-vias-05-2026-10-05.zip": {
+   "bytes": 3251610,
+   "sha256": "83c8e12dcd76d7d19599c013b4f9b77875526b9c0b8b23b672fece2c616d3946"
+  },
+  "py-ine-vias-06-2026-10-05.zip": {
+   "bytes": 2147431,
+   "sha256": "98e2e916ddeb7d468429513cd08bf42ce3dab7e35a61e70e96745c4533426227"
+  },
+  "py-ine-vias-07-2026-10-05.zip": {
+   "bytes": 4561180,
+   "sha256": "fef1b41c5d3873ab285a3a753e6cb1ac6898de2d1a5f9347c46b0322c2ada2d8"
+  },
+  "py-ine-vias-08-2026-10-05.zip": {
+   "bytes": 1392416,
+   "sha256": "f7b5e847d211ddd869c08a8db55cfb002d0d7c4aed1063f3dc8051dbf2a81ed4"
+  },
+  "py-ine-vias-09-2026-10-05.zip": {
+   "bytes": 2832641,
+   "sha256": "113f3556fa99899591a4b21bfb9fab22fae7dca3963036bb2cb51bb72ccfccd9"
+  },
+  "py-ine-vias-10-2026-10-05.zip": {
+   "bytes": 5175629,
+   "sha256": "d5b71f0a5ee6c1b99ce1dfbe52883631c715bde53f631f6815cae49f7314a6ed"
+  },
+  "py-ine-vias-11-2026-10-05.zip": {
+   "bytes": 5439130,
+   "sha256": "6a65a1eb791973f643ef2931debc6c3aaafd8029dd90a72c0db6b161ea0f35d4"
+  },
+  "py-ine-vias-12-2026-10-05.zip": {
+   "bytes": 968241,
+   "sha256": "4bea6db536521f6b4d0b8c412c61bb74382879ff99ba32d73e312f76aba05c55"
+  },
+  "py-ine-vias-13-2026-10-05.zip": {
+   "bytes": 1770391,
+   "sha256": "55b30637ec283442c0b605a87011cb848148f5286e09bc5dcb2a39ce189c4ea9"
+  },
+  "py-ine-vias-14-2026-10-05.zip": {
+   "bytes": 2276877,
+   "sha256": "7931c4b8bde3a15fec63db09985be87b937358441e3ed38bc1d34da826f430b0"
+  },
+  "py-ine-vias-15-2026-10-05.zip": {
+   "bytes": 2566723,
+   "sha256": "146b0424bff4e9009283fb6ede77e6672537445c7067a0bb29eaa96310c168b1"
+  },
+  "py-ine-vias-16-2026-10-05.zip": {
+   "bytes": 1032453,
+   "sha256": "c326391a6e2fbeefee6bc66cb74d4e02955cb4cc36a0444767be48dc747a4530"
+  },
+  "py-ine-vias-17-2026-10-05.zip": {
+   "bytes": 387772,
+   "sha256": "c28d67d0bba9a508766e871135c9991b57f8f21c463c2d44d7c4cd595d6839c3"
+  }
+ }
+}

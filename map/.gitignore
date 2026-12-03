@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.DS_Store
+# выгрузки источников большие — в git только README и манифесты
+/data/raw/*/*/*
+!/data/raw/*/*/manifest.json
+/data/build/*
+!/data/build/README.md
+!/data/build/measure/
+!/data/build/measure/**
+
+# сгенерированный сайт: собирается за секунды командой site/build-scripts/build_all.py
+/site/ru/
+/site/es/
+/site/assets/maps/
+/site/assets/css/style.css
+/site/assets/img/favicon.svg
+/site/index.html
+/site/sitemap.xml
+/site/robots.txt
+/site/_dev/
+
+# карта (этап 3): тайлы и поисковые индексы собираются пайплайном (build_tiles.py, build_search.py)
+/site/tiles/*.pmtiles
+/site/tiles/parts/
+/site/search/
+/site/datos-abiertos/

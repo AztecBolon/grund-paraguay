@@ -1,0 +1,604 @@
+{
+ "population_2022_by_zone": {
+  "A": 2182422.0,
+  "B": 449492.0,
+  "C": 763702.0,
+  "D": 1104102.0,
+  "E": 1398406.0,
+  "F": 211516.0
+ },
+ "barrios_by_zone": {
+  "E": 4065,
+  "D": 1158,
+  "B": 967,
+  "C": 714,
+  "F": 653,
+  "A": 438
+ },
+ "objects_by_rubric_zone": {
+  "A": {
+   "bancos": 227,
+   "cajeros": 111,
+   "escuelas": 1363,
+   "farmacias": 519,
+   "gastronomia": 1145,
+   "gobierno": 185,
+   "paradas_bus": 536,
+   "policia": 201,
+   "salud": 520,
+   "supermercados": 844
+  },
+  "B": {
+   "bancos": 57,
+   "cajeros": 11,
+   "escuelas": 345,
+   "farmacias": 59,
+   "gastronomia": 156,
+   "gobierno": 45,
+   "paradas_bus": 71,
+   "policia": 150,
+   "salud": 73,
+   "supermercados": 188
+  },
+  "C": {
+   "bancos": 61,
+   "cajeros": 14,
+   "escuelas": 642,
+   "farmacias": 194,
+   "gastronomia": 351,
+   "gobierno": 48,
+   "paradas_bus": 40,
+   "policia": 132,
+   "salud": 153,
+   "supermercados": 242
+  },
+  "D": {
+   "bancos": 129,
+   "cajeros": 26,
+   "escuelas": 644,
+   "farmacias": 176,
+   "gastronomia": 378,
+   "gobierno": 133,
+   "paradas_bus": 33,
+   "policia": 290,
+   "salud": 168,
+   "supermercados": 611
+  },
+  "E": {
+   "bancos": 0,
+   "cajeros": 10,
+   "escuelas": 995,
+   "farmacias": 6,
+   "gastronomia": 48,
+   "gobierno": 9,
+   "paradas_bus": 57,
+   "policia": 432,
+   "salud": 34,
+   "supermercados": 68
+  },
+  "F": {
+   "bancos": 15,
+   "cajeros": 15,
+   "escuelas": 92,
+   "farmacias": 21,
+   "gastronomia": 77,
+   "gobierno": 33,
+   "paradas_bus": 19,
+   "policia": 89,
+   "salud": 53,
+   "supermercados": 107
+  },
+  "outside": {
+   "bancos": 92,
+   "cajeros": 113,
+   "escuelas": 1342,
+   "farmacias": 395,
+   "gastronomia": 768,
+   "gobierno": 366,
+   "paradas_bus": 745,
+   "policia": 209,
+   "salud": 506,
+   "supermercados": 696
+  }
+ },
+ "ine_by_rubric_zone": {
+  "A": {
+   "educacion": 1878,
+   "gobernacion": 3,
+   "municipalidad": 26,
+   "plaza_parque": 973,
+   "policia": 140,
+   "salud_publica": 263
+  },
+  "B": {
+   "educacion": 927,
+   "gobernacion": 1,
+   "municipalidad": 42,
+   "plaza_parque": 173,
+   "policia": 135,
+   "salud_publica": 165
+  },
+  "C": {
+   "educacion": 1025,
+   "gobernacion": 1,
+   "municipalidad": 39,
+   "plaza_parque": 189,
+   "policia": 116,
+   "salud_publica": 158
+  },
+  "D": {
+   "educacion": 1704,
+   "gobernacion": 19,
+   "municipalidad": 194,
+   "plaza_parque": 553,
+   "policia": 288,
+   "salud_publica": 297
+  },
+  "E": {
+   "educacion": 4395,
+   "gobernacion": 0,
+   "municipalidad": 10,
+   "plaza_parque": 201,
+   "policia": 423,
+   "salud_publica": 704
+  },
+  "F": {
+   "educacion": 490,
+   "gobernacion": 7,
+   "municipalidad": 17,
+   "plaza_parque": 57,
+   "policia": 68,
+   "salud_publica": 108
+  },
+  "outside": {
+   "educacion": 0,
+   "gobernacion": 2,
+   "municipalidad": 0,
+   "plaza_parque": 0,
+   "policia": 0,
+   "salud_publica": 0
+  }
+ },
+ "osm_poi_total_by_zone": {
+  "A": 24726,
+  "outside": 19919,
+  "D": 9246,
+  "C": 6238,
+  "B": 4128,
+  "E": 4077,
+  "F": 2561
+ },
+ "housenumbers_by_zone": {
+  "outside": 38902,
+  "A": 5120,
+  "D": 229,
+  "B": 117,
+  "F": 71,
+  "C": 71,
+  "E": 19
+ },
+ "housenumbers_per_1000_pop": {
+  "A": 2.35,
+  "B": 0.26,
+  "C": 0.09,
+  "D": 0.21,
+  "E": 0.01,
+  "F": 0.34
+ },
+ "osm_extract_outside_paraguay": {
+  "poi": 19919,
+  "poi_total": 70895,
+  "housenumbers": 38902,
+  "housenumbers_total": 44529,
+  "postcodes": 34260,
+  "postcodes_total": 41233
+ },
+ "housenumbers_paraguay": {
+  "total": 5627,
+  "on_buildings": 1986,
+  "on_poi": 1092
+ },
+ "postcode": {
+  "total": 6973,
+  "with_housenumber": 4159,
+  "length_distribution": {
+   "6": 5970,
+   "4": 916,
+   "3": 35,
+   "5": 26,
+   "7": 17,
+   "13": 5,
+   "2": 2,
+   "12": 1,
+   "113": 1
+  },
+  "by_zone": {
+   "A": 5820,
+   "E": 418,
+   "D": 304,
+   "C": 208,
+   "B": 196,
+   "F": 27
+  },
+  "src_tag_top": {
+   "(нет)": 6486,
+   "cidi": 218,
+   "Reconocimiento cartográfico 2016 por KG.": 49,
+   "Reconocimiento cartográfico de campo 2016 por KG": 33,
+   "cidi;esri;2018": 24,
+   "cidi;bing": 21,
+   "cidi;esri;PLAN CHA": 17,
+   "ucap": 16
+  },
+  "top_barrios": {
+   "YKUA SATI (ASUNCIÓN)": 2095,
+   "LAS MERCEDES (ASUNCIÓN)": 644,
+   "ITA ENRAMADA (ASUNCIÓN)": 521,
+   "RICARDO BRUGADA (ASUNCIÓN)": 217,
+   "CUATRO MOJONES (LAMBARÉ)": 140,
+   "SAN VICENTE (ASUNCIÓN)": 131,
+   "CAACUPEMI 1 (AREGUÁ)": 127,
+   "CIUDAD NUEVA (ASUNCIÓN)": 120,
+   "SAN ROQUE (ASUNCIÓN)": 108,
+   "VISTA ALEGRE (ASUNCIÓN)": 104
+  },
+  "top_values": {
+   "001409": 1219,
+   "001410": 854,
+   "001209": 308,
+   "001210": 305,
+   "001307": 285,
+   "001306": 238,
+   "2680": 155,
+   "001217": 150,
+   "001101": 132,
+   "001226": 116
+  },
+  "share_in_top10_barrios": 0.603
+ },
+ "osm_streets_named_share_by_zone": {
+  "A": 0.466,
+  "B": 0.167,
+  "C": 0.142,
+  "D": 0.382,
+  "E": 0.13,
+  "F": 0.299
+ },
+ "osm_track_share_by_zone": {
+  "A": 0.016,
+  "B": 0.246,
+  "C": 0.236,
+  "D": 0.073,
+  "E": 0.422,
+  "F": 0.481
+ },
+ "ine_vias_named_share_by_zone": {
+  "A": 0.65,
+  "B": 0.22,
+  "C": 0.245,
+  "D": 0.516,
+  "E": 0.206,
+  "F": 0.31
+ },
+ "ine_vias_urban_named_share_by_zone": {
+  "A": 0.674,
+  "B": 0.577,
+  "C": 0.608,
+  "D": 0.516,
+  "E": 0.0,
+  "F": 0.395
+ },
+ "ine_vias_km_by_zone": {
+  "A": 11297,
+  "B": 16885,
+  "C": 17919,
+  "D": 11657,
+  "E": 86974,
+  "F": 47756
+ },
+ "bus_routes_by_zone": {
+  "outside": 163,
+  "A": 123,
+  "C": 4,
+  "E": 3,
+  "D": 1,
+  "F": 1,
+  "B": 1
+ },
+ "bus_routes_network_top": {
+  "(нет)": 154,
+  "Posadas": 70,
+  "SITM": 57,
+  "004": 4,
+  "007": 2,
+  "30 A-2": 2,
+  "30 A-1": 2,
+  "Regional": 1
+ },
+ "dedup_ine_osm": {
+  "escuelas": {
+   "ine_total": 10639,
+   "osm_total": 5423,
+   "near_50m": 2804,
+   "near_50m_name80": 1970,
+   "near_150m": 3687,
+   "near_150m_name80": 2428,
+   "near_300m": 4134,
+   "near_300m_name80": 2474,
+   "near_500m": 4594,
+   "near_500m_name80": 2491,
+   "by_zone_near150_name80": {
+    "E": 689,
+    "A": 670,
+    "C": 396,
+    "D": 378,
+    "B": 234,
+    "F": 61
+   }
+  },
+  "salud": {
+   "ine_total": 1740,
+   "osm_total": 1507,
+   "near_50m": 248,
+   "near_50m_name80": 130,
+   "near_150m": 280,
+   "near_150m_name80": 142,
+   "near_300m": 312,
+   "near_300m_name80": 146,
+   "near_500m": 341,
+   "near_500m_name80": 149,
+   "by_zone_near150_name80": {
+    "A": 78,
+    "D": 30,
+    "E": 11,
+    "B": 10,
+    "C": 10,
+    "F": 3
+   }
+  },
+  "policia": {
+   "ine_total": 1179,
+   "osm_total": 1503,
+   "near_50m": 924,
+   "near_50m_name80": 599,
+   "near_150m": 991,
+   "near_150m_name80": 631,
+   "near_300m": 1013,
+   "near_300m_name80": 644,
+   "near_500m": 1038,
+   "near_500m_name80": 655,
+   "by_zone_near150_name80": {
+    "E": 223,
+    "D": 173,
+    "B": 79,
+    "A": 64,
+    "C": 62,
+    "F": 30
+   }
+  }
+ },
+ "overture_by_zone": {
+  "outside": 136238,
+  "A": 63169,
+  "D": 22554,
+  "C": 14204,
+  "B": 6852,
+  "E": 4183,
+  "F": 1585
+ },
+ "overture_by_zone_conf": {
+  "0.5": {
+   "outside": 97112,
+   "A": 39901,
+   "D": 15660,
+   "C": 9336,
+   "B": 4688,
+   "E": 3241,
+   "F": 1187
+  },
+  "0.7": {
+   "outside": 62510,
+   "A": 19845,
+   "D": 7278,
+   "C": 4681,
+   "B": 2206,
+   "E": 1519,
+   "F": 635
+  },
+  "0.9": {
+   "outside": 27918,
+   "A": 5546,
+   "D": 1729,
+   "C": 1315,
+   "B": 571,
+   "E": 257,
+   "F": 127
+  }
+ },
+ "overture_rubric_zone_conf_0_5": {
+  "A": {
+   "bancos": 161,
+   "cajeros": 7,
+   "escuelas": 1427,
+   "farmacias": 254,
+   "gastronomia": 3609,
+   "gobierno": 450,
+   "paradas_bus": 39,
+   "policia": 95,
+   "salud": 1732,
+   "supermercados": 825
+  },
+  "B": {
+   "bancos": 17,
+   "cajeros": 1,
+   "escuelas": 204,
+   "farmacias": 67,
+   "gastronomia": 388,
+   "gobierno": 71,
+   "paradas_bus": 4,
+   "policia": 10,
+   "salud": 203,
+   "supermercados": 125
+  },
+  "C": {
+   "bancos": 34,
+   "cajeros": 3,
+   "escuelas": 342,
+   "farmacias": 105,
+   "gastronomia": 797,
+   "gobierno": 71,
+   "paradas_bus": 14,
+   "policia": 17,
+   "salud": 444,
+   "supermercados": 192
+  },
+  "D": {
+   "bancos": 86,
+   "cajeros": 3,
+   "escuelas": 789,
+   "farmacias": 245,
+   "gastronomia": 1382,
+   "gobierno": 283,
+   "paradas_bus": 30,
+   "policia": 48,
+   "salud": 761,
+   "supermercados": 425
+  },
+  "E": {
+   "bancos": 1,
+   "cajeros": 0,
+   "escuelas": 205,
+   "farmacias": 19,
+   "gastronomia": 139,
+   "gobierno": 31,
+   "paradas_bus": 2,
+   "policia": 2,
+   "salud": 86,
+   "supermercados": 75
+  },
+  "F": {
+   "bancos": 8,
+   "cajeros": 1,
+   "escuelas": 41,
+   "farmacias": 18,
+   "gastronomia": 88,
+   "gobierno": 32,
+   "paradas_bus": 1,
+   "policia": 5,
+   "salud": 45,
+   "supermercados": 40
+  }
+ },
+ "overture_confidence_calibration": {
+  "farmacias": {
+   "(-0.001, 0.3]": {
+    "n": 52,
+    "confirmed_by_osm": 0.038
+   },
+   "(0.3, 0.5]": {
+    "n": 127,
+    "confirmed_by_osm": 0.094
+   },
+   "(0.5, 0.7]": {
+    "n": 370,
+    "confirmed_by_osm": 0.195
+   },
+   "(0.7, 0.9]": {
+    "n": 249,
+    "confirmed_by_osm": 0.213
+   },
+   "(0.9, 1.0]": {
+    "n": 89,
+    "confirmed_by_osm": 0.202
+   }
+  },
+  "bancos": {
+   "(-0.001, 0.3]": {
+    "n": 4,
+    "confirmed_by_osm": 0.0
+   },
+   "(0.3, 0.5]": {
+    "n": 48,
+    "confirmed_by_osm": 0.042
+   },
+   "(0.5, 0.7]": {
+    "n": 138,
+    "confirmed_by_osm": 0.254
+   },
+   "(0.7, 0.9]": {
+    "n": 142,
+    "confirmed_by_osm": 0.437
+   },
+   "(0.9, 1.0]": {
+    "n": 27,
+    "confirmed_by_osm": 0.556
+   }
+  },
+  "escuelas": {
+   "(-0.001, 0.3]": {
+    "n": 95,
+    "confirmed_by_osm": 0.105
+   },
+   "(0.3, 0.5]": {
+    "n": 207,
+    "confirmed_by_osm": 0.101
+   },
+   "(0.5, 0.7]": {
+    "n": 1120,
+    "confirmed_by_osm": 0.114
+   },
+   "(0.7, 0.9]": {
+    "n": 1278,
+    "confirmed_by_osm": 0.17
+   },
+   "(0.9, 1.0]": {
+    "n": 610,
+    "confirmed_by_osm": 0.3
+   }
+  },
+  "gastronomia": {
+   "(-0.001, 0.3]": {
+    "n": 959,
+    "confirmed_by_osm": 0.01
+   },
+   "(0.3, 0.5]": {
+    "n": 2518,
+    "confirmed_by_osm": 0.022
+   },
+   "(0.5, 0.7]": {
+    "n": 3179,
+    "confirmed_by_osm": 0.027
+   },
+   "(0.7, 0.9]": {
+    "n": 2220,
+    "confirmed_by_osm": 0.082
+   },
+   "(0.9, 1.0]": {
+    "n": 1004,
+    "confirmed_by_osm": 0.274
+   }
+  },
+  "supermercados": {
+   "(-0.001, 0.3]": {
+    "n": 285,
+    "confirmed_by_osm": 0.011
+   },
+   "(0.3, 0.5]": {
+    "n": 436,
+    "confirmed_by_osm": 0.039
+   },
+   "(0.5, 0.7]": {
+    "n": 940,
+    "confirmed_by_osm": 0.027
+   },
+   "(0.7, 0.9]": {
+    "n": 549,
+    "confirmed_by_osm": 0.18
+   },
+   "(0.9, 1.0]": {
+    "n": 193,
+    "confirmed_by_osm": 0.326
+   }
+  }
+ }
+}

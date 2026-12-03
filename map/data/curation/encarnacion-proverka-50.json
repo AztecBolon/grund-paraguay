@@ -1,0 +1,1085 @@
+{
+ "seed": 20261008,
+ "alloc": {
+  "escuelas": 7,
+  "salud": 7,
+  "gastronomia": 6,
+  "alojamiento": 5,
+  "supermercados": 3,
+  "farmacias": 3,
+  "bancos": 3,
+  "combustible": 3,
+  "policia": 3,
+  "iglesias": 3,
+  "parques": 2,
+  "gobierno": 2,
+  "compras": 2,
+  "transporte": 1
+ },
+ "items": [
+  {
+   "n": 1,
+   "id": 264,
+   "slug": "7-69",
+   "name": "7-69",
+   "rubric": "escuelas",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.88404,
+   "lat": -27.32263,
+   "view": [
+    -27.322618,
+    -55.88404
+   ],
+   "heading": 179,
+   "street": "Avenida Costanera Mbòi Ka`e",
+   "verdict": "нет",
+   "note": "на точке пустой участок набережной; название «7-69» похоже на ошибку",
+   "rubric_error": false
+  },
+  {
+   "n": 2,
+   "id": 120,
+   "slug": "2431-don-carlos-abel-gonzalez-arias",
+   "name": "2431 Don Carlos Abel Gonzalez Arias",
+   "rubric": "escuelas",
+   "src": [
+    "ine",
+    "osm"
+   ],
+   "lon": -55.91634,
+   "lat": -27.28479,
+   "view": [
+    -27.28476,
+    -55.916426
+   ],
+   "heading": 111,
+   "street": "Ruta Itá Paso -Santo Domingo",
+   "verdict": "да",
+   "note": "вывеска школы на здании",
+   "rubric_error": false
+  },
+  {
+   "n": 3,
+   "id": 687,
+   "slug": "escuela-de-futbol-santillan",
+   "name": "Escuela de Fútbol Santillán",
+   "rubric": "escuelas",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.8461,
+   "lat": -27.30914,
+   "view": [
+    -27.309118,
+    -55.846134
+   ],
+   "heading": 126,
+   "street": "Reseda",
+   "verdict": "нет",
+   "note": "жилой дом; к тому же футбольная школа — не «учёба»",
+   "rubric_error": true
+  },
+  {
+   "n": 4,
+   "id": 189,
+   "slug": "escuela-basica-nro-7615-antonio-provolo",
+   "name": "Escuela Basica Nro 7615 Antonio Provolo",
+   "rubric": "escuelas",
+   "src": [
+    "ine",
+    "ov"
+   ],
+   "lon": -55.8554,
+   "lat": -27.34589,
+   "view": [
+    -27.34607,
+    -55.85586
+   ],
+   "heading": 66,
+   "street": "Santa Maria",
+   "verdict": "да",
+   "note": "вывеска «Padre Antonio Próvolo»",
+   "rubric_error": false
+  },
+  {
+   "n": 5,
+   "id": 166,
+   "slug": "escuela-basica-nro-8288-cocomiel",
+   "name": "Escuela Basica Nro 8288 Cocomiel",
+   "rubric": "escuelas",
+   "src": [
+    "ine"
+   ],
+   "lon": -55.86057,
+   "lat": -27.34322,
+   "view": [
+    -27.343077,
+    -55.860507
+   ],
+   "heading": 201,
+   "street": "Sargento Reverchon",
+   "verdict": "вероятно",
+   "note": "учреждение с баннером, вывеска не читается",
+   "rubric_error": false
+  },
+  {
+   "n": 6,
+   "id": 260,
+   "slug": "heaven-s-kingdom-christian-school",
+   "name": "Heaven's Kingdom Christian School",
+   "rubric": "escuelas",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.88069,
+   "lat": -27.30385,
+   "view": [
+    -27.303923,
+    -55.880716
+   ],
+   "heading": 18,
+   "street": "Los Cedros",
+   "verdict": "нет",
+   "note": "жилой дом",
+   "rubric_error": false
+  },
+  {
+   "n": 7,
+   "id": 132,
+   "slug": "colegio-republica-argentina",
+   "name": "Colegio República Argentina",
+   "rubric": "escuelas",
+   "src": [
+    "ine",
+    "osm",
+    "ov"
+   ],
+   "lon": -55.85383,
+   "lat": -27.35386,
+   "view": [
+    -27.353319,
+    -55.853924
+   ],
+   "heading": 171,
+   "street": "Tte. Jorge Castelvi",
+   "verdict": "вероятно",
+   "note": "здание школьного типа за деревьями",
+   "rubric_error": false
+  },
+  {
+   "n": 8,
+   "id": 581,
+   "slug": "central-lab",
+   "name": "Central Lab",
+   "rubric": "salud",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.87078,
+   "lat": -27.32814,
+   "view": [
+    -27.328107,
+    -55.870783
+   ],
+   "heading": 176,
+   "street": "Constitución Nacional",
+   "verdict": "нет",
+   "note": "закрытые фасады, лаборатории не видно",
+   "rubric_error": false
+  },
+  {
+   "n": 9,
+   "id": 701,
+   "slug": "dra-marualvarez",
+   "name": "dra_marualvarez",
+   "rubric": "salud",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.87129,
+   "lat": -27.33093,
+   "view": [
+    -27.330861,
+    -55.871296
+   ],
+   "heading": 175,
+   "street": "Villarrica",
+   "verdict": "нет",
+   "note": "название — аккаунт соцсети; на точке торговые помещения",
+   "rubric_error": false
+  },
+  {
+   "n": 10,
+   "id": 586,
+   "slug": "ipt-paraguay-instituto-privado-del-trauma",
+   "name": "IPT Paraguay - Instituto Privado del Trauma",
+   "rubric": "salud",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.86861,
+   "lat": -27.3272,
+   "view": [
+    -27.327192,
+    -55.86853
+   ],
+   "heading": 264,
+   "street": "Juan León Mallorquín",
+   "verdict": "да",
+   "note": "вывеска «Instituto Privado del Trauma»",
+   "rubric_error": false
+  },
+  {
+   "n": 11,
+   "id": 800,
+   "slug": "servicio-medico-familiar-encarnacion",
+   "name": "Servicio Medico Familiar Encarnacion",
+   "rubric": "salud",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.86227,
+   "lat": -27.32866,
+   "view": [
+    -27.328716,
+    -55.862265
+   ],
+   "heading": 356,
+   "street": "25 de Mayo",
+   "verdict": "не видно",
+   "note": "вывеска не читается",
+   "rubric_error": false
+  },
+  {
+   "n": 12,
+   "id": 482,
+   "slug": "acosta-servian-odontologia",
+   "name": "Acosta Servian Odontologia",
+   "rubric": "salud",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.86876,
+   "lat": -27.30797,
+   "view": [
+    -27.307774,
+    -55.868756
+   ],
+   "heading": 181,
+   "street": "Los Cedros",
+   "verdict": "да",
+   "note": "вывеска «Acosta Servian»",
+   "rubric_error": false
+  },
+  {
+   "n": 13,
+   "id": 849,
+   "slug": "fernando-alderete-cirugia-estetica",
+   "name": "Fernando Alderete- Cirugía Estética",
+   "rubric": "salud",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.86259,
+   "lat": -27.33744,
+   "view": [
+    -27.33744,
+    -55.862594
+   ],
+   "heading": 83,
+   "street": "Lomas Valentinas",
+   "verdict": "вероятно",
+   "note": "витрина с рекламой эстетических услуг",
+   "rubric_error": false
+  },
+  {
+   "n": 14,
+   "id": 276,
+   "slug": "dra-luna-delgado-solis",
+   "name": "Dra. Luna Delgado Solis",
+   "rubric": "salud",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.86204,
+   "lat": -27.32738,
+   "view": [
+    -27.327352,
+    -55.862043
+   ],
+   "heading": 175,
+   "street": "Constitución Nacional",
+   "verdict": "нет",
+   "note": "жилой дом и киоск",
+   "rubric_error": false
+  },
+  {
+   "n": 15,
+   "id": 703,
+   "slug": "pool-bar-la-90",
+   "name": "Pool bar La 90",
+   "rubric": "gastronomia",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.873,
+   "lat": -27.33115,
+   "view": [
+    -27.331015,
+    -55.873012
+   ],
+   "heading": 176,
+   "street": "Villarrica",
+   "verdict": "вероятно",
+   "note": "бар на углу, название не читается",
+   "rubric_error": false
+  },
+  {
+   "n": 16,
+   "id": 635,
+   "slug": "lomi-ta",
+   "name": "Lomi Ta",
+   "rubric": "gastronomia",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.87324,
+   "lat": -27.33106,
+   "view": [
+    -27.331035,
+    -55.873242
+   ],
+   "heading": 176,
+   "street": "Villarrica",
+   "verdict": "не видно",
+   "note": "тот же угол, заведение не различить",
+   "rubric_error": false
+  },
+  {
+   "n": 17,
+   "id": 425,
+   "slug": "brahma",
+   "name": "Brahma",
+   "rubric": "gastronomia",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.87274,
+   "lat": -27.33806,
+   "view": [
+    -27.337988,
+    -55.872036
+   ],
+   "heading": 263,
+   "street": "Avenida Costanera República del Paraguay",
+   "verdict": "не видно",
+   "note": "нет панорамы Street View",
+   "rubric_error": false
+  },
+  {
+   "n": 18,
+   "id": 441,
+   "slug": "amandau-mariscal-jose-felix-estigarribia",
+   "name": "Amandau",
+   "rubric": "gastronomia",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.86677,
+   "lat": -27.33158,
+   "view": [
+    -27.331559,
+    -55.866578
+   ],
+   "heading": 263,
+   "street": "Mariscal José Félix Estigarribia",
+   "verdict": "нет",
+   "note": "на точке другой магазин",
+   "rubric_error": false
+  },
+  {
+   "n": 19,
+   "id": 519,
+   "slug": "pancita-rosa",
+   "name": "Pancita Rosa",
+   "rubric": "gastronomia",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.86755,
+   "lat": -27.33848,
+   "view": [
+    -27.338397,
+    -55.867557
+   ],
+   "heading": 176,
+   "street": "Padre Kreusser",
+   "verdict": "да",
+   "note": "вывеска «Pancita Rosa»",
+   "rubric_error": false
+  },
+  {
+   "n": 20,
+   "id": 773,
+   "slug": "el-verde-resto-pub",
+   "name": "El Verde Resto Pub",
+   "rubric": "gastronomia",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.87332,
+   "lat": -27.33086,
+   "view": [
+    -27.331041,
+    -55.873304
+   ],
+   "heading": 356,
+   "street": "Villarrica",
+   "verdict": "нет",
+   "note": "на точке огороженный участок с учреждением",
+   "rubric_error": false
+  },
+  {
+   "n": 21,
+   "id": 238,
+   "slug": "le-club-resort",
+   "name": "Le Club Resort",
+   "rubric": "alojamiento",
+   "src": [
+    "osm",
+    "ov"
+   ],
+   "lon": -55.87298,
+   "lat": -27.32516,
+   "view": [
+    -27.325487,
+    -55.872947
+   ],
+   "heading": 355,
+   "street": "Angel Samudio",
+   "verdict": "да",
+   "note": "вывеска «Le Club Resort Hotel»",
+   "rubric_error": false
+  },
+  {
+   "n": 22,
+   "id": 329,
+   "slug": "mandala-hotel",
+   "name": "Mandala Hotel",
+   "rubric": "alojamiento",
+   "src": [
+    "osm",
+    "ov"
+   ],
+   "lon": -55.87053,
+   "lat": -27.33451,
+   "view": [
+    -27.334601,
+    -55.870523
+   ],
+   "heading": 356,
+   "street": "Cerro Corá",
+   "verdict": "да",
+   "note": "название на фасаде",
+   "rubric_error": false
+  },
+  {
+   "n": 23,
+   "id": 242,
+   "slug": "hotel-real",
+   "name": "Hotel Real",
+   "rubric": "alojamiento",
+   "src": [
+    "osm",
+    "ov"
+   ],
+   "lon": -55.87077,
+   "lat": -27.3268,
+   "view": [
+    -27.326728,
+    -55.870088
+   ],
+   "heading": 263,
+   "street": "General José Gervasio Artigas",
+   "verdict": "не видно",
+   "note": "вывеска не видна",
+   "rubric_error": false
+  },
+  {
+   "n": 24,
+   "id": 686,
+   "slug": "mako-s-hotel",
+   "name": "Mako's Hotel",
+   "rubric": "alojamiento",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.86396,
+   "lat": -27.32626,
+   "view": [
+    -27.326245,
+    -55.863813
+   ],
+   "heading": 264,
+   "street": "Lomas Valentinas",
+   "verdict": "вероятно",
+   "note": "логотип на фасаде, плохо читается",
+   "rubric_error": false
+  },
+  {
+   "n": 25,
+   "id": 436,
+   "slug": "hotel-parana",
+   "name": "Hotel Paraná",
+   "rubric": "alojamiento",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.86629,
+   "lat": -27.3314,
+   "view": [
+    -27.331434,
+    -55.866592
+   ],
+   "heading": 83,
+   "street": "Mariscal José Félix Estigarribia",
+   "verdict": "нет",
+   "note": "на точке Hotel Río Dorado",
+   "rubric_error": false
+  },
+  {
+   "n": 26,
+   "id": 808,
+   "slug": "bistro-del-centro",
+   "name": "Bistró del Centro",
+   "rubric": "supermercados",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.86674,
+   "lat": -27.33094,
+   "view": [
+    -27.33093,
+    -55.866649
+   ],
+   "heading": 263,
+   "street": "Mariscal José Félix Estigarribia",
+   "verdict": "нет",
+   "note": "на точке магазин одежды; рубрика «супермаркет» сомнительна",
+   "rubric_error": true
+  },
+  {
+   "n": 27,
+   "id": 459,
+   "slug": "autoservice-cafu",
+   "name": "Autoservice Cafu",
+   "rubric": "supermercados",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.86723,
+   "lat": -27.3359,
+   "view": [
+    -27.335674,
+    -55.867251
+   ],
+   "heading": 175,
+   "street": "Monseñor Wiessen",
+   "verdict": "не видно",
+   "note": "нет панорамы Street View",
+   "rubric_error": false
+  },
+  {
+   "n": 28,
+   "id": 624,
+   "slug": "minimarket-save-more",
+   "name": "Minimarket Save More",
+   "rubric": "supermercados",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.88414,
+   "lat": -27.3068,
+   "view": [
+    -27.306583,
+    -55.884849
+   ],
+   "heading": 109,
+   "street": "Carlos Hrase",
+   "verdict": "нет",
+   "note": "жилой квартал",
+   "rubric_error": false
+  },
+  {
+   "n": 29,
+   "id": 490,
+   "slug": "farmacia-santa-elena",
+   "name": "Farmacia Santa Elena",
+   "rubric": "farmacias",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.86977,
+   "lat": -27.33274,
+   "view": [
+    -27.332711,
+    -55.869476
+   ],
+   "heading": 264,
+   "street": "General José Gervasio Artigas",
+   "verdict": "да",
+   "note": "вывеска «Farmacia Santa Elena»",
+   "rubric_error": false
+  },
+  {
+   "n": 30,
+   "id": 286,
+   "slug": "santa-elena",
+   "name": "Santa Elena",
+   "rubric": "farmacias",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.87219,
+   "lat": -27.32874,
+   "view": [
+    -27.328226,
+    -55.872233
+   ],
+   "heading": 176,
+   "street": "Constitución Nacional",
+   "verdict": "нет",
+   "note": "стройка и жилой дом",
+   "rubric_error": false
+  },
+  {
+   "n": 31,
+   "id": 207,
+   "slug": "punto-farma-jorge-memmel",
+   "name": "Punto Farma",
+   "rubric": "farmacias",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.8636,
+   "lat": -27.34065,
+   "view": [
+    -27.34075,
+    -55.863593
+   ],
+   "heading": 356,
+   "street": "Jorge Memmel",
+   "verdict": "вероятно",
+   "note": "вывеска «Salud y Belleza» сети аптек",
+   "rubric_error": false
+  },
+  {
+   "n": 32,
+   "id": 370,
+   "slug": "cooperativa-coomecipar-encarnacion",
+   "name": "Cooperativa Coomecipar Encarnación",
+   "rubric": "bancos",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.8564,
+   "lat": -27.32703,
+   "view": [
+    -27.326974,
+    -55.856401
+   ],
+   "heading": 179,
+   "street": "Luis Maria Argaña",
+   "verdict": "да",
+   "note": "вывеска «Coomecipar»",
+   "rubric_error": false
+  },
+  {
+   "n": 33,
+   "id": 216,
+   "slug": "banco-continental-tomas-romero-pereira",
+   "name": "Banco Continental",
+   "rubric": "bancos",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.86723,
+   "lat": -27.33172,
+   "view": [
+    -27.331868,
+    -55.867217
+   ],
+   "heading": 356,
+   "street": "Tomás Romero Pereira",
+   "verdict": "да",
+   "note": "вывеска «Continental»",
+   "rubric_error": false
+  },
+  {
+   "n": 34,
+   "id": 437,
+   "slug": "cambios-chaco",
+   "name": "Cambios Chaco",
+   "rubric": "bancos",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.86639,
+   "lat": -27.33153,
+   "view": [
+    -27.331551,
+    -55.866579
+   ],
+   "heading": 83,
+   "street": "Mariscal José Félix Estigarribia",
+   "verdict": "да",
+   "note": "вывеска «Cambios Chaco»",
+   "rubric_error": false
+  },
+  {
+   "n": 35,
+   "id": 220,
+   "slug": "estacion-de-servicio-avenida-san-roque-gonzalez-de-santa-cruz",
+   "name": "Estacion de Servicio",
+   "rubric": "combustible",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.85477,
+   "lat": -27.35604,
+   "view": [
+    -27.355877,
+    -55.85472
+   ],
+   "heading": 195,
+   "street": "Avenida San Roque González de Santa Cruz",
+   "verdict": "да",
+   "note": "АЗС на точке",
+   "rubric_error": false
+  },
+  {
+   "n": 36,
+   "id": 330,
+   "slug": "puma-general-cabanas",
+   "name": "Puma",
+   "rubric": "combustible",
+   "src": [
+    "osm",
+    "ov"
+   ],
+   "lon": -55.86407,
+   "lat": -27.3396,
+   "view": [
+    -27.339448,
+    -55.864083
+   ],
+   "heading": 176,
+   "street": "General Cabañas",
+   "verdict": "вероятно",
+   "note": "навес АЗС за автобусом",
+   "rubric_error": false
+  },
+  {
+   "n": 37,
+   "id": 312,
+   "slug": "rapidito",
+   "name": "Rapidito",
+   "rubric": "combustible",
+   "src": [
+    "osm",
+    "ov"
+   ],
+   "lon": -55.8508,
+   "lat": -27.3576,
+   "view": [
+    -27.357657,
+    -55.850849
+   ],
+   "heading": 37,
+   "street": "Avenida San Roque González de Santa Cruz",
+   "verdict": "да",
+   "note": "АЗС на точке",
+   "rubric_error": false
+  },
+  {
+   "n": 38,
+   "id": 39,
+   "slug": "comisaria-3ra-carlos-antonio-lopez",
+   "name": "Comisaría 3ra Carlos Antonio López",
+   "rubric": "policia",
+   "src": [
+    "ine",
+    "osm"
+   ],
+   "lon": -55.87288,
+   "lat": -27.32839,
+   "view": [
+    -27.3284,
+    -55.87298
+   ],
+   "heading": 84,
+   "street": "Avenida José Gaspar Rodríguez de Francia",
+   "verdict": "вероятно",
+   "note": "здание учреждения, вывеска не видна",
+   "rubric_error": false
+  },
+  {
+   "n": 39,
+   "id": 48,
+   "slug": "comisaria-40-san-isidro",
+   "name": "Comisaría 40 San Isidro",
+   "rubric": "policia",
+   "src": [
+    "ine",
+    "osm"
+   ],
+   "lon": -55.83415,
+   "lat": -27.37224,
+   "view": [
+    -27.372244,
+    -55.834322
+   ],
+   "heading": 88,
+   "street": "Avenida 9",
+   "verdict": "вероятно",
+   "note": "здание с вывеской, не читается",
+   "rubric_error": false
+  },
+  {
+   "n": 40,
+   "id": 29,
+   "slug": "sistema-911-centro-de-seguridad-y-emergencias",
+   "name": "Sistema 911 Centro de Seguridad y Emergencias",
+   "rubric": "policia",
+   "src": [
+    "ine"
+   ],
+   "lon": -55.87249,
+   "lat": -27.3284,
+   "view": [
+    -27.328249,
+    -55.872503
+   ],
+   "heading": 176,
+   "street": "Constitución Nacional",
+   "verdict": "вероятно",
+   "note": "небольшое учреждение с табличками",
+   "rubric_error": false
+  },
+  {
+   "n": 41,
+   "id": 206,
+   "slug": "la-iglesia-de-jesucristo-de-los-santos-de-los-ultimos-dias-arroyo-capiibary",
+   "name": "La Iglesia de Jesucristo de los Santos de los Últimos Días",
+   "rubric": "iglesias",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.88054,
+   "lat": -27.3065,
+   "view": [
+    -27.307034,
+    -55.880766
+   ],
+   "heading": 21,
+   "street": "Arroyo Capiibary",
+   "verdict": "не видно",
+   "note": "здание не попадает в кадр",
+   "rubric_error": false
+  },
+  {
+   "n": 42,
+   "id": 651,
+   "slug": "iglesia-luterana-mision-sur-encarnacion-cap-miranda-san-ignacio",
+   "name": "Iglesia Luterana \"Misión SUR\"  Encarnación - Cap. Miranda - San Ignacio",
+   "rubric": "iglesias",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.86733,
+   "lat": -27.33053,
+   "view": [
+    -27.330525,
+    -55.86733
+   ],
+   "heading": 176,
+   "street": "Villarrica",
+   "verdict": "нет",
+   "note": "на точке магазины одежды",
+   "rubric_error": false
+  },
+  {
+   "n": 43,
+   "id": 236,
+   "slug": "salon-del-reino-de-los-testigos-de-jehova-jorge-memmel",
+   "name": "Salon del Reino de los testigos de Jehová",
+   "rubric": "iglesias",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.86185,
+   "lat": -27.34076,
+   "view": [
+    -27.340624,
+    -55.861859
+   ],
+   "heading": 177,
+   "street": "Jorge Memmel",
+   "verdict": "вероятно",
+   "note": "здание с арками, похоже на зал собраний",
+   "rubric_error": false
+  },
+  {
+   "n": 44,
+   "id": 88,
+   "slug": "parque-central",
+   "name": "Parque Central",
+   "rubric": "parques",
+   "src": [
+    "ine"
+   ],
+   "lon": -55.85448,
+   "lat": -27.32916,
+   "view": [
+    -27.32923,
+    -55.854398
+   ],
+   "heading": 314,
+   "street": "Avenida Perimetral",
+   "verdict": "да",
+   "note": "озеленённая площадка со скамейками",
+   "rubric_error": false
+  },
+  {
+   "n": 45,
+   "id": 81,
+   "slug": "plaza-etapa-2",
+   "name": "Plaza Etapa 2",
+   "rubric": "parques",
+   "src": [
+    "ine"
+   ],
+   "lon": -55.86627,
+   "lat": -27.30734,
+   "view": [
+    -27.307614,
+    -55.866237
+   ],
+   "heading": 354,
+   "street": "Los Cedros",
+   "verdict": "да",
+   "note": "открытая площадка-сквер",
+   "rubric_error": false
+  },
+  {
+   "n": 46,
+   "id": 394,
+   "slug": "entidad-binacional-yacyreta",
+   "name": "Entidad Binacional Yacyretá",
+   "rubric": "gobierno",
+   "src": [
+    "osm",
+    "ov"
+   ],
+   "lon": -55.84835,
+   "lat": -27.35563,
+   "view": [
+    -27.355348,
+    -55.848621
+   ],
+   "heading": 139,
+   "street": "Don Carlos González Arias",
+   "verdict": "не видно",
+   "note": "здание без вывески",
+   "rubric_error": false
+  },
+  {
+   "n": 47,
+   "id": 272,
+   "slug": "sub-seccional-colorada-n-1",
+   "name": "Sub seccional Colorada N 1",
+   "rubric": "gobierno",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.85884,
+   "lat": -27.35712,
+   "view": [
+    -27.357122,
+    -55.858784
+   ],
+   "heading": 272,
+   "street": "Avenida Luis Irrazábal",
+   "verdict": "вероятно",
+   "note": "красное здание партийного отделения; рубрика «госучреждения» неверна",
+   "rubric_error": true
+  },
+  {
+   "n": 48,
+   "id": 430,
+   "slug": "serpyl-color-tomas-romero-pereira",
+   "name": "Serpyl Color",
+   "rubric": "compras",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.86607,
+   "lat": -27.33143,
+   "view": [
+    -27.331765,
+    -55.866041
+   ],
+   "heading": 356,
+   "street": "Tomás Romero Pereira",
+   "verdict": "да",
+   "note": "магазин красок «Serpyl Color»; рубрика «торговые центры» неверна",
+   "rubric_error": true
+  },
+  {
+   "n": 49,
+   "id": 603,
+   "slug": "lubricantes-la-luquenita",
+   "name": "Lubricantes La Luqueñita",
+   "rubric": "compras",
+   "src": [
+    "ov"
+   ],
+   "lon": -55.8366,
+   "lat": -27.30431,
+   "view": [
+    -27.304492,
+    -55.836482
+   ],
+   "heading": 330,
+   "street": "Ruta Nacional Juan León Mallorquín",
+   "verdict": "вероятно",
+   "note": "лавки у дороги; рубрика «торговые центры» неверна",
+   "rubric_error": true
+  },
+  {
+   "n": 50,
+   "id": 385,
+   "slug": "terminal-de-omnibus-de-encarnacion",
+   "name": "Terminal de Ómnibus de Encarnación",
+   "rubric": "transporte",
+   "src": [
+    "osm"
+   ],
+   "lon": -55.86486,
+   "lat": -27.34005,
+   "view": [
+    -27.339519,
+    -55.864906
+   ],
+   "heading": 176,
+   "street": "General Cabañas",
+   "verdict": "да",
+   "note": "автовокзал",
+   "rubric_error": false
+  }
+ ],
+ "method": "Google Street View (снимки 11.2024–02.2025), только визуально: точка обзора — ближайшая точка улицы, взгляд в сторону объекта. Данные из Google не извлекались.",
+ "checked": "2026-10-08"
+}
