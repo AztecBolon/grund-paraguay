@@ -7,6 +7,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 html_files = []
 for dirpath, dirnames, filenames in os.walk(ROOT):
+    if dirpath == ROOT:
+        # map/ — отдельный сайт карты (своя проверка: map/site/build-scripts/check_links.py)
+        dirnames[:] = [d for d in dirnames if d not in ("map", ".git")]
     if "build-scripts" in dirpath:
         continue
     for fn in filenames:

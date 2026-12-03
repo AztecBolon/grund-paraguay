@@ -6,7 +6,7 @@ MAP_LIVE = False: пока карта не опубликована, все бл
 Чтобы включить связку: MAP_LIVE = True и пересобрать страницы (README, «Как пересобрать сайт»).
 Языки карты — RU и ES; для EN/DE ссылки ведут на корень карты (выбор языка там)."""
 
-MAP_LIVE = False
+MAP_LIVE = True
 MAP_URL = "https://map.grandparaguay.com"
 MAP_LANGS = ("ru", "es")
 

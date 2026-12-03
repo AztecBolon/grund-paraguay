@@ -90,3 +90,21 @@ OSM (ODbL) хранится отдельным слоем; дедупликац�
 - Страницы — `site/build-scripts/pages_transporte.py` (`/ru/transport/`, `/es/transporte/`), блок «Транспорт» на
   страницах дистриктов и департаментов. Слой карты и поиск — `site/search/transporte.geojson` (пишется при сборке),
   слои `tr` / `tr-top` в `map-core.js`, группа «Транспорт» в поиске `karta.js`. Тайлы пересобирать не нужно.
+
+## Публикация на map.grandparaguay.com (с 03.12.2026)
+
+Хостинг — тот же GoDaddy cPanel, что и у grandparaguay.com; папка поддомена —
+`/home/k70mg18guesm/public_html/map.grandparaguay.com`. Доступы — в `map/deploy.local.json`
+(в git не попадает, образец — `deploy.example.json`): FTP-аккаунт `deploy-map@grandparaguay.com`
+(только папка поддомена) и токен cPanel API (для сертификата).
+
+```
+python pipeline/split_tiles.py join        # если нет site/tiles/paraguay.pmtiles
+python site/build-scripts/build_all.py     # сборка (~2 мин)
+python tools/deploy_map.py                 # упаковка (долго на Windows), FTPS, распаковка на сервере
+python tools/ssl_map.py                    # сертификат Let's Encrypt: продлевать раз в ~60 дней (действует 90)
+```
+
+`deploy_map.py --reuse-zip` — залить уже собранный `.deploy/site.zip`; `--upload-only` / `--extract-only` —
+заливка и распаковка по отдельности. Тайлы перезаливаются, только если изменился их sha256.
+Маршруты (Valhalla) на хостинге не работают — `config.js` пустой, кнопка маршрута скрыта.

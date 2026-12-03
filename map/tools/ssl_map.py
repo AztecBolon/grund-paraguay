@@ -174,8 +174,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--staging", action="store_true")
     ap.add_argument("--no-install", action="store_true")
+    ap.add_argument("--install-only", action="store_true", help="установить ранее полученный сертификат из .deploy/ssl")
     a = ap.parse_args()
     c = deploy_map.load_config()
+    if a.install_only:
+        rd = lambda n: open(os.path.join(SSL_DIR, n)).read()  # noqa: E731
+        install(c, rd("cert.pem"), rd("chain.pem"), rd("domain.key"))
+        print("готово: https://" + DOMAINS[0] + "/")
+        return
     cert, chain, key = get_certificate(c, a.staging)
     if a.staging or a.no_install:
         print("установка пропущена" + (" (staging-сертификат не доверенный)" if a.staging else ""))
