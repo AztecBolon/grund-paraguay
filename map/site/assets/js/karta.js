@@ -10,7 +10,7 @@
   var BASE = new URL(app.getAttribute('data-root'), location.href).href;
   var CFG = window.PYMAP_CONFIG || {};
   var ROUTER = (CFG.valhalla || '').replace(/\/$/, '');
-  var R = PYMap.RUBRICS, S = PYMap.SOURCES;
+  var R = PYMap.RUBRICS, S = PYMap.SOURCES, TR = PYMap.TRANSPORT;
 
   var T = {
     ru: {
@@ -26,7 +26,9 @@
       r_pick: 'выберите в поиске или кликните по карте', r_car: 'На машине', r_foot: 'Пешком', r_clear: 'Сбросить',
       r_err: 'Маршрут не построен', r_wait: 'Строю маршрут…', m: 'м', km: 'км', min: 'мин', h: 'ч',
       point: 'Точка на карте', pop: 'население', people: 'чел.', cap_note: 'Объекты из разных источников объединены, если они ближе 150 м и с похожим названием.',
-      dup: 'источники', fuzzy: 'Точных совпадений нет — показаны похожие названия.'
+      dup: 'источники', fuzzy: 'Точных совпадений нет — показаны похожие названия.',
+      g_tr: 'Транспорт', tr_page: 'Страница объекта →', closed: 'временно закрыт (DNM)', lim: 'граница с',
+      tr_words: { aeropuerto: 'аэропорт аэродром', frontera: 'граница погранпереход пограничный переход таможня', terminal: 'автовокзал терминал автобус', balsa: 'паром переправа', tren: 'поезд вокзал станция жд' }
     },
     es: {
       hint: 'Buscá un territorio, una calle, un cruce («Estigarribia y 25 de Mayo») o un lugar. Podés indicar la ciudad después de una coma: «Costanera, Encarnación».',
@@ -41,7 +43,9 @@
       r_pick: 'elegí en la búsqueda o hacé clic en el mapa', r_car: 'En auto', r_foot: 'A pie', r_clear: 'Borrar',
       r_err: 'No se pudo calcular la ruta', r_wait: 'Calculando ruta…', m: 'm', km: 'km', min: 'min', h: 'h',
       point: 'Punto en el mapa', pop: 'población', people: 'hab.', cap_note: 'Los lugares de distintas fuentes se unen si están a menos de 150 m y tienen nombre parecido.',
-      dup: 'fuentes', fuzzy: 'Sin coincidencias exactas: se muestran nombres parecidos.'
+      dup: 'fuentes', fuzzy: 'Sin coincidencias exactas: se muestran nombres parecidos.',
+      g_tr: 'Transporte', tr_page: 'Página del lugar →', closed: 'inhabilitado temporalmente (DNM)', lim: 'limítrofe con',
+      tr_words: { aeropuerto: 'aeropuerto aerodromo', frontera: 'frontera paso fronterizo puesto control migratorio migraciones aduana', terminal: 'terminal omnibus buses', balsa: 'balsa ferry puerto', tren: 'tren estacion ferrocarril' }
     }
   }[LANG];
 
@@ -156,6 +160,23 @@
   function base() { return Promise.all([load('territorios.json', prepTerr), load('calles_ine.json', prepName), load('calles_osm.json', prepName)]); }
   function objs() { return Promise.all([load('obj_ine.json', prepName), load('obj_osm.json', prepName), load('obj_ov.json', prepName)]); }
   var SRC_OBJ = ['poi_ine', 'poi_osm', 'poi_ov'];
+  // транспорт (раздел «Транспорт»): тот же файл, что у слоя «tr»; в токены — название, коды, дистрикт и слова вида на обоих языках
+  var trP = null;
+  function trIdx() {
+    if (!trP) trP = fetch(BASE + 'search/transporte.geojson').then(function (r) { return r.json(); }).then(function (g) {
+      return g.features.map(function (f) {
+        var p = f.properties;
+        return { p: p, lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1], tn: toks(p.name),
+          t: toks(p.name + ' ' + (p.alt || '') + ' ' + T.tr_words[p.kind] + ' ' + TR[p.kind].es) };
+      });
+    }, function () { return []; });
+    return trP;
+  }
+  function trItem(o) {
+    var p = o.p;
+    return { type: 'tr', title: p.name, kind: p.kind, closed: !!p.closed, lon: o.lon, lat: o.lat, src: ['tr'], p: p,
+      sub: TR[p.kind][LANG] + (p.closed ? ' · ' + T.closed : '') + (p.lim ? ' · ' + T.lim + ' ' + p.lim : '') };
+  }
 
   // ---------------------------------------------------------------- поиск
   var SEP = /\s+(?:y|e|и|esq\.?|esquina|casi|c\/)\s+|\s*[&\/]\s*/i;
@@ -208,14 +229,14 @@
     var ci = text.lastIndexOf(',');
     if (ci > 0) { main = text.slice(0, ci).trim(); ctxText = text.slice(ci + 1).trim(); }
     if (!IDX['obj_ov.json']) bodyEl.innerHTML = '<p class="mp-note">' + T.loading + '</p>';
-    return Promise.all([base(), objs()]).then(function (all) {
+    return Promise.all([base(), objs(), trIdx()]).then(function (all) {
       if (my !== seq) return;
-      var terr = all[0][0], cin = all[0][1], cosm = all[0][2], ob = all[1];
+      var terr = all[0][0], cin = all[0][1], cosm = all[0][2], ob = all[1], tr = all[2];
       var parts = main.split(SEP).filter(function (x) { return x.trim(); });
-      var res = collect(terr, cin, cosm, ob, main, ctxText);
-      if (!res.terr.length && !res.street.length && !res.obj.length && parts.length !== 2) {
+      var res = collect(terr, cin, cosm, ob, tr, main, ctxText);
+      if (!res.terr.length && !res.street.length && !res.obj.length && !res.tr.length && parts.length !== 2) {
         FZ = true;
-        try { res = collect(terr, cin, cosm, ob, main, ctxText); } finally { FZ = false; }
+        try { res = collect(terr, cin, cosm, ob, tr, main, ctxText); } finally { FZ = false; }
         res.fuzzy = true;
       }
       var ctx = ctxText ? context(terr, ctxText) : null;
@@ -228,10 +249,18 @@
     });
   }
 
-  function collect(terr, cin, cosm, ob, main, ctxText) {
+  function collect(terr, cin, cosm, ob, tr, main, ctxText) {
       var ctx = ctxText ? context(terr, ctxText) : null;
       var q = toks(main);
-      var res = { terr: [], cross: [], street: [], obj: [] };
+      var res = { terr: [], cross: [], street: [], obj: [], tr: [] };
+      // транспорт: совпадение по названию весит больше, чем по словам вида («аэропорт», «паром»)
+      tr.forEach(function (o) {
+        var s = score(q, o.t);
+        if (!s || (ctx && !inBox(o.lon, o.lat, ctx.bbox)) || !inView(o.lon, o.lat)) return;
+        var it = trItem(o);
+        it.s = s + (score(q, o.tn) ? 8 : 0) + (10 - o.p.mz) + near(o.lon, o.lat);
+        res.tr.push(it);
+      });
       // территории
       findTerr(terr, q).forEach(function (x) {
         var o = x.o;
@@ -317,7 +346,8 @@
   var lastResults = null;
   function ic(item) {
     var col = item.type === 'obj' ? R[item.rubric].color : (item.type === 'terr' ? '#3B3FA6' : '#6D7280');
-    var glyph = { terr: 'M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2z', street: 'M7 21L10 3M17 21L14 3M12 7v2M12 13v2', cross: 'M3 12h18M12 3v18', obj: 'M12 21s-6-5.5-6-10.5a6 6 0 0 1 12 0C18 15.5 12 21 12 21z' }[item.type];
+    if (item.type === 'tr') col = item.closed ? PYMap.CLOSED : TR[item.kind].color;
+    var glyph = item.type === 'tr' ? TR[item.kind].d : { terr: 'M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2z', street: 'M7 21L10 3M17 21L14 3M12 7v2M12 13v2', cross: 'M3 12h18M12 3v18', obj: 'M12 21s-6-5.5-6-10.5a6 6 0 0 1 12 0C18 15.5 12 21 12 21z' }[item.type];
     return '<span class="mp-ic" style="--c:' + col + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="' + glyph + '"/></svg></span>';
   }
   function srcLine(src) {
@@ -330,7 +360,7 @@
       (item.alt ? ' <span class="mp-alt">' + esc(item.alt) + '</span>' : '') + '<small>' + esc(sub) + '</small></span></button></li>';
   }
   function render(res) {
-    var groups = [['terr', T.g_terr, 6], ['cross', T.g_cross, 5], ['street', T.g_street, 8], ['obj', T.g_obj, 12]];
+    var groups = [['terr', T.g_terr, 6], ['tr', T.g_tr, 6], ['cross', T.g_cross, 5], ['street', T.g_street, 8], ['obj', T.g_obj, 12]];
     var flat = [], html = '';
     // группы по лучшему совпадению: точное название идёт первым
     groups.forEach(function (g) { res[g[0]].sort(function (a, b) { return b.s - a.s; }); });
@@ -361,7 +391,8 @@
   function setSel(item) {
     var fs = [];
     if (item && item.type !== 'terr' && item.type !== 'street')
-      fs.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [item.lon, item.lat] }, properties: { color: item.rubric ? R[item.rubric].color : '#3B3FA6' } });
+      fs.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [item.lon, item.lat] },
+        properties: { color: item.type === 'tr' ? TR[item.kind].color : (item.rubric ? R[item.rubric].color : '#3B3FA6') } });
     var s = map.getSource('sel');
     if (s) s.setData({ type: 'FeatureCollection', features: fs });
     PYMap.highlight(map, item && item.type === 'terr' ? item.o.code : null);
@@ -372,7 +403,7 @@
     if (fly) {
       if (item.bbox && (item.type === 'terr' || item.type === 'street')) {
         map.fitBounds(item.bbox, { padding: panelPad(), maxZoom: item.type === 'street' ? 17 : 16 });
-      } else map.flyTo({ center: [item.lon, item.lat], zoom: Math.max(map.getZoom(), 17), padding: panelPad() });
+      } else map.flyTo({ center: [item.lon, item.lat], zoom: Math.max(map.getZoom(), item.type === 'tr' ? 14 : 17), padding: panelPad() });
     }
     var lic = item.src.map(function (k) { return S[k].label + ' (' + T.lic + ' ' + S[k].license + ')'; })
       .filter(function (v, i, a) { return a.indexOf(v) === i; }).join('; ');
@@ -380,6 +411,7 @@
       item.type === 'point' ? '' : item.sub;
     var links = '';
     if (item.type === 'terr') links += '<a class="mp-link" href="' + BASE + LANG + '/' + item.o.path + '">' + T.page + '</a>';
+    if (item.type === 'tr') links += '<a class="mp-link" href="' + BASE + item.p[LANG] + '">' + T.tr_page + '</a>';
     var osmId = (item.ids || [item.id]).filter(function (x) { return x && x.indexOf('osm:') === 0; })[0];
     if (osmId) {
       var m = osmId.match(/^osm:([nwr])(\d+)$/);
@@ -453,6 +485,12 @@
 
   // ---------------------------------------------------------------- клик по карте
   map.on('click', function (e) {
+    var ft = map.queryRenderedFeatures(e.point, { layers: ['tr-top', 'tr'] });
+    if (ft.length) {
+      var tf = ft[0];
+      select(trItem({ p: tf.properties, lon: tf.geometry.coordinates[0], lat: tf.geometry.coordinates[1] }), false);
+      return;
+    }
     var fs = map.queryRenderedFeatures(e.point, { layers: SRC_OBJ });
     if (fs.length) {
       var f = fs[0], p = f.properties, g = f.geometry.coordinates;
@@ -465,6 +503,7 @@
   });
   map.on('mouseenter', 'poi_ine', cur); map.on('mouseenter', 'poi_osm', cur); map.on('mouseenter', 'poi_ov', cur);
   map.on('mouseleave', 'poi_ine', uncur); map.on('mouseleave', 'poi_osm', uncur); map.on('mouseleave', 'poi_ov', uncur);
+  ['tr', 'tr-top'].forEach(function (l) { map.on('mouseenter', l, cur); map.on('mouseleave', l, uncur); });
   function cur() { map.getCanvas().style.cursor = 'pointer'; }
   function uncur() { map.getCanvas().style.cursor = ''; }
 

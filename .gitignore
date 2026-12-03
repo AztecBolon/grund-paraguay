@@ -26,6 +26,8 @@ __pycache__/
 /design/
 *.md
 !README.md
+# map/ — свои docs/*.md (решения этапов) хранятся в git
+!/map/**/*.md
 
 # Local deploy scratch
 /_deploy/

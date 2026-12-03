@@ -4,7 +4,7 @@
 
   python3 tools/export_grund_map.py <путь к build-scripts Grund>  →  <...>/map_link.py
 
-Пути департаментов — из той же мини-карты страны, что и на map.grundparaguay.com (INE, Decreto 4064/2015).
+Пути департаментов — из той же мини-карты страны, что и на map.grandparaguay.com (INE, Decreto 4064/2015).
 На сайте Grund блоки выводятся, только когда MAP_LIVE = True (карта опубликована) — до этого ссылки
 вели бы на несуществующий сайт."""
 import gzip, json, os, sys
@@ -23,7 +23,7 @@ cities = [("asuncion", "Asunción", "Асунсьон", -57.6359, -25.2822), ("e
 marks = [{"key": k, "name": es, "name_ru": ru, "xy": pr(lon, lat)} for k, es, ru, lon, lat in cities]
 out = os.path.join(sys.argv[1], "map_link.py")
 src = f'''# -*- coding: utf-8 -*-
-"""Связка с map.grundparaguay.com (справочник и карта Парагвая), этап 6 проекта карты.
+"""Связка с map.grandparaguay.com (справочник и карта Парагвая), этап 6 проекта карты.
 
 Сгенерировано tools/export_grund_map.py репозитория карты — руками не править.
 MAP_LIVE = False: пока карта не опубликована, все блоки и ссылки пустые и сборка сайта не меняется.
@@ -31,7 +31,7 @@ MAP_LIVE = False: пока карта не опубликована, все бл
 Языки карты — RU и ES; для EN/DE ссылки ведут на корень карты (выбор языка там)."""
 
 MAP_LIVE = False
-MAP_URL = "https://map.grundparaguay.com"
+MAP_URL = "https://map.grandparaguay.com"
 MAP_LANGS = ("ru", "es")
 
 def map_href(path_by_lang, lang):

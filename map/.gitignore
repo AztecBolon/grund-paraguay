@@ -25,3 +25,4 @@ __pycache__/
 /site/tiles/parts/
 /site/search/
 /site/datos-abiertos/
+/data/raw/*.zip

@@ -1,0 +1,2984 @@
+{
+"built": "2026-10-21",
+"osm_date": "2026-10-21",
+"osm_pbf": "paraguay-261020.osm.pbf",
+"sources": {
+"dnm_puestos": {
+"title": "DNM — Puestos de Control Migratorio",
+"url": "https://migraciones.gov.py/puestos-de-control-migratorio/",
+"date": "2026-10-16",
+"date_kind": "modified"
+},
+"enc_transporte": {
+"title": "Municipalidad de Encarnación — Servicios de transporte",
+"url": "https://encarnacion.gov.py/turismo/datos-utiles/servicios-de-transporte/",
+"date": "2025-04-08",
+"date_kind": "modified"
+},
+"territorio_tren_2026": {
+"title": "El Territorio — Sin servicio de tren entre Posadas y Encarnación",
+"url": "https://www.elterritorio.com.ar/noticias/2026/06/16/892732-sin-servicio-de-tren-entre-posadas-y-encarnacion",
+"date": "2026-06-16",
+"date_kind": "published"
+},
+"pe_tren_2026": {
+"title": "Primera Edición — Suspendieron el tren Posadas–Encarnación",
+"url": "https://www.primeraedicion.com.ar/nota/101119606/suspendieron-tren-posadas-encarnacion-jueves-2-julio/",
+"date": "2026-07-02",
+"date_kind": "published"
+},
+"mre_integracion": {
+"title": "MRE — Comunicado de la Comisión Mixta del Segundo Puente Internacional",
+"url": "https://www.mre.gov.py/wp-content/uploads/2026/08/Comunicado-Comision-Mixta-Paraguayo-Brasilena-del-Segundo-Puente-Internacional-sobre-El-Rio-Parana.pdf",
+"date": "2026-08-31",
+"date_kind": "published"
+},
+"osm": {
+"title": "OpenStreetMap",
+"url": "https://www.openstreetmap.org/copyright",
+"date": "2026-10-20",
+"date_kind": "data"
+}
+},
+"items": [
+{
+"id": "paso-aeropuerto-silvio-pettirossi",
+"name": "Aeropuerto Internacional Silvio Pettirossi",
+"dpto": "Central y Capital",
+"city": "Luque",
+"tipo": "Aéreo",
+"addr": "Autopista Aeropuerto Silvio Pettirossi",
+"hours": [
+"24 Horas - 7 Días"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -57.516561,
+"lat": -25.235435,
+"loc": "osm",
+"osm": "osm:r10990723",
+"osm_name": "Aeropuerto Internacional Silvio Pettirossi",
+"dist": "1109"
+},
+{
+"id": "paso-ita-enramada",
+"name": "Itá Enramada",
+"dpto": "Central y Capital",
+"city": "Asunción",
+"tipo": "Fluvial",
+"limitrofe": "Pto. Pilcomayo - Prov. de Formosa (Argentina)",
+"addr": "Avda. Perón - zona primaria - Puerto Ita Enramada",
+"hours": [
+"Lunes a Viernes, 06:30 a 18:30 horas",
+"Sábados y Feriados: 06:30 a 14:30 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -57.647032,
+"lat": -25.361335,
+"loc": "osm",
+"osm": "osm:n1734612564",
+"osm_name": "Puerto Itá Enramada (Py)",
+"dist": "0000"
+},
+{
+"id": "paso-alberdi",
+"name": "Alberdi",
+"dpto": "Ñeembucú",
+"city": "Alberdi",
+"tipo": "Fluvial",
+"limitrofe": "Pto. Formosa - Prov. de Formosa (Argentina)",
+"addr": "Puerto ANNP",
+"hours": [
+"Lunes a Viernes, 07:00 a 19:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -58.13796,
+"lat": -26.182629,
+"loc": "osm",
+"osm": "osm:n9527960902",
+"osm_name": "Pontón de Alberdi",
+"dist": "1202"
+},
+{
+"id": "paso-paso-de-patria",
+"name": "Paso de Patria",
+"dpto": "Ñeembucú",
+"city": "Paso de Patria",
+"tipo": "Fluvial",
+"limitrofe": "Paso de la Patria - Prov. de Corrientes (Argentina)",
+"addr": "Puerto ANNP",
+"hours": [
+"Lunes a Viernes, 07:00 a 15:00 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -58.541696,
+"lat": -27.242746,
+"loc": "approx",
+"osm": "osm:n1725384217",
+"osm_name": "Paso de Patria",
+"dist": "1211"
+},
+{
+"id": "paso-pilar",
+"name": "Pilar",
+"dpto": "Ñeembucú",
+"city": "Pilar",
+"tipo": "Fluvial",
+"limitrofe": "Pto. Bermejo - Prov. de Chaco y Pto. Cano - Prov. Formosa (Argentina)",
+"addr": "Avenida Capitán Bado - Puerto ANNP",
+"hours": [
+"Lunes a Sábados, 06:00 a 18:00 horas",
+"Domingos: Según requerimiento"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -58.319683,
+"lat": -26.868858,
+"loc": "osm",
+"osm": "osm:n5725959552",
+"osm_name": "Migraciones",
+"dist": "1201"
+},
+{
+"id": "paso-puerto-ita",
+"name": "Puerto Itá",
+"dpto": "Ñeembucú",
+"city": "General José Eduvigis Díaz",
+"tipo": "Fluvial",
+"limitrofe": "Pto. Itatí - Prov. de Corrientes (Argentina)",
+"hours": [
+"Lunes a Viernes, 07:00 a 15:00 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -58.36673,
+"lat": -27.200861,
+"loc": "approx",
+"osm": "osm:n1726187833",
+"osm_name": "General José Eduvigis Díaz",
+"dist": "1205"
+},
+{
+"id": "paso-ita-cora",
+"name": "Itá Corá",
+"dpto": "Ñeembucú",
+"city": "Itá Corá",
+"tipo": "Fluvial",
+"limitrofe": "Pto. Itatí - Prov. de Corrientes (Argentina)",
+"hours": [
+"Lunes a Viernes, 07:00 a 15:00 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -58.213086,
+"lat": -27.234253,
+"loc": "approx",
+"osm": "osm:n4938116189",
+"osm_name": "Itá Corá",
+"dist": "1210"
+},
+{
+"id": "paso-aeropuerto-pilar",
+"name": "Aerop. Carlos Miguel Jiménez de Pilar",
+"dpto": "Ñeembucú",
+"city": "Pilar",
+"tipo": "Aéreo",
+"hours": [
+"Según requerimiento"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -58.317934,
+"lat": -26.879737,
+"loc": "osm",
+"osm": "osm:w230767216",
+"osm_name": "Aeropuerto Carlos Miguel Giménez",
+"dist": "1201"
+},
+{
+"id": "paso-puerto-cerrito",
+"name": "Puerto Cerrito",
+"dpto": "Ñeembucú",
+"city": "Cerrito",
+"tipo": "Fluvial",
+"limitrofe": "Yahapé - Prov. de Corrientes (Argentina)",
+"hours": [
+"Lunes a Viernes, 06:00 a 15:00 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -57.63977,
+"lat": -27.33937,
+"loc": "approx",
+"osm": "osm:n7610045996",
+"osm_name": "Cerrito",
+"dist": "1203"
+},
+{
+"id": "paso-panchito-lopez",
+"name": "Panchito López",
+"dpto": "Misiones",
+"city": "Compañía de Panchito López, Distrito de Yabebyry",
+"tipo": "Fluvial",
+"limitrofe": "Pto. Itá Ibaté - Prov. de Corrientes (Argentina)",
+"hours": [
+"Lunes a Viernes, 07:00 a 16:00 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -57.287086,
+"lat": -27.387611,
+"loc": "approx",
+"osm": "osm:n4937667351",
+"osm_name": "Panchito López",
+"dist": "0810"
+},
+{
+"id": "paso-yacyreta",
+"name": "Yacyretá",
+"dpto": "Misiones",
+"city": "Ayolas",
+"tipo": "Terrestre",
+"limitrofe": "Ituzaingó - Prov. de Corrientes (Argentina)",
+"addr": "Entidad Binacional Yacyreta",
+"hours": [
+"Lunes a Domingos, 09:00 a 19:00 horas"
+],
+"status": "inhabilitado",
+"status_note": "Desde el 12/10/2026 hasta el 25/10/2026 por disposición de la Entidad Binanional Yacyretá",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -56.757309,
+"lat": -27.437734,
+"loc": "osm",
+"osm": "osm:w666109326",
+"osm_name": "Aduana Paraguaya",
+"dist": "0719"
+},
+{
+"id": "paso-tren-encarnacion-posadas",
+"name": "Tren Encarnación – Posadas",
+"dpto": "Itapúa",
+"city": "Posadas",
+"tipo": "Ferroviario",
+"control": "Control unificado entre Argentina y Paraguay, operando actualmente en el Centro de Fronteras de Posadas, Prov. de Misiones (Argentina)",
+"hours": [
+"Lunes a Sábados, 07:00 a 19:00 horas"
+],
+"note": "tren",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.848418,
+"lat": -27.360727,
+"loc": "osm",
+"osm": "osm:n9106387765",
+"osm_name": "Encarnación",
+"dist": "0701"
+},
+{
+"id": "paso-aeropuerto-encarnacion",
+"name": "Aeropuerto Internacional Tte. Ramón Amín Ayub González - Encarnación",
+"dpto": "Itapúa",
+"city": "Encarnación",
+"tipo": "Aéreo",
+"hours": [
+"24 Horas - 7 Días"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.835077,
+"lat": -27.224273,
+"loc": "osm",
+"osm": "osm:w555445683",
+"osm_name": "Aeropuerto Teniente Amín Ayub González",
+"dist": "0701"
+},
+{
+"id": "paso-puente-san-roque-gonzalez",
+"name": "Puente San Roque González de Santacruz - Encarnación",
+"dpto": "Itapúa",
+"city": "Posadas",
+"tipo": "Terrestre",
+"control": "Control unificado entre Argentina y Paraguay, operando actualmente en el Centro de Fronteras de Posadas, Prov. de Misiones (Argentina)",
+"hours": [
+"24 Horas - 7 Días"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.883475,
+"lat": -27.377703,
+"loc": "osm",
+"osm": "osm:n6516284038",
+"osm_name": "Paso Fronterizo Posadas - Encarnación",
+"dist": "0701"
+},
+{
+"id": "paso-campichuelo",
+"name": "Campichuelo",
+"dpto": "Itapúa",
+"city": "Cambyreta",
+"tipo": "Fluvial",
+"limitrofe": "Candelaria - Prov. de Misiones (Argentina)",
+"addr": "Puerto Campichuelo",
+"hours": [
+"Lunes a Viernes, 08:00 a 17:30 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.753693,
+"lat": -27.441307,
+"loc": "osm",
+"osm": "osm:n279928535",
+"osm_name": null,
+"dist": "0703"
+},
+{
+"id": "paso-bella-vista-sur",
+"name": "Puerto Bella Vista Sur",
+"dpto": "Itapúa",
+"city": "Bella Vista Sur",
+"tipo": "Fluvial",
+"limitrofe": "Corpus Christi - Prov. de Misiones (Argentina)",
+"hours": [
+"Lunes a Viernes, 08:00 a 17:30 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.51785,
+"lat": -27.100907,
+"loc": "osm",
+"osm": "osm:n2874397432",
+"osm_name": "Bella Vista(PY) - Corpus(AR)",
+"dist": "0702"
+},
+{
+"id": "paso-capitan-meza",
+"name": "Puerto Capitán Meza",
+"dpto": "Itapúa",
+"city": "Capitán Meza",
+"tipo": "Fluvial",
+"limitrofe": "Jardín América - Prov. de Misiones (Argentina)",
+"addr": "Puerto Capitán Meza",
+"hours": [
+"Lunes a Viernes, 07:30 a 17:00 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.237662,
+"lat": -26.939441,
+"loc": "osm",
+"osm": "osm:n2685307092",
+"osm_name": null,
+"dist": "0704"
+},
+{
+"id": "paso-puerto-triunfo",
+"name": "Puerto Triunfo",
+"dpto": "Itapúa",
+"city": "Virgen de Fátima",
+"tipo": "Fluvial",
+"limitrofe": "Puerto Rico - Prov. de Misiones (Argentina)",
+"addr": "Puerto triunfo distrito de Natalio",
+"hours": [
+"Lunes a Viernes, 08:00 a 18:00 horas",
+"Sábados y Feriados: 08:00 a 13:00 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.027141,
+"lat": -26.787884,
+"loc": "osm",
+"osm": "osm:n2689439877",
+"osm_name": "Puerto Triunfo",
+"dist": "0710"
+},
+{
+"id": "paso-ape-aime",
+"name": "Puerto Ape Aimé",
+"dpto": "Itapúa",
+"city": "Ape Aimé",
+"tipo": "Fluvial",
+"limitrofe": "Puerto Montecarlo - Prov. de Misiones (Argentina)",
+"hours": [
+"Lunes a Viernes, 08:00 a 17:30 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -54.810583,
+"lat": -26.560412,
+"loc": "osm",
+"osm": "osm:n2678526806",
+"osm_name": null,
+"dist": "0721"
+},
+{
+"id": "paso-carlos-antonio-lopez",
+"name": "Puerto Carlos Antonio López - 7 de Agosto",
+"dpto": "Itapúa",
+"city": "Carlos Antonio López",
+"tipo": "Fluvial",
+"limitrofe": "Puerto Piray - Prov. de Misiones (Argentina)",
+"addr": "Puerto 7 de Agosto",
+"hours": [
+"Lunes a Viernes, 08:00 a 17:30 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -54.733548,
+"lat": -26.470661,
+"loc": "osm",
+"osm": "osm:n2675446672",
+"osm_name": "7 de Agosto",
+"dist": "0709"
+},
+{
+"id": "paso-mayor-otano",
+"name": "Puerto Mayor Otaño",
+"dpto": "Itapúa",
+"city": "Mayor Otaño",
+"tipo": "Fluvial",
+"limitrofe": "Puerto Eldorado - Prov. de Misiones (Argentina)",
+"addr": "Puerto Mayor Otaño",
+"hours": [
+"Lunes a Viernes, 08:00 a 17:30 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -54.6989,
+"lat": -26.403643,
+"loc": "osm",
+"osm": "osm:n306409517",
+"osm_name": "Puerto Mayor Otaño (Py)",
+"dist": "0718"
+},
+{
+"id": "paso-puerto-presidente-franco",
+"name": "Puerto Presidente Franco - 3 Fronteras",
+"dpto": "Alto Paraná",
+"city": "Presidente Franco",
+"tipo": "Fluvial",
+"limitrofe": "Puerto Iguazú - Prov. de Misiones (Argentina) y Foz de Iguazú - Estado de Paraná (Brasil)",
+"addr": "Puerto Presidente Franco",
+"hours": [
+"Lunes a Sábados, 07:00 a 17:30 horas"
+],
+"status": "inhabilitado",
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -54.596038,
+"lat": -25.591842,
+"loc": "osm",
+"osm": "osm:n2683311396",
+"osm_name": "Balsa InterCom",
+"dist": "1002"
+},
+{
+"id": "paso-puente-de-la-integracion",
+"name": "Puente Internacional de la Integración - 3 Fronteras",
+"dpto": "Alto Paraná",
+"city": "Presidente Franco",
+"tipo": "Terrestre",
+"limitrofe": "Puerto Iguazú - Prov. de Misiones (Argentina) y Foz de Iguazú - Estado de Paraná (Brasil)",
+"addr": "Gral. Bernardino Caballero",
+"hours": [
+"Conforme al cronograma establecido a partir del 3 de agosto del 2026:",
+"a) Transporte de cargas menores: ingreso y salida en lastre exclusivamente por el Puente de la Integración, de lunes a viernes de 7:00 a 19:00 horas, y retorno con carga por el Puente de la Amistad.",
+"b) Transporte de Pasajeros Urbano Internacional (línea Presidente Franco/Foz de Iguazú) en modalidad vecinal: salida y retorno opcionalmente por el Puente de la Integración, de 7:00 a 19:00 horas, mediante la presentación del Documento de Tránsito Vecinal Fronterizo, previsto en el Art. II del Acuerdo sobre Localidades Fronterizas Vinculadas del Mercosur.",
+"c) Transporte de Pasajeros de Servicio en Circuito Cerrado que no tengan como destino final Ciudad del Este y Foz de Iguazú: tránsito exclusivamente por el Puente de la Integración, las 24 horas del día.",
+"d) Transporte de Pasajeros de Líneas Regulares Internacionales: tránsito exclusivamente por el Puente de la Integración, las 24 horas del día.",
+"e) Ampliación del horario para el cruce de camiones en lastre por el Puente de la Integración, que pasará a ser de 20:30 a 5:00 horas."
+],
+"note": "integracion",
+"src": [
+"dnm_puestos",
+"mre_integracion"
+],
+"kind": "frontera",
+"lon": -54.600992,
+"lat": -25.590965,
+"loc": "osm",
+"osm": "osm:r21253823",
+"osm_name": "Centro de Frontera Presidente Franco",
+"dist": "1002"
+},
+{
+"id": "paso-puente-de-la-amistad",
+"name": "Puente Internacional de la Amistad",
+"dpto": "Alto Paraná",
+"city": "Ciudad del Este",
+"tipo": "Terrestre",
+"limitrofe": "Foz de Iguazú - Estado de Paraná (Brasil)",
+"addr": "Ruta Internacional - Cabecera del Puente de la Amistad",
+"hours": [
+"24 Horas - 7 Días"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -54.605669,
+"lat": -25.509444,
+"loc": "osm",
+"osm": "osm:w262548358",
+"osm_name": "Aduana Paraguay",
+"dist": "1001"
+},
+{
+"id": "paso-aeropuerto-guarani",
+"name": "Aeropuerto Internacional Guaraní",
+"dpto": "Alto Paraná",
+"city": "Minga Guazú",
+"tipo": "Aéreo",
+"hours": [
+"24 Horas - 7 Días"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -54.842724,
+"lat": -25.455608,
+"loc": "osm",
+"osm": "osm:r11076255",
+"osm_name": "Aeropuerto Internacional Guaraní",
+"dist": "1011"
+},
+{
+"id": "paso-km-30",
+"name": "Km 30 (según requerimiento)",
+"dpto": "Alto Paraná",
+"city": "Minga Guasú",
+"tipo": "Terrestre",
+"intra": true,
+"addr": "Ruta Nacional PY02 Mariscal José Félix Estigarribia c/ Ruta Nacional PY06",
+"hours": [
+"Según requerimiento"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -54.897147,
+"lat": -25.483578,
+"loc": "approx",
+"osm": "osm:n10304792709",
+"osm_name": "KM30",
+"dist": "1011"
+},
+{
+"id": "paso-puerto-indio-santa-helena",
+"name": "Puerto Indio - Santa Helena",
+"dpto": "Alto Paraná",
+"city": "Santa Helena (Brasil)",
+"tipo": "Fluvial",
+"limitrofe": "Santa Helena - Estado de Paraná (Brasil)",
+"addr": "Por Foz, ruta de Brasil 277",
+"hours": [
+"Lunes a Viernes, 07:00 a 19:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -54.447969,
+"lat": -24.895985,
+"loc": "osm",
+"osm": "osm:n4555676054",
+"osm_name": "Puerto Indio (Py)",
+"dist": "1017"
+},
+{
+"id": "paso-barrio-29-de-setiembre",
+"name": "Barrio 29 de Setiembre",
+"dpto": "Canindeyú",
+"city": "Salto del Guairá",
+"tipo": "Terrestre",
+"limitrofe": "Mundo Novo - Estado de Mato Grosso do Sul (Brasil)",
+"addr": "Barrio 29 de Septiembre",
+"hours": [
+"Lunes a Viernes, 07:00 a 15:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"loc": null
+},
+{
+"id": "paso-salto-del-guaira",
+"name": "Salto del Guairá",
+"dpto": "Canindeyú",
+"city": "Salto del Guairá",
+"tipo": "Fluvial",
+"limitrofe": "Guaíra - Estado de Paraná (Brasil)",
+"addr": "Avda. Bernardino Caballero c/ calle de la Paz",
+"hours": [
+"Lunes a Domingos, 07:00 a 18:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -54.297359,
+"lat": -24.064898,
+"loc": "osm",
+"osm": "osm:n4555681711",
+"osm_name": "Salto del Guairá (Py)",
+"dist": "1401"
+},
+{
+"id": "paso-pindoty-pora",
+"name": "Pindoty Porã",
+"dpto": "Canindeyú",
+"city": "Corpus Christi",
+"tipo": "Terrestre",
+"limitrofe": "Sete Quedas - Estado de Mato Grosso do Sul (Brasil)",
+"hours": [
+"Lunes a Viernes, 07:00 a 17:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.040209,
+"lat": -23.983591,
+"loc": "approx",
+"osm": "osm:n6653655148",
+"osm_name": "Pindoty Porá",
+"dist": "1402"
+},
+{
+"id": "paso-ypejhu",
+"name": "Ypejhú",
+"dpto": "Canindeyú",
+"city": "Ypejhú",
+"tipo": "Terrestre",
+"limitrofe": "Paranhos - Estado de Mato Grosso do Sul (Brasil)",
+"addr": "Puerto ANNP",
+"hours": [
+"Lunes a Viernes, 07:00 a 15:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.44118,
+"lat": -23.888163,
+"loc": "approx",
+"osm": "osm:n1791558450",
+"osm_name": "Ypejhú",
+"dist": "1406"
+},
+{
+"id": "paso-capitan-bado",
+"name": "Capitán Bado",
+"dpto": "Amambay",
+"city": "Capitán Bado",
+"tipo": "Terrestre",
+"limitrofe": "Coronel Sapucaia - Estado de Mato Grosso do Sul (Brasil)",
+"addr": "Calle Palma esquina 4 de Enero - Barrio Centro",
+"hours": [
+"Lunes a Viernes, 07:00 a 15:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.537334,
+"lat": -23.265254,
+"loc": "approx",
+"osm": "osm:n1463636314",
+"osm_name": "Capitán Bado",
+"dist": "1303"
+},
+{
+"id": "paso-pedro-juan-caballero",
+"name": "Pedro Juan Caballero",
+"dpto": "Amambay",
+"city": "Pedro Juan Caballero",
+"tipo": "Terrestre",
+"limitrofe": "Ponta Porá - Estado de Mato Grosso do Sul (Brasil)",
+"addr": "Dr. Francia y ruta 5ta. - Edificio de la ANNP",
+"hours": [
+"Lunes a Viernes, 07:00 a 20:00 horas",
+"Sábados y Domingos: 08:00 a 20:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.712638,
+"lat": -22.558484,
+"loc": "osm",
+"osm": "osm:w1417648711",
+"osm_name": "ANNP - Administracion Nacional de Navegacion y Puertos",
+"dist": "1301"
+},
+{
+"id": "paso-aeropuerto-pedro-juan-caballero",
+"name": "Aerop. Roberto Fuster (según requerimiento)",
+"dpto": "Amambay",
+"city": "Pedro Juan Caballero",
+"tipo": "Aéreo",
+"hours": [
+"Según requerimiento"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -55.832078,
+"lat": -22.642163,
+"loc": "osm",
+"osm": "osm:w168157706",
+"osm_name": "Aeropuerto Internacional Dr. Augusto Roberto Fuster",
+"dist": "1301"
+},
+{
+"id": "paso-bella-vista-norte",
+"name": "Bella Vista Norte",
+"dpto": "Amambay",
+"city": "Bella Vista Norte",
+"tipo": "Terrestre",
+"limitrofe": "Bela Vista - Estado de Mato Grosso do Sul (Brasil)",
+"addr": "Ruta internacional General Elizardo Aquino N° 3",
+"hours": [
+"Lunes a Viernes, 07:00 a 15:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -56.518784,
+"lat": -22.115252,
+"loc": "osm",
+"osm": "osm:w943426443",
+"osm_name": "Migraciones Bella Vista Norte, PARAGUAY",
+"dist": "1302"
+},
+{
+"id": "paso-concepcion",
+"name": "Concepción",
+"dpto": "Concepción",
+"city": "Concepción",
+"tipo": "Terrestre",
+"intra": true,
+"addr": "Coronel Martinez c/ Cerro Corá",
+"hours": [
+"Lunes a Viernes, 07:00 a 15:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -57.442776,
+"lat": -23.406816,
+"loc": "approx",
+"osm": "osm:n6489770653",
+"osm_name": "Concepción",
+"dist": "0101"
+},
+{
+"id": "paso-aeropuerto-concepcion",
+"name": "Aeropuerto Nacional Teniente Coronel Carmelo Peralta (según requerimiento)",
+"dpto": "Concepción",
+"city": "Concepción",
+"tipo": "Aéreo",
+"addr": "Aeropuerto de Concepción",
+"hours": [
+"Según requerimiento"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -57.428772,
+"lat": -23.442064,
+"loc": "osm",
+"osm": "osm:w161892369",
+"osm_name": null,
+"dist": "0101"
+},
+{
+"id": "paso-carmelo-peralta",
+"name": "Carmelo Peralta",
+"dpto": "Alto Paraguay",
+"city": "Carmelo Peralta",
+"tipo": "Fluvial",
+"limitrofe": "Porto Murtinho - Estado de Mato Grosso do Sul (Brasil)",
+"addr": "Entrada a Carmelo Peralta",
+"hours": [
+"Lunes a Domingos, 07:00 a 19:30 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -57.906263,
+"lat": -21.681138,
+"loc": "approx",
+"osm": "osm:n1488945673",
+"osm_name": "Puerto Carmelo Peralta",
+"dist": "1705"
+},
+{
+"id": "paso-bahia-negra",
+"name": "Bahía Negra",
+"dpto": "Alto Paraguay",
+"city": "Bahía Negra",
+"tipo": "Fluvial",
+"limitrofe": "Coimbra - Estado de Mato Grosso do Sul (Brasil)",
+"addr": "Avda. J. J. Sanchez esq. Silvio Pettirossi - Predio de la Municipalidad de Bahía Negra",
+"hours": [
+"Lunes a Sábados, 07:30 a 15:30 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -58.169072,
+"lat": -20.230871,
+"loc": "approx",
+"osm": "osm:n1488961032",
+"osm_name": "Bahía Negra",
+"dist": "1704"
+},
+{
+"id": "paso-aeropuerto-mariscal-estigarribia",
+"name": "Aeropuerto Dr. Luis María Argaña - Mariscal Estigarribia (según requerimiento)",
+"dpto": "Boquerón",
+"city": "Mariscal Estigarribia",
+"tipo": "Aéreo",
+"hours": [
+"Según requerimiento"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -60.62039,
+"lat": -22.042452,
+"loc": "osm",
+"osm": "osm:w161854062",
+"osm_name": "Aeropuerto Internacional Doctor Luis María Argaña",
+"dist": "1602"
+},
+{
+"id": "paso-infante-rivarola",
+"name": "Mayor Infante Rivarola",
+"dpto": "Boquerón",
+"city": "Infante Rivarola",
+"tipo": "Terrestre",
+"limitrofe": "Cañada Oruro - Municipio de Villa Montes (Bolivia)",
+"addr": "Linea fronteriza internacional",
+"hours": [
+"24 Horas - 7 Días"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"loc": null
+},
+{
+"id": "paso-pozo-hondo",
+"name": "Fortín Pozo Hondo",
+"dpto": "Boquerón",
+"city": "Mariscal Estigarribia",
+"tipo": "Terrestre",
+"limitrofe": "Misión la Paz - Porv. de Salta (Argentina)",
+"addr": "Ruta Nacional Vicepresidente Sánchez",
+"hours": [
+"Lunes a Domingos, 07:00 a 20:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -62.516303,
+"lat": -22.370832,
+"loc": "approx",
+"osm": "osm:n2188721234",
+"osm_name": "Pozo Hondo",
+"dist": "1602"
+},
+{
+"id": "paso-nanawa",
+"name": "Nanawa",
+"dpto": "Presidente Hayes",
+"city": "Nanawa",
+"tipo": "Terrestre",
+"limitrofe": "Clorinda - Prov. de Formosa (Argentina)",
+"addr": "Clorinda, Formosa",
+"hours": [
+"Lunes a Domingos, 07:00 a 19:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -57.702963,
+"lat": -25.280326,
+"loc": "approx",
+"osm": "osm:n1765238659",
+"osm_name": "Nanawa",
+"dist": "1505"
+},
+{
+"id": "paso-puerto-jose-falcon",
+"name": "Puerto José Falcón",
+"dpto": "Presidente Hayes",
+"city": "José Falcón",
+"tipo": "Terrestre",
+"limitrofe": "Clorinda - Prov. de Formosa (Argentina)",
+"addr": "Paso puerto Falcón/Clorinda",
+"hours": [
+"24 Horas - 7 Días"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -57.722358,
+"lat": -25.263736,
+"loc": "osm",
+"osm": "osm:w164865396",
+"osm_name": "Aduana Puerto Falcón",
+"dist": "1506"
+},
+{
+"id": "paso-general-bruguez",
+"name": "Gral. Bruguez",
+"dpto": "Presidente Hayes",
+"city": "General Bruguez",
+"tipo": "Terrestre",
+"limitrofe": "Misión Tacaaglé - Prov. de Formosa (Argentina)",
+"hours": [
+"Lunes a Domingos, 07:00 a 19:00 horas"
+],
+"kind": "frontera",
+"src": [
+"dnm_puestos"
+],
+"lon": -58.823203,
+"lat": -24.750844,
+"loc": "approx",
+"osm": "osm:n1476524592",
+"osm_name": "Fortín General Bruguez",
+"dist": "1509"
+},
+{
+"id": "aero-aeropuerto-itaipu",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Aeropuerto Itaipú",
+"lon": -54.620719,
+"lat": -25.408305,
+"loc": "osm",
+"osm": "osm:n813741645",
+"dist": "1005",
+"tags": {
+"icao": "SGIB",
+"wikidata": "Q11824442"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-de-iturbe",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeropuerto de Iturbe",
+"lon": -56.493359,
+"lat": -26.062925,
+"loc": "osm",
+"osm": "osm:n1042055563",
+"dist": "0409",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-de-isla-pucu",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeropuerto de Isla Pucú",
+"lon": -56.901685,
+"lat": -25.298816,
+"loc": "osm",
+"osm": "osm:n1042055575",
+"dist": "0308",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-guarani-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto Guaraní Airport",
+"lon": -57.924198,
+"lat": -21.273199,
+"loc": "osm",
+"osm": "osm:n1042055597",
+"dist": "1701",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-estancia-cunatai-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Estancia Cunataí Airport",
+"lon": -57.968498,
+"lat": -21.555599,
+"loc": "osm",
+"osm": "osm:n1042055603",
+"dist": "1705",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-colonia-carmelo-peralta-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Colonia Carmelo Peralta Airport",
+"lon": -57.91322,
+"lat": -21.677266,
+"loc": "osm",
+"osm": "osm:n1042055610",
+"dist": "1705",
+"tags": {
+"wikidata": "Q15958340"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-la-esperanza-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto La Esperanza Airport",
+"lon": -58.016602,
+"lat": -22.0431,
+"loc": "osm",
+"osm": "osm:n1042055618",
+"dist": "1702",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-risso-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto Risso Airport",
+"lon": -57.815102,
+"lat": -22.370501,
+"loc": "osm",
+"osm": "osm:n1042055630",
+"dist": "0106",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-max-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto Max Airport",
+"lon": -57.7705,
+"lat": -22.631,
+"loc": "osm",
+"osm": "osm:n1042055636",
+"dist": "0114",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-abente-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto Abente Airport",
+"lon": -57.791401,
+"lat": -22.950399,
+"loc": "osm",
+"osm": "osm:n1042055638",
+"dist": "1503",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-boqueron-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto Boquerón Airport",
+"lon": -57.246016,
+"lat": -23.978875,
+"loc": "osm",
+"osm": "osm:n1042055643",
+"dist": "1504",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-michi-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto Michi Airport",
+"lon": -57.284216,
+"lat": -24.135142,
+"loc": "osm",
+"osm": "osm:n1042055650",
+"dist": "1504",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-estancia-lomas-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Estancia Lomas Airport",
+"lon": -57.1488,
+"lat": -24.617001,
+"loc": "osm",
+"osm": "osm:n1042055656",
+"dist": "0213",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-villa-rey-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Villa Rey Airport",
+"lon": -57.230598,
+"lat": -24.688101,
+"loc": "osm",
+"osm": "osm:n1042055662",
+"dist": "1504",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-santa-clara-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Santa Clara Airport",
+"lon": -57.664299,
+"lat": -25.6633,
+"loc": "osm",
+"osm": "osm:n1042055669",
+"dist": "1116",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-estancia-herradura-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Estancia Herradura Airport",
+"lon": -58.197102,
+"lat": -26.502199,
+"loc": "osm",
+"osm": "osm:n1042055677",
+"dist": "1214",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-san-cosme-y-damian-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "San Cosme y Damian Airport",
+"lon": -56.3111,
+"lat": -27.281799,
+"loc": "osm",
+"osm": "osm:n1042055686",
+"dist": "0719",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-coronel-bogado-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Coronel Bogado Airport",
+"lon": -56.256197,
+"lat": -27.140243,
+"loc": "osm",
+"osm": "osm:n1042055695",
+"dist": "0708",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-estancia-trementina-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Estancia Trementina Airport",
+"lon": -56.841931,
+"lat": -22.735231,
+"loc": "osm",
+"osm": "osm:n1042055703",
+"dist": "0111",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-estancia-coeyu-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Estancia Coeyu Airport",
+"lon": -57.735901,
+"lat": -23.9363,
+"loc": "osm",
+"osm": "osm:n1042055715",
+"dist": "1504",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-puerto-leda",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Aeropuerto Puerto Leda",
+"lon": -57.927101,
+"lat": -20.9046,
+"loc": "osm",
+"osm": "osm:n1042055737",
+"dist": "1701",
+"tags": {
+"iata": "PBT",
+"wikidata": "Q35291132"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-la-victoria-airport",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Puerto La Victoria Airport",
+"lon": -57.864101,
+"lat": -22.2952,
+"loc": "osm",
+"osm": "osm:n1042055743",
+"dist": "0106",
+"tags": {
+"iata": "PCJ",
+"wikidata": "Q25037283"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-estancia-pai-quara-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Estancia Pai Quara Airport",
+"lon": -55.950001,
+"lat": -23.219999,
+"loc": "osm",
+"osm": "osm:n1042066597",
+"dist": "1301",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-rosario-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Rosario Airport",
+"lon": -57.120732,
+"lat": -24.425992,
+"loc": "osm",
+"osm": "osm:n1042066713",
+"dist": "0213",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-santa-teresa-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Santa Teresa Airport",
+"lon": -56.633674,
+"lat": -22.618171,
+"loc": "osm",
+"osm": "osm:n1042066727",
+"dist": "1302",
+"tags": {
+"wikidata": "Q20454591"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-militar",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeropuerto Militar",
+"lon": -57.044181,
+"lat": -26.730463,
+"loc": "osm",
+"osm": "osm:n3660619341",
+"dist": "0801",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-sky-dive-tobati-aventura-aerea",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Sky Dive TOBATI AVENTURA AEREA",
+"lon": -57.060334,
+"lat": -25.252723,
+"loc": "osm",
+"osm": "osm:n6068625962",
+"dist": "0318",
+"tags": {
+"operator": "Sky Dive TOBATI"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-campinas-verdes",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Campiñas Verdes",
+"lon": -55.044522,
+"lat": -25.737462,
+"loc": "osm",
+"osm": "osm:n6068664289",
+"dist": "1013",
+"tags": {
+"operator": "MURANO Aviación"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-altona",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "ALTONA",
+"lon": -55.654424,
+"lat": -25.38116,
+"loc": "osm",
+"osm": "osm:n6068673305",
+"dist": "0512",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-juan-de-ayolas",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Aeropuerto Juan de Ayolas",
+"lon": -56.855942,
+"lat": -27.37325,
+"loc": "osm",
+"osm": "osm:w126475260",
+"dist": "0802",
+"tags": {
+"iata": "AYO",
+"icao": "SGAY",
+"wikidata": "Q555437"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-de-filadelfia",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Aeropuerto de Filadelfia",
+"lon": -60.054112,
+"lat": -22.357747,
+"loc": "osm",
+"osm": "osm:w161764186",
+"dist": "1604",
+"tags": {
+"iata": "FLM",
+"icao": "SGFI",
+"wikidata": "Q11824379"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-internacional-doctor-luis-maria-argana",
+"kind": "aeropuerto",
+"cls": "control",
+"name": "Aeropuerto Internacional Doctor Luis María Argaña",
+"lon": -60.62039,
+"lat": -22.042452,
+"loc": "osm",
+"osm": "osm:w161854062",
+"dist": "1602",
+"tags": {
+"iata": "ESG",
+"icao": "SGME",
+"wikidata": "Q1655907"
+},
+"src": [
+"osm"
+],
+"dnm": "paso-aeropuerto-mariscal-estigarribia"
+},
+{
+"id": "aero-aeroparque-teniente-coronel-carmelo-peralta",
+"kind": "aeropuerto",
+"cls": "control",
+"name": "Aeroparque Teniente Coronel Carmelo Peralta",
+"lon": -57.428772,
+"lat": -23.442064,
+"loc": "osm",
+"osm": "osm:w161892369",
+"dist": "0101",
+"tags": {
+"iata": "CIO",
+"icao": "SGCO",
+"wikidata": "Q11824777"
+},
+"src": [
+"osm"
+],
+"dnm": "paso-aeropuerto-concepcion"
+},
+{
+"id": "aero-aeropuerto-hugo-stroessner-nueva-londres",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeropuerto Hugo Stroessner Nueva Londres",
+"lon": -56.554176,
+"lat": -25.407695,
+"loc": "osm",
+"osm": "osm:w163122083",
+"dist": "0508",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-nueva-australia",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeropuerto Nueva Australia",
+"lon": -56.570614,
+"lat": -25.422344,
+"loc": "osm",
+"osm": "osm:w163122681",
+"dist": "0508",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-de-coronel-oviedo",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Aeropuerto de Coronel Oviedo",
+"lon": -56.407676,
+"lat": -25.516686,
+"loc": "osm",
+"osm": "osm:w163424971",
+"dist": "0501",
+"tags": {
+"icao": "SGOV"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-internacional-dr-augusto-roberto-fuster",
+"kind": "aeropuerto",
+"cls": "control",
+"name": "Aeropuerto Internacional Dr. Augusto Roberto Fuster",
+"lon": -55.832078,
+"lat": -22.642163,
+"loc": "osm",
+"osm": "osm:w168157706",
+"dist": "1301",
+"tags": {
+"iata": "PJC",
+"icao": "SGPJ",
+"wikidata": "Q1657937"
+},
+"src": [
+"osm"
+],
+"dnm": "paso-aeropuerto-pedro-juan-caballero"
+},
+{
+"id": "aero-dr-juan-plate-airport",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Dr Juan Plate Airport",
+"lon": -57.94365,
+"lat": -22.158418,
+"loc": "osm",
+"osm": "osm:w168397546",
+"dist": "0106",
+"tags": {
+"iata": "VMI",
+"icao": "SGVM",
+"wikidata": "Q25037282"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-calera-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto Calera Airport",
+"lon": -57.82314,
+"lat": -22.545192,
+"loc": "osm",
+"osm": "osm:w169357382",
+"dist": "0114",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aerodromo-de-salto-del-guaira",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Aeródromo de Salto del Guairá",
+"lon": -54.352357,
+"lat": -24.032454,
+"loc": "osm",
+"osm": "osm:w181454175",
+"dist": "1401",
+"tags": {
+"icao": "SGGR",
+"wikidata": "Q25037276"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-carlos-miguel-gimenez",
+"kind": "aeropuerto",
+"cls": "control",
+"name": "Aeropuerto Carlos Miguel Giménez",
+"lon": -58.317934,
+"lat": -26.879737,
+"loc": "osm",
+"osm": "osm:w230767216",
+"dist": "1201",
+"tags": {
+"iata": "PIL",
+"icao": "SGPI",
+"operator": "DINAC",
+"wikidata": "Q3536562"
+},
+"src": [
+"osm"
+],
+"dnm": "paso-aeropuerto-pilar"
+},
+{
+"id": "aero-aeropuerto-de-puerto-forciere",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeropuerto de Puerto Forciere",
+"lon": -57.832682,
+"lat": -22.443345,
+"loc": "osm",
+"osm": "osm:w230767219",
+"dist": "0114",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-de-caazapa",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Aeropuerto de Caazapá",
+"lon": -56.358533,
+"lat": -26.169872,
+"loc": "osm",
+"osm": "osm:w258309908",
+"dist": "0601",
+"tags": {
+"icao": "SGCZ"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-de-villarrica",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeropuerto de Villarrica",
+"lon": -56.44511,
+"lat": -25.741222,
+"loc": "osm",
+"osm": "osm:w260087554",
+"dist": "0401",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-pinasco",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Puerto Pinasco",
+"lon": -57.841695,
+"lat": -22.63981,
+"loc": "osm",
+"osm": "osm:w269292110",
+"dist": "1503",
+"tags": {
+"icao": "SGPO"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-itapucu-mi",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto Itapucu-mí",
+"lon": -57.910166,
+"lat": -22.678586,
+"loc": "osm",
+"osm": "osm:w269316558",
+"dist": "0114",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-fuerte-olimpo-airport",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Fuerte Olimpo Airport",
+"lon": -57.883293,
+"lat": -21.046636,
+"loc": "osm",
+"osm": "osm:w549581604",
+"dist": "1701",
+"tags": {
+"iata": "OLK",
+"icao": "SGOL",
+"wikidata": "Q11824386"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-teniente-amin-ayub-gonzalez",
+"kind": "aeropuerto",
+"cls": "intl",
+"name": "Aeropuerto Teniente Amín Ayub González",
+"lon": -55.835077,
+"lat": -27.224273,
+"loc": "osm",
+"osm": "osm:w555445683",
+"dist": "0701",
+"tags": {
+"iata": "ENO",
+"icao": "SGEN",
+"operator": "DINAC",
+"wikidata": "Q5659088"
+},
+"src": [
+"osm"
+],
+"dnm": "paso-aeropuerto-encarnacion"
+},
+{
+"id": "aero-aeropuerto-de-loma-plata",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Aeropuerto de Loma Plata",
+"lon": -59.838998,
+"lat": -22.356694,
+"loc": "osm",
+"osm": "osm:w574956023",
+"dist": "1605",
+"tags": {
+"icao": "SGLP"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-gnadenheim-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Gnadenheim Airport",
+"lon": -59.770642,
+"lat": -22.371609,
+"loc": "osm",
+"osm": "osm:w574956024",
+"dist": "1605",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-la-victoria-airport",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "La Victoria Airport",
+"lon": -57.931186,
+"lat": -22.29247,
+"loc": "osm",
+"osm": "osm:w574956025",
+"dist": "1702",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-puerto-abente-airport-2",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Puerto Abente Airport",
+"lon": -57.873634,
+"lat": -22.836242,
+"loc": "osm",
+"osm": "osm:w574956026",
+"dist": "1503",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-bahia-negra-airport",
+"kind": "aeropuerto",
+"cls": "codigo",
+"name": "Bahía Negra Airport",
+"lon": -58.170192,
+"lat": -20.229792,
+"loc": "osm",
+"osm": "osm:w575361774",
+"dist": "1704",
+"tags": {
+"iata": "BFA",
+"icao": "SGBN",
+"wikidata": "Q15941380"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeroclub-colonias-unidas",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeroclub Colonias Unidas",
+"lon": -55.585279,
+"lat": -27.011418,
+"loc": "osm",
+"osm": "osm:w628573653",
+"dist": "0702",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aerodromo-de-san-juan-nepomuceno",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeródromo de San Juan Nepomuceno",
+"lon": -55.93712,
+"lat": -26.100618,
+"loc": "osm",
+"osm": "osm:w638857716",
+"dist": "0607",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aerodromo-puerto-leda",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aerodromo Puerto Leda",
+"lon": -57.925425,
+"lat": -20.912959,
+"loc": "osm",
+"osm": "osm:w762978374",
+"dist": "1701",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aerodomo-puerto-lidia",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aerodomo Puerto Lidia",
+"lon": -57.893339,
+"lat": -20.962414,
+"loc": "osm",
+"osm": "osm:w762983552",
+"dist": "1701",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aerodromo-estancia-loma-jhovy",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aerodromo estancia Loma Jhovy",
+"lon": -58.500354,
+"lat": -21.031113,
+"loc": "osm",
+"osm": "osm:w762983553",
+"dist": "1701",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aerodromo-de-cerrito",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeródromo de Cerrito",
+"lon": -57.644904,
+"lat": -27.33234,
+"loc": "osm",
+"osm": "osm:w814698603",
+"dist": "1203",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aerodromo-arrayan",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeródromo Arrayán",
+"lon": -57.403367,
+"lat": -25.261685,
+"loc": "osm",
+"osm": "osm:w822930365",
+"dist": "1101",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-lt-vial-cantera-ciudad-de-estancia-abelenda",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "LT VIAL -  Cantera. Ciudad de Estancia Abelenda",
+"lon": -57.049662,
+"lat": -25.668301,
+"loc": "osm",
+"osm": "osm:w1215189644",
+"dist": "0906",
+"tags": {
+"addr:city": "ESTANCIA ABELENDA"
+},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aerodromo-de-general-jose-eduvigis-diaz",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeródromo de General José Eduvigis Díaz",
+"lon": -60.577365,
+"lat": -23.57352,
+"loc": "osm",
+"osm": "osm:w1289776027",
+"dist": "1606",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aerodromo-de-teniente-esteban-martinez",
+"kind": "aeropuerto",
+"cls": "otros",
+"name": "Aeródromo de Teniente Esteban Martínez",
+"lon": -59.811358,
+"lat": -24.085445,
+"loc": "osm",
+"osm": "osm:w1289776261",
+"dist": "1508",
+"tags": {},
+"src": [
+"osm"
+]
+},
+{
+"id": "aero-aeropuerto-internacional-silvio-pettirossi",
+"kind": "aeropuerto",
+"cls": "intl",
+"name": "Aeropuerto Internacional Silvio Pettirossi",
+"lon": -57.516561,
+"lat": -25.235435,
+"loc": "osm",
+"osm": "osm:r10990723",
+"dist": "1109",
+"tags": {
+"iata": "ASU",
+"icao": "SGAS",
+"operator": "Dirección Nacional de Aeronáutica Civil",
+"addr:street": "Avenida Silvio Pettirossi",
+"addr:city": "Luque",
+"wikidata": "Q903521"
+},
+"src": [
+"osm"
+],
+"dnm": "paso-aeropuerto-silvio-pettirossi"
+},
+{
+"id": "aero-aeropuerto-internacional-guarani",
+"kind": "aeropuerto",
+"cls": "intl",
+"name": "Aeropuerto Internacional Guaraní",
+"lon": -54.842724,
+"lat": -25.455608,
+"loc": "osm",
+"osm": "osm:r11076255",
+"dist": "1011",
+"tags": {
+"iata": "AGT",
+"icao": "SGES",
+"wikidata": "Q2673205"
+},
+"src": [
+"osm"
+],
+"dnm": "paso-aeropuerto-guarani"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus",
+"lon": -57.146345,
+"lat": -25.393667,
+"loc": "osm",
+"osm": "osm:n1306235252",
+"dist": "0301",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Coronel Oviedo",
+"lon": -56.448881,
+"lat": -25.466711,
+"loc": "osm",
+"osm": "osm:n1850421500",
+"dist": "0501",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-coronel-oviedo"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus de Salto Del Guaira",
+"lon": -54.30436,
+"lat": -24.067564,
+"loc": "osm",
+"osm": "osm:n2527468279",
+"dist": "1401",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-de-salto-del-guaira"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus Santa Rita",
+"lon": -55.091329,
+"lat": -25.799221,
+"loc": "osm",
+"osm": "osm:w971396695",
+"dist": "1013",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-santa-rita"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus Puerto Elsa",
+"lon": -57.709864,
+"lat": -25.284737,
+"loc": "osm",
+"osm": "osm:n3843888291",
+"dist": "1505",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-puerto-elsa"
+},
+{
+"kind": "terminal",
+"name": "Terminal Ybycui",
+"lon": -57.015319,
+"lat": -26.021407,
+"loc": "osm",
+"osm": "osm:n4057294888",
+"dist": "0916",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-ybycui"
+},
+{
+"kind": "terminal",
+"name": "Terminal de omnibus",
+"lon": -56.439794,
+"lat": -24.665623,
+"loc": "osm",
+"osm": "osm:n5296131324",
+"dist": "0208",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-2"
+},
+{
+"kind": "terminal",
+"name": "Terminal de omnibus",
+"lon": -56.519577,
+"lat": -23.828626,
+"loc": "osm",
+"osm": "osm:n5296132853",
+"dist": "0218",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-3"
+},
+{
+"kind": "terminal",
+"name": "Terminal de omnibus",
+"lon": -56.539903,
+"lat": -22.96853,
+"loc": "osm",
+"osm": "osm:n5296137013",
+"dist": "0107",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-4"
+},
+{
+"kind": "terminal",
+"name": "Terminal de  omnibus",
+"lon": -57.235832,
+"lat": -25.974833,
+"loc": "osm",
+"osm": "osm:n5310407213",
+"dist": "0910",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-5"
+},
+{
+"kind": "terminal",
+"name": "Terminal",
+"lon": -57.326688,
+"lat": -23.275483,
+"loc": "osm",
+"osm": "osm:n7052321081",
+"dist": "0104",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Ómnibus de La Colmena",
+"lon": -56.840538,
+"lat": -25.888753,
+"loc": "osm",
+"osm": "osm:n7056703787",
+"dist": "0907",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-de-la-colmena"
+},
+{
+"kind": "terminal",
+"name": "TERMINAL DE OMNIBUS",
+"lon": -55.691167,
+"lat": -24.471458,
+"loc": "osm",
+"osm": "osm:n7965269037",
+"dist": "1403",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-6"
+},
+{
+"kind": "terminal",
+"name": "Terminal Puerto Elsa",
+"lon": -57.624147,
+"lat": -25.307902,
+"loc": "osm",
+"osm": "osm:n10223857301",
+"dist": "0000",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-puerto-elsa"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus Caagazu",
+"lon": -56.015765,
+"lat": -25.459883,
+"loc": "osm",
+"osm": "osm:n10304792214",
+"dist": "0502",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-caagazu"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus Ciudad del Este",
+"lon": -54.614857,
+"lat": -25.526934,
+"loc": "osm",
+"osm": "osm:w786042528",
+"dist": "1001",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-ciudad-del-este"
+},
+{
+"kind": "terminal",
+"name": "Estación de Buses de Asunción (EBAS)",
+"lon": -57.59606,
+"lat": -25.325984,
+"loc": "osm",
+"osm": "osm:w29341718",
+"dist": "0000",
+"tags": {
+"website": "https://toa.asuncion.gov.py/",
+"addr:street": "Avenida Doctor Fernando de la Mora",
+"addr:city": "TERMINAL"
+},
+"src": [
+"osm"
+],
+"id": "terminal-estacion-de-buses-de-asuncion-ebas"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Ómnibus de Horqueta",
+"lon": -57.04625,
+"lat": -23.341615,
+"loc": "osm",
+"osm": "osm:w162059752",
+"dist": "0103",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-de-horqueta"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Ómnibus Pedro Juan Caballero",
+"lon": -55.746677,
+"lat": -22.55406,
+"loc": "osm",
+"osm": "osm:w260903992",
+"dist": "1301",
+"tags": {
+"addr:city": "Pedro Juan Caballero"
+},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-pedro-juan-caballero"
+},
+{
+"kind": "terminal",
+"name": "TERMINAL DE OMNIBUS",
+"lon": -60.594022,
+"lat": -22.029623,
+"loc": "osm",
+"osm": "osm:w271476364",
+"dist": "1602",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-7"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Ómnibus de Encarnación",
+"lon": -55.86486,
+"lat": -27.340046,
+"loc": "osm",
+"osm": "osm:w286069713",
+"dist": "0701",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-de-encarnacion"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus de Villarrica",
+"lon": -56.445354,
+"lat": -25.779781,
+"loc": "osm",
+"osm": "osm:w307009844",
+"dist": "0401",
+"tags": {
+"addr:street": "Natalicio Talavera",
+"addr:city": "Villarrica"
+},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-de-villarrica"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Ómnibus de Pilar",
+"lon": -58.296173,
+"lat": -26.862391,
+"loc": "osm",
+"osm": "osm:w435945292",
+"dist": "1201",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-de-pilar"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Ómnibus Obligado",
+"lon": -55.631042,
+"lat": -27.060008,
+"loc": "osm",
+"osm": "osm:w444205124",
+"dist": "0717",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-obligado"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Ómnibus - Hernandarias",
+"lon": -54.629753,
+"lat": -25.405013,
+"loc": "osm",
+"osm": "osm:w462649692",
+"dist": "1005",
+"tags": {
+"addr:street": "Super Carretera",
+"addr:city": "Hernandarias"
+},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-hernandarias"
+},
+{
+"kind": "terminal",
+"name": "Terminal La Chaqueña",
+"lon": -57.648642,
+"lat": -25.277811,
+"loc": "osm",
+"osm": "osm:w627939827",
+"dist": "0000",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-la-chaquena"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus de San Juan Nepomuceno",
+"lon": -55.940969,
+"lat": -26.108086,
+"loc": "osm",
+"osm": "osm:w668942060",
+"dist": "0607",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-de-san-juan-nepomuceno"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus de Yuty",
+"lon": -56.249287,
+"lat": -26.613313,
+"loc": "osm",
+"osm": "osm:w717973011",
+"dist": "0610",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-de-yuty"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus",
+"lon": -57.047915,
+"lat": -25.466353,
+"loc": "osm",
+"osm": "osm:w723377970",
+"dist": "0314",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-8"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Obnibus de Dr. Juan Eulogio Estigarribia",
+"lon": -55.721313,
+"lat": -25.377119,
+"loc": "osm",
+"osm": "osm:w876112198",
+"dist": "0512",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-obnibus-de-dr-juan-eulogio-estigarribia"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Omnibus del Paraguarí",
+"lon": -57.150845,
+"lat": -25.620006,
+"loc": "osm",
+"osm": "osm:w995566162",
+"dist": "0901",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-del-paraguari"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Ómnibus de Coronel Oviedo",
+"lon": -56.441589,
+"lat": -25.446253,
+"loc": "osm",
+"osm": "osm:w1123033609",
+"dist": "0501",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-de-coronel-oviedo"
+},
+{
+"kind": "terminal",
+"name": "Terminal de San Pedro",
+"lon": -57.080154,
+"lat": -24.095053,
+"loc": "osm",
+"osm": "osm:w1382438807",
+"dist": "0201",
+"tags": {
+"operator": "Municipalidad de San Pedro"
+},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-san-pedro"
+},
+{
+"kind": "terminal",
+"name": "Terminal de omnibus",
+"lon": -56.514329,
+"lat": -22.128844,
+"loc": "osm",
+"osm": "osm:w1415964968",
+"dist": "1302",
+"tags": {
+"addr:street": "Coronel Martínez",
+"addr:city": "Bella Vista Norte"
+},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-omnibus-9"
+},
+{
+"kind": "terminal",
+"name": "Terminal de Arroyos y Esteros",
+"lon": -57.098289,
+"lat": -25.055985,
+"loc": "osm",
+"osm": "osm:w1534658496",
+"dist": "0303",
+"tags": {},
+"src": [
+"osm"
+],
+"id": "terminal-terminal-de-arroyos-y-esteros"
+},
+{
+"kind": "balsa",
+"name": "Puerto Pilcomayo (Clorinda, Arg) - Puerto Itá Enramada (Lambaré, Py)",
+"lon": -57.647032,
+"lat": -25.361335,
+"loc": "osm",
+"osm": "osm:w161491055",
+"dist": "0000",
+"intl": true,
+"tags": {
+"operator": "Copanatra S.R.L."
+},
+"src": [
+"osm"
+],
+"dnm": "paso-ita-enramada",
+"id": "balsa-puerto-pilcomayo-clorinda-arg-puerto-ita-enramada-lambare-py"
+},
+{
+"kind": "balsa",
+"name": "Puerto Casado (Ex Puerto La Victoria) - Tres Cerros (Vallemí)",
+"lon": -57.945159,
+"lat": -22.282048,
+"loc": "osm",
+"osm": "osm:w500693344",
+"dist": "1702",
+"intl": null,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-puerto-casado-ex-puerto-la-victoria-tres-cerros-vallemi"
+},
+{
+"kind": "balsa",
+"name": "Carmelo Peralta (Py) - Porto Murtinho (Br)",
+"lon": -57.897549,
+"lat": -21.691312,
+"loc": "osm",
+"osm": "osm:w1156586415",
+"dist": "1705",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"dnm": "paso-carmelo-peralta",
+"id": "balsa-carmelo-peralta-py-porto-murtinho-br"
+},
+{
+"kind": "balsa",
+"name": "Corpus Christi (Arg) - Bella Vista (Py)",
+"lon": -55.51785,
+"lat": -27.100907,
+"loc": "osm",
+"osm": "osm:w159824643",
+"dist": "0702",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"dnm": "paso-bella-vista-sur",
+"id": "balsa-corpus-christi-arg-bella-vista-py"
+},
+{
+"kind": "balsa",
+"name": "Pte. Franco (Py) - Puerto Iguazú (Arg)",
+"lon": -54.596038,
+"lat": -25.591842,
+"loc": "osm",
+"osm": "osm:w30987498",
+"dist": "1002",
+"intl": true,
+"tags": {
+"operator": "Argentina: Balsa Iguazú S.R.L."
+},
+"src": [
+"osm"
+],
+"dnm": "paso-puerto-presidente-franco",
+"id": "balsa-pte-franco-py-puerto-iguazu-arg"
+},
+{
+"kind": "balsa",
+"name": "Puerto Indio (Py) - Santa Helena (Br)",
+"lon": -54.447969,
+"lat": -24.895985,
+"loc": "osm",
+"osm": "osm:w459831812",
+"dist": "1017",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"dnm": "paso-puerto-indio-santa-helena",
+"id": "balsa-puerto-indio-py-santa-helena-br"
+},
+{
+"kind": "balsa",
+"name": "Salto del Guairá (Py) - Guaira (Brg)",
+"lon": -54.297359,
+"lat": -24.064898,
+"loc": "osm",
+"osm": "osm:w179714673",
+"dist": "1401",
+"intl": true,
+"tags": {
+"operator": "Copanatra"
+},
+"src": [
+"osm"
+],
+"dnm": "paso-salto-del-guaira",
+"id": "balsa-salto-del-guaira-py-guaira-brg"
+},
+{
+"kind": "balsa",
+"name": "Mayor Otaño (Py) - Eldorado (Arg)",
+"lon": -54.6989,
+"lat": -26.403643,
+"loc": "osm",
+"osm": "osm:w581535143",
+"dist": "0718",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"dnm": "paso-mayor-otano",
+"id": "balsa-mayor-otano-py-eldorado-arg"
+},
+{
+"kind": "balsa",
+"name": "Puerto Cano (Arg) - Pilar (Py)",
+"lon": -58.319776,
+"lat": -26.867801,
+"loc": "osm",
+"osm": "osm:w1194009181",
+"dist": "1201",
+"intl": true,
+"tags": {
+"operator": "Rio Paraguay Servicio S.A. (Balsa Rafaela)"
+},
+"src": [
+"osm"
+],
+"dnm": "paso-pilar",
+"id": "balsa-puerto-cano-arg-pilar-py"
+},
+{
+"kind": "balsa",
+"name": "Porto Mendes (Br) - Puerto Adela (Py)",
+"lon": -54.36544,
+"lat": -24.489751,
+"loc": "osm",
+"osm": "osm:w207344911",
+"dist": "1415",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-porto-mendes-br-puerto-adela-py"
+},
+{
+"kind": "balsa",
+"name": "Lancha San Ignacio - La Alborada",
+"lon": -55.600702,
+"lat": -27.223802,
+"loc": "osm",
+"osm": "osm:w374424008",
+"dist": "0706",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-lancha-san-ignacio-la-alborada"
+},
+{
+"kind": "balsa",
+"name": "San Isidro Norte - Tembiaporá",
+"lon": -55.381192,
+"lat": -25.373968,
+"loc": "osm",
+"osm": "osm:w264426610",
+"dist": "1007",
+"intl": null,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-san-isidro-norte-tembiapora"
+},
+{
+"kind": "balsa",
+"name": "Formosa (ARG) - Alberdi (PY)",
+"lon": -58.13796,
+"lat": -26.182629,
+"loc": "osm",
+"osm": "osm:w258950670",
+"dist": "1202",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"dnm": "paso-alberdi",
+"id": "balsa-formosa-arg-alberdi-py"
+},
+{
+"kind": "balsa",
+"name": "Puerto Triunfo a Puerto Rico",
+"lon": -55.027141,
+"lat": -26.787884,
+"loc": "osm",
+"osm": "osm:w263320381",
+"dist": "0710",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"dnm": "paso-puerto-triunfo",
+"id": "balsa-puerto-triunfo-a-puerto-rico"
+},
+{
+"kind": "balsa",
+"name": "Balsa Sobre El Rio Acaray",
+"lon": -54.968635,
+"lat": -25.249089,
+"loc": "osm",
+"osm": "osm:w1503348367",
+"dist": "0516",
+"intl": null,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-balsa-sobre-el-rio-acaray"
+},
+{
+"kind": "balsa",
+"name": "Oasis - Capitán Meza",
+"lon": -55.237662,
+"lat": -26.939441,
+"loc": "osm",
+"osm": "osm:w476661746",
+"dist": "0704",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"dnm": "paso-capitan-meza",
+"id": "balsa-oasis-capitan-meza"
+},
+{
+"kind": "balsa",
+"name": "Balsa Yguazú",
+"lon": -54.916711,
+"lat": -25.336177,
+"loc": "osm",
+"osm": "osm:w557066563",
+"dist": "1005",
+"intl": null,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-balsa-yguazu"
+},
+{
+"kind": "balsa",
+"name": "San Miguel",
+"lon": -54.846591,
+"lat": -25.58703,
+"loc": "osm",
+"osm": "osm:w1327067708",
+"dist": "1011",
+"intl": null,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-san-miguel"
+},
+{
+"kind": "balsa",
+"name": "A Valemi, Fuerte Olimpo y Bahia Negra",
+"lon": -57.454699,
+"lat": -23.407827,
+"loc": "osm",
+"osm": "osm:n1470644951",
+"dist": "0101",
+"intl": null,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-a-valemi-fuerte-olimpo-y-bahia-negra"
+},
+{
+"kind": "balsa",
+"name": "Itaipyte",
+"lon": -54.609568,
+"lat": -25.960082,
+"loc": "osm",
+"osm": "osm:n2672706187",
+"dist": "1003",
+"intl": null,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-itaipyte"
+},
+{
+"kind": "balsa",
+"name": "7 de Agosto",
+"lon": -54.733548,
+"lat": -26.470661,
+"loc": "osm",
+"osm": "osm:n2675446672",
+"dist": "0709",
+"intl": true,
+"tags": {},
+"src": [
+"osm"
+],
+"dnm": "paso-carlos-antonio-lopez",
+"id": "balsa-7-de-agosto"
+},
+{
+"kind": "balsa",
+"name": "Puerto Itapucu-mí",
+"lon": -57.908885,
+"lat": -22.662484,
+"loc": "osm",
+"osm": "osm:n2745592655",
+"dist": "0114",
+"intl": null,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-puerto-itapucu-mi"
+},
+{
+"kind": "balsa",
+"name": "Balsa Troncal 3 - Santa Helena",
+"lon": -54.508023,
+"lat": -24.866258,
+"loc": "osm",
+"osm": "osm:n8998856010",
+"dist": "1018",
+"intl": null,
+"tags": {},
+"src": [
+"osm"
+],
+"id": "balsa-balsa-troncal-3-santa-helena"
+},
+{
+"kind": "tren",
+"name": "Encarnación",
+"lon": -55.848418,
+"lat": -27.360727,
+"loc": "osm",
+"osm": "osm:n9106387765",
+"dist": "0701",
+"dnm": "paso-tren-encarnacion-posadas",
+"tags": {
+"wikidata": "Q18605908"
+},
+"src": [
+"osm"
+],
+"id": "tren-encarnacion"
+}
+]
+}

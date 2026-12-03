@@ -1,4 +1,4 @@
-# Карта Парагвая — map.grundparaguay.com
+# Карта Парагвая — map.grandparaguay.com
 
 Справочник территорий, улиц и объектов Парагвая с интерактивной картой. RU + ES.
 План работ — `design/promt-vnedrenie-karta-paragvaya.md`, решения и отчёты этапов —
@@ -77,3 +77,16 @@ OSM (ODbL) хранится отдельным слоем; дедупликац�
   `python3 pipeline/build_tiles.py tiles` — слой `buildings_ob` отдельно от OSM.
 - Открытые данные, производные от OSM (ODbL): `python3 tools/export_opendata.py` → `site/datos-abiertos/`;
   ссылка — на странице «О данных».
+
+## Раздел «Транспорт» (21.10.2026)
+
+- Свежая выгрузка OSM: `data/raw/osm/<дата>/` (manifest.json). Разбор без osmium-tool и geopandas — нужны только
+  `pip install osmium pyshp shapely`, работает на Windows.
+- `python pipeline/extract_transport.py` → `data/build/transport/osm_transport.json` (аэродромы, пограничный контроль,
+  переправы, автовокзалы, ЖД-станции, линии паромов, населённые пункты).
+- `python pipeline/prepare_site_transporte.py` → `site/build-scripts/data/transporte.json`: все 45 постов DNM из
+  `data/curation/transporte.json` (вручную, дословно со страницы DNM; точки — таблица `points`), классы аэропортов,
+  отбор автовокзалов и переправ, привязка к дистриктам INE. Правила — в docstring скрипта.
+- Страницы — `site/build-scripts/pages_transporte.py` (`/ru/transport/`, `/es/transporte/`), блок «Транспорт» на
+  страницах дистриктов и департаментов. Слой карты и поиск — `site/search/transporte.geojson` (пишется при сборке),
+  слои `tr` / `tr-top` в `map-core.js`, группа «Транспорт» в поиске `karta.js`. Тайлы пересобирать не нужно.

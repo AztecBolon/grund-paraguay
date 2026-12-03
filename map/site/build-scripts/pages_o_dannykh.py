@@ -55,6 +55,7 @@ T = {
         ("Google Open Buildings v3 (слой INE «OPEN_BUILDINGS_PY_1»)", "Контуры зданий в Энкарнасьоне и Большом Асунсьоне, где их нет в OSM: 522 797 контуров с уверенностью модели ≥ 0,70, не пересекающихся со зданиями OSM", "CC BY 4.0 (Google); public_domain в метаданных INE", "13.10.2026 (слой INE: 05.01.2024 / 12.03.2026)"),
         ("Valhalla (ПО с открытым кодом) на данных OpenStreetMap", "Маршруты на машине и пешком на карте", "MIT (ПО), ODbL 1.0 (данные)", "граф маршрутов собран 05.10.2026 из выгрузки OSM"),
         ("Сайты госучреждений, муниципалитетов, посольств и банков (DNM, МИД Парагвая, муниципалитеты Энкарнасьона и Асунсьона, МИД России, Auswärtiges Amt и др.)", "Раздел «Иммигрантам»: адреса, часы, телефоны, расписание автовокзала Энкарнасьона — у каждой записи своя ссылка и дата", "Декрет 4064/2015 (госданные Парагвая); прочие — факты со ссылкой на источник", "12.10.2026 (даты страниц — у каждой записи)"),
+        ("Раздел «Транспорт»: DNM — «Puestos de Control Migratorio» и OpenStreetMap", "Все 45 пунктов пограничного контроля (часы, адреса, статус — как на сайте DNM); аэропорты и аэродромы, автовокзалы, паромные переправы и ЖД-станция — по OSM", "Декрет 4064/2015 (DNM); ODbL 1.0 (OSM)", "21.10.2026 (страница DNM обновлена 16.10.2026; данные OSM на 20.10.2026)"),
     ],
     h_not="Что мы не используем",
     not_used=[
@@ -119,6 +120,7 @@ T = {
         ("Google Open Buildings v3 (capa del INE «OPEN_BUILDINGS_PY_1»)", "Contornos de edificios en Encarnación y Gran Asunción donde faltan en OSM: 522 797 contornos con confianza del modelo ≥ 0,70 que no se superponen a edificios de OSM", "CC BY 4.0 (Google); public_domain en los metadatos del INE", "13/10/2026 (capa del INE: 05/01/2024 / 12/03/2026)"),
         ("Valhalla (software libre) con datos de OpenStreetMap", "Rutas en auto y a pie en el mapa", "MIT (software), ODbL 1.0 (datos)", "red de rutas generada el 05/10/2026 desde la descarga de OSM"),
         ("Sitios de instituciones públicas, municipalidades, embajadas y bancos (DNM, MRE, Municipalidades de Encarnación y Asunción, cancillerías de Rusia y Alemania, etc.)", "Sección «Para inmigrantes»: direcciones, horarios, teléfonos y horarios de la terminal de Encarnación, con enlace y fecha en cada registro", "Decreto 4064/2015 (datos públicos del Paraguay); el resto, hechos citados con su fuente", "12/10/2026 (fecha de cada página en su registro)"),
+        ("Sección «Transporte»: DNM — «Puestos de Control Migratorio» y OpenStreetMap", "Los 45 puestos de control migratorio (horarios, direcciones y estado, tal como en el sitio de la DNM); aeropuertos y aeródromos, terminales, balsas y estación de tren, según OSM", "Decreto 4064/2015 (DNM); ODbL 1.0 (OSM)", "21/10/2026 (página de la DNM actualizada el 16/10/2026; datos de OSM al 20/10/2026)"),
     ],
     h_not="Qué no usamos",
     not_used=[

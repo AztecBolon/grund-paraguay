@@ -71,7 +71,7 @@ ARCHIVOS
 - numeros-casa.geojson: números de casa de OSM dentro de las 16 ciudades.
 - metodo/: scripts con los que se generaron estos datos y las teselas del mapa (método de alteración, ODbL 4.6 b).
 
-Sitio: https://map.grundparaguay.com — no es un sitio oficial.
+Sitio: https://map.grandparaguay.com — no es un sitio oficial.
 """
     readme_ru = f"""Paraguay Map — данные, производные от OpenStreetMap
 Собрано {stamp}. Данные OpenStreetMap на {OSM_DATE} (выгрузка Geofabrik).

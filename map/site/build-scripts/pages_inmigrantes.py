@@ -12,7 +12,7 @@ data/curation/horarios-terminal-encarnacion.csv (расписание с сай�
   /ru/immigrantam/avtobusy/raspisanie-enkarnasion/  расписание автовокзала Энкарнасьона
 Правила: адреса, часы и телефоны — как в источнике (по-испански), с датой источника; точка на карте —
 из OSM или приблизительно по перекрёстку из адреса (так и подписано); тексты услуг Grund не дублируются —
-только ссылки на страницы grundparaguay.com.
+только ссылки на страницы grandparaguay.com.
 """
 import csv, json, os, html
 from urllib.parse import quote
@@ -37,7 +37,7 @@ GROUP_ORDER = list(GROUPS)
 SCHED_SLUG = {"ru": "raspisanie-enkarnasion/", "es": "horarios-encarnacion/"}
 
 # Ссылки на сайт Grund Paraguay: только адрес страницы и короткая подпись, без пересказа услуг.
-GRUND = "https://grundparaguay.com"
+GRUND = "https://grandparaguay.com"
 GRUND_PAGES = {  # page_id Grund: {язык: slug}; без ES-версии — ссылка не ставится на ES-странице
     "uslugi": {"ru": "uslugi.html", "es": "servicios.html"},
     "usluga-residencia": {"ru": "rezidentura.html"},
@@ -129,6 +129,8 @@ T = {
     sched_cols=("Время", "Перевозчик", "Направление", "Телефон"), sched_link="Расписание отправлений ({n}) →",
     dest_h="Куда можно уехать", by_dest="{n} {w}",
     empty_group="Пока нет записей, подтверждённых источником.",
+    tr_link={"fronteras": "Все пункты пограничного контроля по списку DNM, аэропорты и паромные переправы — в разделе «Транспорт» →",
+             "transporte": "Все автовокзалы страны, паромы и поезд — в разделе «Транспорт» →"},
 ),
 "es": dict(
     country="Paraguay", hub="Para inmigrantes",
@@ -181,6 +183,8 @@ T = {
     sched_cols=("Hora", "Empresa", "Destino", "Teléfono"), sched_link="Horarios de salida ({n}) →",
     dest_h="Destinos", by_dest="{n} {w}",
     empty_group="Todavía no hay registros confirmados por una fuente.",
+    tr_link={"fronteras": "Todos los puestos de control migratorio de la DNM, aeropuertos y balsas, en la sección «Transporte» →",
+             "transporte": "Todas las terminales del país, balsas y tren, en la sección «Transporte» →"},
 ),
 }
 CITY_RU = {"asuncion": "Асунсьон", "encarnacion": "Энкарнасьон"}
@@ -362,6 +366,9 @@ def build(recs, maps):
                         nm = dist.get("name_ru") if lang == "ru" and dist.get("name_ru") else dist["name"]
                         lis.append(f'<li><a href="{rel(ps, slug(f"c:{c}:r:bancos", lang))}">{E(nm)}</a></li>')
                 main_b = f'<section class="card"><h2>{t["banks_cities"]}</h2><ul class="cols">{"".join(lis)}</ul></section>'
+            if g in t["tr_link"]:
+                tk = "frontera" if g == "fronteras" else "terminal"
+                main += f'<section class="card"><p><a href="{rel(ps, slug(f"tr:{tk}", lang))}">{t["tr_link"][g]}</a></p></section>'
             cards = "".join(item_card(x, P, lang, ps, recs_city) for x in gi)
             if not gi and g not in ("escribanias",):
                 cards = f'<section class="card"><p class="muted">{t["empty_group"]}</p></section>'

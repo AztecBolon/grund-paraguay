@@ -22,6 +22,7 @@ T = {
         ("territorii", "Территории", "Департаменты, дистрикты, барио, локалидады и компании — по данным INE."),
         ("obekty", "Улицы и объекты", "Сначала Энкарнасьон и Итапуа, затем Большой Асунсьон."),
         ("karta", "Карта", "Поиск по территориям, улицам и объектам, маршрут на машине и пешком."),
+        ("transporte", "Транспорт", "Аэропорты, все погранпереходы, автовокзалы, паромные переправы и поезд."),
         ("immigrantam", "Иммигрантам", "Миграционные и регистрационные офисы, погранпереходы, междугородние автобусы."),
         ("o-dannykh", "О данных", "Источники, лицензии, даты обновления и чего ждать в каждой зоне страны."),
     ],
@@ -45,6 +46,7 @@ T = {
         ("territorii", "Territorios", "Departamentos, distritos, barrios, localidades y compañías, según datos del INE."),
         ("obekty", "Calles y lugares", "Primero Encarnación e Itapúa; después, Gran Asunción."),
         ("karta", "Mapa", "Búsqueda de territorios, calles y lugares; rutas en auto y a pie."),
+        ("transporte", "Transporte", "Aeropuertos, todos los pasos fronterizos, terminales, balsas y tren."),
         ("immigrantam", "Para inmigrantes", "Oficinas de migraciones y registros, pasos fronterizos, ómnibus de larga distancia."),
         ("o-dannykh", "Sobre los datos", "Fuentes, licencias, fechas de actualización y qué esperar en cada zona del país."),
     ],
@@ -61,7 +63,7 @@ def build():
     for lang, t in T.items():
         cards = []
         for pid, h, p in t["cards"]:
-            target = href_to(pid, lang) if pid in ("o-dannykh", "territorii", "karta", "obekty", "immigrantam") else None
+            target = href_to(pid, lang) if pid in ("o-dannykh", "territorii", "karta", "obekty", "transporte", "immigrantam") else None
             if target and target.endswith("index.html"):
                 target = target[:-len("index.html")]
             status = f'<span class="status ready">{t["ready"]}</span>' if target else f'<span class="status">{t["soon"]}</span>'
