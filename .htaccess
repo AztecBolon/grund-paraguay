@@ -11,6 +11,10 @@ RewriteEngine On
 RewriteCond %{REQUEST_URI} ^/\.well-known/ [NC]
 RewriteRule ^ - [L]
 
+# Папка поддомена карты лежит внутри public_html — с основного домена отправляем на сам поддомен.
+RewriteCond %{HTTP_HOST} ^(www\.)?grandparaguay\.com$ [NC]
+RewriteRule ^map\.grandparaguay\.com(/(.*))?$ https://map.grandparaguay.com/$2 [R=301,L]
+
 # www → без www, http → https: один 301 на https://grandparaguay.com
 RewriteCond %{HTTP_HOST} ^www\. [NC,OR]
 RewriteCond %{HTTPS} !=on
