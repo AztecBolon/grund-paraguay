@@ -14,9 +14,9 @@ def L(lang):
 
 HOME = {
 "ru": dict(
-    title="Переезд в Парагвай без сюрпризов — юридическое сопровождение | Grund Paraguay",
+    title="Переезд в Парагвай без сюрпризов — юридическое сопровождение | Grand Paraguay",
     description="Переезд в Парагвай с чёткой договорённостью и фиксированными ценами: сроки ВНЖ и гражданства по опыту, разбор рисков, реальная команда — без обещаний «за один год».",
-    kicker="Grund Paraguay — юридическое сопровождение переезда",
+    kicker="Grand Paraguay — юридическое сопровождение переезда",
     h1="Переезд в Парагвай без сюрпризов",
     lead="Мы сопровождаем переезд в Парагвай так, как это делает дотошный юрист, а не агентство, которое обещает результат к пятнице. Письменная договорённость фиксирует объём работ и стоимость до того, как вы платите первый доллар; сроки на сайте — по нашему опыту, а не рекламные, и в конкретном случае могут отличаться.",
     cta1="Оставить заявку на консультацию", cta2="Смотреть услуги",
@@ -30,9 +30,9 @@ HOME = {
     final_cta="Оставить заявку",
 ),
 "es": dict(
-    title="Mudarse a Paraguay sin sorpresas — asesoría legal | Grund Paraguay",
+    title="Mudarse a Paraguay sin sorpresas — asesoría legal | Grand Paraguay",
     description="Mudanza a Paraguay con un acuerdo claro y precios fijos: plazos de residencia y ciudadanía según nuestra experiencia, análisis de riesgos, equipo real — sin promesas de «un año».",
-    kicker="Grund Paraguay — asesoría legal para la mudanza",
+    kicker="Grand Paraguay — asesoría legal para la mudanza",
     h1="Mudarse a Paraguay sin sorpresas",
     lead="Acompañamos la mudanza a Paraguay como lo haría un abogado meticuloso, no una agencia que promete resultados para el viernes. Un acuerdo por escrito fija el alcance del trabajo y el precio antes de que pague el primer dólar; los plazos en el sitio se basan en nuestra experiencia, no en la publicidad, y en cada caso pueden variar.",
     cta1="Solicitar una consulta", cta2="Ver servicios",
@@ -46,9 +46,9 @@ HOME = {
     final_cta="Solicitar consulta",
 ),
 "en": dict(
-    title="Move to Paraguay without surprises — legal support | Grund Paraguay",
+    title="Move to Paraguay without surprises — legal support | Grand Paraguay",
     description="Move to Paraguay with a clear fixed-price agreement: timelines for residency and citizenship based on experience, an honest look at risks, a real team — no promises of \"one year.\"",
-    kicker="Grund Paraguay — legal support for your move",
+    kicker="Grand Paraguay — legal support for your move",
     h1="Move to Paraguay without surprises",
     lead="We support your move to Paraguay the way a meticulous lawyer would, not an agency promising results by Friday. A written agreement fixes the scope of work and the price before you pay a single dollar; the timelines on this site are based on our experience, not marketing copy, and may vary in an individual case.",
     cta1="Request a consultation", cta2="See our services",
@@ -62,9 +62,9 @@ HOME = {
     final_cta="Request a consultation",
 ),
 "de": dict(
-    title="Ohne Überraschungen nach Paraguay auswandern — Rechtsbegleitung | Grund Paraguay",
+    title="Ohne Überraschungen nach Paraguay auswandern — Rechtsbegleitung | Grand Paraguay",
     description="Umzug nach Paraguay mit klarer Vereinbarung und Festpreisen: Fristen nach Erfahrung für Aufenthaltstitel und Staatsbürgerschaft, Risikoanalyse, echtes Team — ohne Versprechen „in einem Jahr\".",
-    kicker="Grund Paraguay — Rechtsbegleitung für Ihren Umzug",
+    kicker="Grand Paraguay — Rechtsbegleitung für Ihren Umzug",
     h1="Ohne Überraschungen nach Paraguay auswandern",
     lead="Wir begleiten Ihren Umzug nach Paraguay so, wie es ein gründlicher Anwalt tun würde — nicht wie eine Agentur, die Ergebnisse bis Freitag verspricht. Eine schriftliche Vereinbarung legt Umfang und Preis fest, bevor Sie den ersten Dollar zahlen; die Fristen auf dieser Website beruhen auf unserer Erfahrung, nicht auf Werbung — im Einzelfall können sie abweichen.",
     cta1="Beratung anfragen", cta2="Leistungen ansehen",
@@ -460,7 +460,7 @@ SERVICE_KEYS = ["residencia", "compliance", "citizenship", "investor", "realesta
 
 USLUGI_PAGE = {
 "ru": dict(
-    title="Услуги по переезду в Парагвай: ВНЖ, бизнес, недвижимость | Grund Paraguay",
+    title="Услуги по переезду в Парагвай: ВНЖ, бизнес, недвижимость | Grand Paraguay",
     description="Резидентура, гражданство, инвесторский путь, сопровождение бизнеса, недвижимость и компании в Парагвае — честные сроки и фиксированные цены на каждую услугу.",
     h1="Услуги по переезду и легализации в Парагвае",
     lead="Семь услуг, с которыми мы работаем. Резидентура (ВНЖ) здесь не конечная цель, а входной этап: рынок оформления временной и постоянной резиденции в Парагвае уже заполнен посредниками, и конкурировать на нём одной лишь ценой бессмысленно. Настоящая работа начинается после получения резиденции — в сопровождении и комплаенсе, которые превращают разовую сделку в устойчивое легальное присутствие в стране.",
@@ -476,7 +476,7 @@ USLUGI_PAGE = {
     },
 ),
 "es": dict(
-    title="Servicios para mudarse a Paraguay: residencia, negocios, inmuebles | Grund Paraguay",
+    title="Servicios para mudarse a Paraguay: residencia, negocios, inmuebles | Grand Paraguay",
     description="Residencia, ciudadanía, vía de inversor, acompañamiento de negocios, inmuebles y empresas en Paraguay — plazos honestos y precios fijos para cada servicio.",
     h1="Servicios de mudanza y legalización en Paraguay",
     lead="Siete servicios en los que trabajamos. La residencia aquí no es el objetivo final, sino la etapa de entrada: el mercado de trámites de residencia temporal y permanente en Paraguay ya está saturado de intermediarios, y competir solo por precio no tiene sentido. El trabajo real empieza después de obtener la residencia — en el acompañamiento y el cumplimiento, que convierten una operación puntual en una presencia legal estable en el país.",
@@ -492,7 +492,7 @@ USLUGI_PAGE = {
     },
 ),
 "en": dict(
-    title="Services for moving to Paraguay: residency, business, real estate | Grund Paraguay",
+    title="Services for moving to Paraguay: residency, business, real estate | Grand Paraguay",
     description="Residency, citizenship, the investor route, business support, real estate and companies in Paraguay — honest timelines and fixed prices for every service.",
     h1="Relocation & legalization services in Paraguay",
     lead="Seven services we handle. Residency here isn't the end goal but the entry stage: the market for temporary and permanent residency processing in Paraguay is already crowded with intermediaries, and competing on price alone doesn't make sense. The real work starts after you get residency — in the ongoing support and compliance that turn a one-off transaction into a stable legal presence in the country.",
@@ -508,7 +508,7 @@ USLUGI_PAGE = {
     },
 ),
 "de": dict(
-    title="Dienstleistungen für den Umzug nach Paraguay: Aufenthalt, Geschäft, Immobilien | Grund Paraguay",
+    title="Dienstleistungen für den Umzug nach Paraguay: Aufenthalt, Geschäft, Immobilien | Grand Paraguay",
     description="Aufenthaltstitel, Staatsbürgerschaft, Investorenweg, Geschäftsbegleitung, Immobilien und Unternehmen in Paraguay — ehrliche Fristen und Festpreise für jede Leistung.",
     h1="Umzugs- und Legalisierungsleistungen in Paraguay",
     lead="Sieben Leistungen, mit denen wir arbeiten. Der Aufenthaltstitel ist hier nicht das Endziel, sondern die Einstiegsetappe: Der Markt für die Bearbeitung befristeter und unbefristeter Aufenthaltstitel in Paraguay ist bereits voller Vermittler, und allein über den Preis zu konkurrieren, ergibt keinen Sinn. Die eigentliche Arbeit beginnt nach Erhalt des Aufenthaltstitels — in der laufenden Begleitung und Compliance, die aus einer einmaligen Transaktion eine stabile legale Präsenz im Land machen.",

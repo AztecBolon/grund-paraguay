@@ -74,7 +74,7 @@ def fee_scheme_svg(cap):
 
 COST = {
 "ru": dict(
-    title="Стоимость ВНЖ и услуг в Парагвае: пошлины и тарифы | Grund Paraguay",
+    title="Стоимость ВНЖ и услуг в Парагвае: пошлины и тарифы | Grand Paraguay",
     description="Государственные пошлины и налоги Парагвая — отдельно от гонорара агентства: таблица актуальных тарифов на резидентуру, комплаенс, компанию и недвижимость.",
     h1="Стоимость и тарифы: пошлина отдельно от гонорара агентства",
     lead='Два отдельных блока: государственные пошлины и налоги, которые вы платите органам Парагвая напрямую (и которые от нас не зависят), и стоимость наших услуг (полный перечень — на странице <a href="{uslugi}">«Услуги»</a>). Мы принципиально не смешиваем эти суммы в одной цифре — в отличие от части рекламы на рынке, где государственная пошлина и гонорар агентства подаются как единая «цена под ключ».',
@@ -120,7 +120,7 @@ COST = {
     p_final='Государственная пошлина в каждом случае оплачивается отдельно от гонорара агентства — это указано в письменной договорённости отдельной строкой (подробнее — на странице <a href="{o-kompanii}">«О компании»</a>). Если готовы обсудить свою ситуацию — <a href="{kontakty}">оставьте заявку на консультацию</a>.',
 ),
 "es": dict(
-    title="Costo de la residencia y servicios en Paraguay: aranceles y tarifas | Grund Paraguay",
+    title="Costo de la residencia y servicios en Paraguay: aranceles y tarifas | Grand Paraguay",
     description="Aranceles estatales e impuestos de Paraguay — aparte de los honorarios de la agencia: tabla de tarifas vigentes para residencia, cumplimiento, empresa y bienes raíces.",
     h1="Costos y tarifas: el arancel aparte de los honorarios de la agencia",
     lead='Dos bloques separados: los aranceles e impuestos estatales que usted paga directamente a las autoridades de Paraguay (y que no dependen de nosotros), y el costo de nuestros servicios (lista completa en la página <a href="{uslugi}">«Servicios»</a>). Por principio no mezclamos estas sumas en una sola cifra — a diferencia de parte de la publicidad del mercado, donde el arancel estatal y los honorarios de la agencia se presentan como un único «precio llave en mano».',
@@ -166,7 +166,7 @@ COST = {
     p_final='El arancel estatal siempre se paga aparte de los honorarios de la agencia — así consta como línea separada en el acuerdo por escrito (más sobre el acuerdo en la página <a href="{o-kompanii}">«Sobre nosotros»</a>). Si está listo para conversar sobre su situación — <a href="{kontakty}">deje una solicitud de consulta</a>.',
 ),
 "en": dict(
-    title="Cost of residency and services in Paraguay: fees and rates | Grund Paraguay",
+    title="Cost of residency and services in Paraguay: fees and rates | Grand Paraguay",
     description="Paraguay's government fees and taxes — separate from the agency's fee: a table of current rates for residency, compliance, company formation and real estate.",
     h1="Costs and rates: the government fee, separate from the agency's fee",
     lead='Two separate blocks: the government fees and taxes you pay directly to Paraguay\'s authorities (which don\'t depend on us), and the cost of our services (full list on the <a href="{uslugi}">"Services"</a> page). We deliberately never blend these into one number — unlike some advertising on this market, where the government fee and the agency\'s fee are presented as a single "turnkey price."',
@@ -212,7 +212,7 @@ COST = {
     p_final='The government fee is always paid separately from the agency\'s fee — this is stated as a separate line in the written agreement (more on the agreement on the <a href="{o-kompanii}">"About Us"</a> page). Ready to discuss your situation? <a href="{kontakty}">Request a consultation</a>.',
 ),
 "de": dict(
-    title="Kosten für Aufenthalt und Leistungen in Paraguay: Gebühren und Preise | Grund Paraguay",
+    title="Kosten für Aufenthalt und Leistungen in Paraguay: Gebühren und Preise | Grand Paraguay",
     description="Staatliche Gebühren und Steuern in Paraguay — getrennt vom Honorar der Agentur: Tabelle der aktuellen Preise für Aufenthalt, Compliance, Unternehmen und Immobilien.",
     h1="Preise und Tarife: die Gebühr getrennt vom Honorar der Agentur",
     lead='Zwei getrennte Blöcke: die staatlichen Gebühren und Steuern, die Sie direkt an die Behörden Paraguays zahlen (und die nicht von uns abhängen), und die Kosten unserer Leistungen (vollständige Liste auf der Seite <a href="{uslugi}">„Leistungen"</a>). Wir vermischen diese Beträge grundsätzlich nicht in einer Zahl — anders als ein Teil der Werbung auf dem Markt, wo die staatliche Gebühr und das Honorar der Agentur als ein einziger „Festpreis" dargestellt werden.',
@@ -329,7 +329,7 @@ for lang in ["ru","es","en","de"]:
 
 COMPANY = {
 "ru": dict(
-    title="О компании: команда, договорённость и условия работы в Парагвае | Grund Paraguay",
+    title="О компании: команда, договорённость и условия работы в Парагвае | Grand Paraguay",
     description="Агентство сопровождения переезда в Парагвай: письменная договорённость с фиксированной ценой на каждом этапе, реальная команда, партнёры на месте — без анонимности и доплат.",
     h1="О компании: договорённость, фиксированные цены, реальная команда",
     lead="Мы решаем один узкий вопрос: как переехать в Парагвай так, чтобы через два года не разбираться, почему резиденция не продлилась, почему налоговая насчитала штраф за неподанную нулевую декларацию или почему купленный участок земли оказался неотчуждаемым. Это не вопрос удачи или знакомств — это вопрос дисциплины в работе с документами и чёткой договорённости, которая фиксирует объём и стоимость работ для обеих сторон.",
@@ -344,7 +344,7 @@ COMPANY = {
     p_final='Мы не обещаем гражданство «за год» и не смешиваем государственную пошлину с нашим гонораром в одной цифре в рекламе — оба этих пункта отражены в письменной договорённости отдельными строками, а не только в тексте на сайте. Готовы обсудить вашу ситуацию — <a href="{kontakty}">оставьте заявку</a>.',
 ),
 "es": dict(
-    title="Sobre nosotros: equipo, acuerdo y forma de trabajo en Paraguay | Grund Paraguay",
+    title="Sobre nosotros: equipo, acuerdo y forma de trabajo en Paraguay | Grand Paraguay",
     description="Agencia de acompañamiento para mudarse a Paraguay: acuerdo por escrito de precio fijo en cada etapa, equipo real, socios en el lugar — sin anonimato ni sobrecostos.",
     h1="Sobre nosotros: acuerdo, precios fijos, un equipo real",
     lead="Resolvemos una sola cuestión concreta: cómo mudarse a Paraguay de forma que, dos años después, no tenga que averiguar por qué no se renovó la residencia, por qué el fisco le aplicó una multa por no presentar una declaración en cero, o por qué el terreno que compró resultó ser inenajenable. No es una cuestión de suerte o de contactos: es una cuestión de disciplina en el manejo de documentos y de un acuerdo claro que fija el alcance y el costo para ambas partes.",
@@ -359,7 +359,7 @@ COMPANY = {
     p_final='No prometemos la ciudadanía «en un año» ni mezclamos el arancel estatal con nuestros honorarios en una sola cifra en la publicidad — ambos puntos constan como líneas separadas en el acuerdo por escrito, no solo en el texto del sitio. Si está listo para conversar sobre su situación — <a href="{kontakty}">deje una solicitud</a>.',
 ),
 "en": dict(
-    title="About Us: team, agreement and how we work in Paraguay | Grund Paraguay",
+    title="About Us: team, agreement and how we work in Paraguay | Grand Paraguay",
     description="A relocation-support agency for Paraguay: a written fixed-price agreement at every stage, a real team, on-the-ground partners — no anonymity, no add-on charges.",
     h1="About Us: a clear agreement, fixed prices, a real team",
     lead="We solve one narrow problem: how to move to Paraguay in a way that means, two years from now, you're not left wondering why your residency wasn't renewed, why the tax office charged a penalty for a zero return you never filed, or why the land you bought turned out to be non-transferable. That's not a matter of luck or connections — it's a matter of discipline in handling documents, and a clear agreement that sets out scope and price for both sides.",
@@ -374,7 +374,7 @@ COMPANY = {
     p_final='We don\'t promise citizenship "in a year," and we don\'t blend the government fee with our own fee into a single advertised number — both points appear as separate lines in the written agreement, not just in text on the site. Ready to discuss your situation? <a href="{kontakty}">Leave a request</a>.',
 ),
 "de": dict(
-    title="Über uns: Team, Vereinbarung und Arbeitsweise in Paraguay | Grund Paraguay",
+    title="Über uns: Team, Vereinbarung und Arbeitsweise in Paraguay | Grand Paraguay",
     description="Eine Agentur für die Begleitung des Umzugs nach Paraguay: schriftliche Vereinbarung mit Festpreis für jede Etappe, echtes Team, Partner vor Ort — ohne Anonymität und Zusatzkosten.",
     h1="Über uns: Vereinbarung, Festpreise, ein echtes Team",
     lead="Wir lösen eine eng umrissene Frage: Wie zieht man so nach Paraguay um, dass man zwei Jahre später nicht herausfinden muss, warum der Aufenthaltstitel nicht verlängert wurde, warum das Finanzamt eine Strafe für eine nicht eingereichte Nullmeldung berechnet hat oder warum das gekaufte Grundstück sich als unveräußerlich herausstellte. Das ist keine Frage von Glück oder Beziehungen — es ist eine Frage der Disziplin im Umgang mit Dokumenten und einer klaren Vereinbarung, die Umfang und Kosten für beide Seiten festhält.",
@@ -431,7 +431,7 @@ for lang in ["ru","es","en","de"]:
 
 PRIVACY = {
 "ru": dict(
-    title="Конфиденциальность данных клиентов при переезде в Парагвай | Grund Paraguay",
+    title="Конфиденциальность данных клиентов при переезде в Парагвай | Grand Paraguay",
     description="Как агентство защищает личные, финансовые и иммиграционные данные клиентов при переезде в Парагвай — соглашение о конфиденциальности как часть соглашения с клиентом.",
     h1="Соглашение о конфиденциальности данных клиента",
     lead='Мы работаем с людьми, для которых переезд — чувствительная тема: часть клиентов принимает решение о переезде по политическим или финансовым причинам и не заинтересована в том, чтобы детали её дела где-либо всплывали. Отдельно рынок посреднических услуг по переезду в целом репутационно токсичен из-за случаев мошенничества — поэтому для нас важно показать, что мы относимся к данным клиента так же серьёзно, как к деньгам и документам (подробнее о том, как мы работаем по письменной договорённости в целом, — на странице <a href="{o-kompanii}">«О компании»</a>).',
@@ -450,7 +450,7 @@ PRIVACY = {
     p_confidence='Образец соглашения о конфиденциальности пока готовится — актуальный статус см. на странице «Контакты» или уточните напрямую; оно автоматически прикладывается к основному соглашению при оформлении заявки на услугу.',
 ),
 "es": dict(
-    title="Confidencialidad de los datos de clientes al mudarse a Paraguay | Grund Paraguay",
+    title="Confidencialidad de los datos de clientes al mudarse a Paraguay | Grand Paraguay",
     description="Cómo protege la agencia los datos personales, financieros y migratorios de sus clientes al mudarse a Paraguay — el acuerdo de confidencialidad como parte del acuerdo con el cliente.",
     h1="Acuerdo de confidencialidad de los datos del cliente",
     lead='Trabajamos con personas para quienes la mudanza es un tema sensible: parte de los clientes toma la decisión de mudarse por razones políticas o financieras y no le interesa que los detalles de su caso salgan a la luz. Además, el mercado de servicios de intermediación para la mudanza es, en general, reputacionalmente tóxico por casos de fraude — por eso es importante para nosotros demostrar que tratamos los datos del cliente con la misma seriedad que el dinero y los documentos (más sobre cómo trabajamos con el acuerdo por escrito en general, en la página <a href="{o-kompanii}">«Sobre nosotros»</a>).',
@@ -469,7 +469,7 @@ PRIVACY = {
     p_confidence='El modelo del acuerdo de confidencialidad está en preparación — consulte el estado actual en la página «Contacto» o pregúntenos directamente; se adjunta automáticamente al acuerdo principal al formalizar una solicitud de servicio.',
 ),
 "en": dict(
-    title="Confidentiality of client data when relocating to Paraguay | Grund Paraguay",
+    title="Confidentiality of client data when relocating to Paraguay | Grand Paraguay",
     description="How the agency protects clients' personal, financial, and immigration data when relocating to Paraguay — a confidentiality agreement as part of the client agreement.",
     h1="Client data confidentiality agreement",
     lead='We work with people for whom relocation is a sensitive matter: some clients decide to relocate for political or financial reasons and have no interest in the details of their case surfacing anywhere. Separately, the relocation-intermediary market as a whole carries a reputational stigma due to cases of fraud — which is why it matters to us to show that we treat client data with the same seriousness as money and documents (more on how we work under a written agreement generally is on the <a href="{o-kompanii}">"About Us"</a> page).',
@@ -488,7 +488,7 @@ PRIVACY = {
     p_confidence='A sample confidentiality agreement is still being prepared — see the current status on the Contact page or ask us directly; it is automatically attached to the main agreement when a service request is finalized.',
 ),
 "de": dict(
-    title="Vertraulichkeit von Mandantendaten beim Umzug nach Paraguay | Grund Paraguay",
+    title="Vertraulichkeit von Mandantendaten beim Umzug nach Paraguay | Grand Paraguay",
     description="Wie die Agentur persönliche, finanzielle und einwanderungsrechtliche Daten von Mandanten beim Umzug nach Paraguay schützt — die Vertraulichkeitsvereinbarung als Teil der Mandantenvereinbarung.",
     h1="Vertraulichkeitsvereinbarung für Mandantendaten",
     lead='Wir arbeiten mit Menschen, für die der Umzug ein sensibles Thema ist: Ein Teil der Mandanten trifft die Umzugsentscheidung aus politischen oder finanziellen Gründen und hat kein Interesse daran, dass Details ihres Falls irgendwo auftauchen. Zudem ist der Markt für Vermittlungsleistungen beim Umzug insgesamt reputativ belastet durch Betrugsfälle — deshalb ist es uns wichtig zu zeigen, dass wir mit Mandantendaten genauso sorgfältig umgehen wie mit Geld und Dokumenten (mehr dazu, wie wir generell mit der schriftlichen Vereinbarung arbeiten, auf der Seite <a href="{o-kompanii}">„Über uns"</a>).',

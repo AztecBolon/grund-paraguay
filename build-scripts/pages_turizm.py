@@ -38,25 +38,25 @@ BACK_LINK = {"ru": "← Все достопримечательности Пар
 
 HUB_META = {
     "ru": dict(
-        title='Туризм в Парагвае: 20 достопримечательностей | Grund Paraguay',
+        title='Туризм в Парагвае: 20 достопримечательностей | Grand Paraguay',
         description='Что посмотреть в Парагвае: Асунсьон, иезуитские миссии ЮНЕСКО, плотина Итайпу, Энкарнасьон, Чако и меннонитские колонии — факты и источники по каждой достопримечательности.',
         h1='Туризм: что посмотреть в Парагвае',
         lead='20 достопримечательностей по всей стране — от исторического центра Асунсьона и единственного в стране объекта ЮНЕСКО до плотины Итайпу и меннонитских колоний Чако. Это не туристический глянец: у каждой точки — источник и честная оговорка там, где факты в источниках расходятся, по тому же принципу, что и на остальном сайте.',
     ),
     "es": dict(
-        title='Turismo en Paraguay: 20 atractivos turísticos | Grund Paraguay',
+        title='Turismo en Paraguay: 20 atractivos turísticos | Grand Paraguay',
         description='Qué ver en Paraguay: Asunción, las misiones jesuíticas de la UNESCO, la represa de Itaipú, Encarnación, el Chaco y las colonias menonitas — datos y fuentes para cada atractivo.',
         h1='Turismo: qué ver en Paraguay',
         lead='20 atractivos turísticos en todo el país — desde el centro histórico de Asunción y el único sitio de la UNESCO del país hasta la represa de Itaipú y las colonias menonitas del Chaco. Esto no es un folleto turístico glamoroso: cada punto tiene su fuente y una aclaración honesta allí donde los datos de las fuentes difieren, siguiendo el mismo principio que en el resto del sitio.',
     ),
     "en": dict(
-        title='Tourism in Paraguay: 20 Attractions | Grund Paraguay',
+        title='Tourism in Paraguay: 20 Attractions | Grand Paraguay',
         description='What to see in Paraguay: Asunción, the Jesuit missions (UNESCO), the Itaipú dam, Encarnación, the Chaco, and Mennonite colonies — facts and sources for each attraction.',
         h1='Tourism: what to see in Paraguay',
         lead="20 attractions across the country — from historic downtown Asunción and the country's only UNESCO site to the Itaipú dam and the Mennonite colonies of the Chaco. This isn't glossy tourist copy: every entry has a source and an honest caveat where the sources disagree, on the same principle as the rest of the site.",
     ),
     "de": dict(
-        title='Tourismus in Paraguay: 20 Sehenswürdigkeiten | Grund Paraguay',
+        title='Tourismus in Paraguay: 20 Sehenswürdigkeiten | Grand Paraguay',
         description='Was man in Paraguay sehen sollte: Asunción, die Jesuitenmissionen der UNESCO, der Staudamm Itaipú, Encarnación, der Chaco und die mennonitischen Kolonien — Fakten und Quellen zu jeder Sehenswürdigkeit.',
         h1='Tourismus: Was man in Paraguay sehen sollte',
         lead='20 Sehenswürdigkeiten im ganzen Land — vom historischen Zentrum Asuncións und dem einzigen UNESCO-Objekt des Landes bis zum Staudamm Itaipú und den mennonitischen Kolonien des Chaco. Das ist kein touristischer Hochglanz: Zu jedem Ort gibt es eine Quelle und einen ehrlichen Vorbehalt dort, wo sich die Fakten in den Quellen widersprechen — nach demselben Prinzip wie auf dem Rest der Website.',
@@ -335,7 +335,7 @@ def build_attraction_pages():
   </div>
 </section>
 '''
-            page(page_id, lang, f'{tr["title"]} | {ATTR_META_SUFFIX[lang]} | Grund Paraguay', tr["teaser"],
+            page(page_id, lang, f'{tr["title"]} | {ATTR_META_SUFFIX[lang]} | Grand Paraguay', tr["teaser"],
                  body, extra_schema=schema_crumbs_attr(lang, page_id, tr["title"]))
 
 

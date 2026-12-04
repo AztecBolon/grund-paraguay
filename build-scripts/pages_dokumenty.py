@@ -124,7 +124,7 @@ def step_indicator(lang, l, current_pid):
 
 HUB = {
 "ru": dict(
-    title="Документы по программам: что нужно для резидентуры, гражданства и Investor Pass | Grund Paraguay",
+    title="Документы по программам: что нужно для резидентуры, гражданства и Investor Pass | Grand Paraguay",
     description="Чек-листы документов по каждой программе переезда в Парагвай: временная и постоянная резидентура (12 категорий), инвесторский путь, гражданство. С источниками и уровнем уверенности по каждому пункту.",
     h1="Документы по программам",
     lead="Разные пути легализации в Парагвае требуют разных комплектов документов. Здесь — чек-лист по каждой программе отдельно, с источником и уровнем уверенности по каждому пункту: где факт подтверждён официально, а где — только вторичным источником и его стоит перепроверить перед подачей.",
@@ -141,7 +141,7 @@ HUB = {
     ],
 ),
 "es": dict(
-    title="Documentos por programa: qué se necesita para la residencia, la ciudadanía y el Investor Pass | Grund Paraguay",
+    title="Documentos por programa: qué se necesita para la residencia, la ciudadanía y el Investor Pass | Grand Paraguay",
     description="Listas de verificación de documentos para cada programa de mudanza a Paraguay: residencia temporal y permanente (12 categorías), vía de inversor, ciudadanía. Con fuentes y nivel de confianza en cada punto.",
     h1="Documentos por programa",
     lead="Las distintas vías de legalización en Paraguay requieren distintos paquetes de documentos. Aquí, una lista de verificación por cada programa por separado, con la fuente y el nivel de confianza de cada punto: dónde el dato está confirmado oficialmente y dónde proviene solo de una fuente secundaria y conviene verificarlo antes de presentarlo.",
@@ -158,7 +158,7 @@ HUB = {
     ],
 ),
 "en": dict(
-    title="Documents by Program: What You Need for Residency, Citizenship & the Investor Pass | Grund Paraguay",
+    title="Documents by Program: What You Need for Residency, Citizenship & the Investor Pass | Grand Paraguay",
     description="Document checklists for every Paraguay relocation program: temporary and permanent residency (12 categories), the investor route, and citizenship — with sources and a confidence level for each point.",
     h1="Documents by Program",
     lead="Different legalization routes in Paraguay require different sets of documents. Here's a checklist for each program on its own, with a source and confidence level for every point — showing where a fact is officially confirmed and where it comes only from a secondary source and is worth double-checking before filing.",
@@ -175,7 +175,7 @@ HUB = {
     ],
 ),
 "de": dict(
-    title="Dokumente nach Programm: Was Sie für Aufenthalt, Staatsbürgerschaft und Investor Pass brauchen | Grund Paraguay",
+    title="Dokumente nach Programm: Was Sie für Aufenthalt, Staatsbürgerschaft und Investor Pass brauchen | Grand Paraguay",
     description="Dokumenten-Checklisten für jedes Umzugsprogramm nach Paraguay: befristeter und unbefristeter Aufenthalt (12 Kategorien), Investorenweg, Staatsbürgerschaft — mit Quellen und Vertrauensniveau zu jedem Punkt.",
     h1="Dokumente nach Programm",
     lead="Unterschiedliche Wege zur Legalisierung in Paraguay erfordern unterschiedliche Dokumentenpakete. Hier eine Checkliste für jedes Programm einzeln, mit Quelle und Vertrauensniveau zu jedem Punkt: wo eine Tatsache offiziell bestätigt ist und wo sie nur aus einer Sekundärquelle stammt und vor der Einreichung überprüft werden sollte.",
@@ -240,7 +240,7 @@ build_hub()
 
 TEMPORAL = {
 "ru": dict(
-    title="Временная резидентура: список документов (Residencia Temporal) | Grund Paraguay",
+    title="Временная резидентура: список документов (Residencia Temporal) | Grand Paraguay",
     description="Полный список документов для временной резиденции в Парагвае по ст. 50 Ley N° 6984/22: апостиль, перевод, пошлина и сроки действия статуса.",
     h1="Временная резидентура: какие документы нужны",
     lead="Residencia Temporal — временная резиденция, которая даёт право законно жить в Парагвае: оформляется на 2 года с продлением на такой же срок и открывает путь к постоянной резиденции. Это первый шаг легализации, общий для любой из дальнейших программ; единый пакет документов для оформления закреплён в ст. 50 Ley N° 6984/22 «De Migraciones».",
@@ -262,7 +262,7 @@ TEMPORAL = {
     p_next='Дальше — конверсия в <a href="{dok-permanente}">постоянную резидентуру</a>. Если вы уже определились с переездом, <a href="{kontakty}">оставьте заявку на консультацию</a> — мы проверяем комплект документов до подачи, а не после отказа.',
 ),
 "es": dict(
-    title="Residencia temporal: lista de documentos (Residencia Temporal) | Grund Paraguay",
+    title="Residencia temporal: lista de documentos (Residencia Temporal) | Grand Paraguay",
     description="Lista completa de documentos para la residencia temporal en Paraguay según el art. 50 de la Ley N.° 6984/22: apostilla, traducción, arancel y vigencia del estatus.",
     h1="Residencia temporal: qué documentos se necesitan",
     lead="La Residencia Temporal es un permiso que otorga el derecho a vivir legalmente en Paraguay: se concede por 2 años, renovable por el mismo plazo, y abre el camino hacia la residencia permanente. Es el primer paso de la legalización, común a cualquiera de los programas posteriores; el paquete único de documentos para tramitarla está fijado en el art. 50 de la Ley N.° 6984/22 «De Migraciones».",
@@ -284,7 +284,7 @@ TEMPORAL = {
     p_next='El siguiente paso es la conversión a la <a href="{dok-permanente}">residencia permanente</a>. Si ya decidió mudarse, <a href="{kontakty}">solicite una consulta</a> — verificamos el paquete de documentos antes de presentarlo, no después de un rechazo.',
 ),
 "en": dict(
-    title="Temporary Residency: Document Checklist (Residencia Temporal) | Grund Paraguay",
+    title="Temporary Residency: Document Checklist (Residencia Temporal) | Grand Paraguay",
     description="The full document list for temporary residency in Paraguay under Art. 50 of Ley N° 6984/22: apostille, translation, fee, and how long the status lasts.",
     h1="Temporary Residency: What Documents You Need",
     lead='Residencia Temporal is a status that grants the right to live legally in Paraguay: it\'s issued for 2 years with the option to renew for the same term, and opens the path to permanent residency. It\'s the first step to legalization, common to any of the further programs; the single document package for it is set out in Art. 50 of Ley N° 6984/22 "De Migraciones".',
@@ -306,7 +306,7 @@ TEMPORAL = {
     p_next='Next comes conversion to <a href="{dok-permanente}">permanent residency</a>. If you\'ve already decided to move, <a href="{kontakty}">request a consultation</a> — we check your document package before filing, not after a rejection.',
 ),
 "de": dict(
-    title="Befristeter Aufenthalt: Dokumentenliste (Residencia Temporal) | Grund Paraguay",
+    title="Befristeter Aufenthalt: Dokumentenliste (Residencia Temporal) | Grand Paraguay",
     description="Die vollständige Dokumentenliste für den befristeten Aufenthalt in Paraguay gemäß Art. 50 des Ley N° 6984/22: Apostille, Übersetzung, Gebühr und Gültigkeitsdauer des Status.",
     h1="Befristeter Aufenthalt: welche Dokumente nötig sind",
     lead='Die Residencia Temporal ist ein Status, der das Recht gibt, legal in Paraguay zu leben: Sie wird für 2 Jahre mit Verlängerungsoption erteilt und öffnet den Weg zum Daueraufenthalt. Sie ist der erste Schritt zur Legalisierung, gemeinsam für jedes der weiteren Programme; das einheitliche Dokumentenpaket dafür ist in Art. 50 des Ley N° 6984/22 „De Migraciones" festgelegt.',
@@ -431,7 +431,7 @@ CATEGORIES_407 = {
 
 PERMANENTE = {
 "ru": dict(
-    title="Постоянная резидентура: документы и 12 категорий Resolución 407/2026 | Grund Paraguay",
+    title="Постоянная резидентура: документы и 12 категорий Resolución 407/2026 | Grand Paraguay",
     description="Документы для перехода в постоянную резиденцию Парагвая: общий порядок конверсии из временной и полная таблица документов по 12 категориям заявителей Resolución DNM N° 407/2026.",
     h1="Постоянная резидентура: документы и 12 категорий заявителей",
     lead="После двух лет временной резиденции — переход в постоянную (Residencia Permanente). С 6 июля 2026 года дополнительно действует система из 12 категорий заявителей с разными требованиями к документам, подтверждающим доход.",
@@ -449,7 +449,7 @@ PERMANENTE = {
     p_next='Более быстрый путь к постоянной резиденции — без прохождения временной — описан на странице <a href="{dok-investor}">«Инвесторский путь»</a>. Следующий этап легализации после постоянной резиденции — <a href="{dok-grazhdanstvo}">гражданство</a>. Если нужна оценка вашей категории — <a href="{kontakty}">оставьте заявку на консультацию</a>.',
 ),
 "es": dict(
-    title="Residencia permanente: documentos y las 12 categorías de la Resolución 407/2026 | Grund Paraguay",
+    title="Residencia permanente: documentos y las 12 categorías de la Resolución 407/2026 | Grand Paraguay",
     description="Documentos para la conversión a la residencia permanente en Paraguay: el procedimiento general de conversión desde la temporal y la tabla completa de documentos para las 12 categorías de solicitantes de la Resolución DNM N.° 407/2026.",
     h1="Residencia permanente: documentos y las 12 categorías de solicitantes",
     lead="Tras dos años de residencia temporal — la conversión a la permanente (Residencia Permanente). Desde el 6 de julio de 2026 rige además un sistema de 12 categorías de solicitantes con distintos requisitos de documentos que acreditan ingresos.",
@@ -467,7 +467,7 @@ PERMANENTE = {
     p_next='Una vía más rápida a la residencia permanente — sin pasar por la temporal — se describe en la página <a href="{dok-investor}">«Vía de inversor»</a>. La siguiente etapa de legalización después de la residencia permanente es la <a href="{dok-grazhdanstvo}">ciudadanía</a>. Si necesita una evaluación de su categoría — <a href="{kontakty}">solicite una consulta</a>.',
 ),
 "en": dict(
-    title="Permanent Residency: Documents & the 12 Categories of Resolución 407/2026 | Grund Paraguay",
+    title="Permanent Residency: Documents & the 12 Categories of Resolución 407/2026 | Grand Paraguay",
     description="Documents for converting to permanent residency in Paraguay: the general conversion procedure from temporary residency and a full table of documents for the 12 applicant categories under Resolución DNM N° 407/2026.",
     h1="Permanent Residency: Documents & the 12 Applicant Categories",
     lead="After two years of temporary residency, the next step is converting to permanent residency (Residencia Permanente). Since July 6, 2026, a system of 12 applicant categories has also been in effect, with different document requirements to prove income.",
@@ -485,7 +485,7 @@ PERMANENTE = {
     p_next='A faster route to permanent residency — without going through the temporary stage — is described on the <a href="{dok-investor}">"Investor Route"</a> page. The next legalization stage after permanent residency is <a href="{dok-grazhdanstvo}">citizenship</a>. If you need an assessment of your category — <a href="{kontakty}">request a consultation</a>.',
 ),
 "de": dict(
-    title="Daueraufenthalt: Dokumente und die 12 Kategorien der Resolución 407/2026 | Grund Paraguay",
+    title="Daueraufenthalt: Dokumente und die 12 Kategorien der Resolución 407/2026 | Grand Paraguay",
     description="Dokumente für die Umwandlung in den Daueraufenthalt in Paraguay: das allgemeine Verfahren der Umwandlung aus dem befristeten Aufenthalt und die vollständige Dokumententabelle für die 12 Antragstellerkategorien der Resolución DNM N° 407/2026.",
     h1="Daueraufenthalt: Dokumente und die 12 Antragstellerkategorien",
     lead="Nach zwei Jahren befristetem Aufenthalt folgt die Umwandlung in den Daueraufenthalt (Residencia Permanente). Seit dem 6. Juli 2026 gilt zusätzlich ein System aus 12 Antragstellerkategorien mit unterschiedlichen Anforderungen an Einkommensnachweise.",
@@ -566,7 +566,7 @@ build_permanente()
 
 INVESTOR = {
 "ru": dict(
-    title="Инвесторский путь: документы для сертификата инвестора CIE | Grund Paraguay",
+    title="Инвесторский путь: документы для сертификата инвестора CIE | Grand Paraguay",
     description="Официальный перечень документов SUACE для сертификата инвестора (CIE) — прямой доступ к постоянной резиденции Парагвая от 70 000 USD инвестиций, без временной резиденции.",
     h1="Инвесторский путь: документы для сертификата инвестора",
     lead="Прямой доступ к постоянной резиденции без прохождения временной — от 70 000 USD инвестиций. Список документов на сертификат инвестора (CIE) ниже — с официального PDF портала SUACE, а не пересказ вторичных источников.",
@@ -591,7 +591,7 @@ INVESTOR = {
     p_next='Общий переход к постоянной резиденции без инвестиций описан на странице <a href="{dok-permanente}">«Постоянная резидентура»</a>. Если рассматриваете инвесторский путь — <a href="{kontakty}">оставьте заявку на консультацию</a>, разберём, какая ветка подходит именно вам.',
 ),
 "es": dict(
-    title="Vía de inversor: documentos para el certificado de inversor CIE | Grund Paraguay",
+    title="Vía de inversor: documentos para el certificado de inversor CIE | Grand Paraguay",
     description="Lista oficial de documentos de SUACE para el certificado de inversor (CIE) — acceso directo a la residencia permanente en Paraguay desde 70.000 USD de inversión, sin pasar por la residencia temporal.",
     h1="Vía de inversor: documentos para el certificado de inversor",
     lead="Acceso directo a la residencia permanente sin pasar por la temporal — desde 70.000 USD de inversión. La lista de documentos para el certificado de inversor (CIE) a continuación proviene del PDF oficial del portal de SUACE, no es un resumen de fuentes secundarias.",
@@ -616,7 +616,7 @@ INVESTOR = {
     p_next='La conversión general a la residencia permanente sin inversión se describe en la página <a href="{dok-permanente}">«Residencia permanente»</a>. Si está considerando la vía de inversor — <a href="{kontakty}">solicite una consulta</a>, analizamos qué rama le conviene.',
 ),
 "en": dict(
-    title="Investor Route: Documents for the CIE Investor Certificate | Grund Paraguay",
+    title="Investor Route: Documents for the CIE Investor Certificate | Grand Paraguay",
     description="The official SUACE document list for the investor certificate (CIE) — direct access to permanent residency in Paraguay from 70,000 USD in investment, without going through temporary residency.",
     h1="Investor Route: Documents for the Investor Certificate",
     lead="Direct access to permanent residency without going through the temporary stage — from 70,000 USD in investment. The document list for the investor certificate (CIE) below comes from the official SUACE portal PDF, not a summary of secondary sources.",
@@ -641,7 +641,7 @@ INVESTOR = {
     p_next='The general conversion to permanent residency without investment is described on the <a href="{dok-permanente}">"Permanent Residency"</a> page. If you\'re considering the investor route — <a href="{kontakty}">request a consultation</a> and we\'ll work out which track fits you.',
 ),
 "de": dict(
-    title="Investorenweg: Dokumente für das Investorenzertifikat CIE | Grund Paraguay",
+    title="Investorenweg: Dokumente für das Investorenzertifikat CIE | Grand Paraguay",
     description="Die offizielle SUACE-Dokumentenliste für das Investorenzertifikat (CIE) — direkter Zugang zum Daueraufenthalt in Paraguay ab 70.000 USD Investition, ohne befristeten Aufenthalt.",
     h1="Investorenweg: Dokumente für das Investorenzertifikat",
     lead="Direkter Zugang zum Daueraufenthalt ohne befristete Phase — ab 70.000 USD Investition. Die folgende Dokumentenliste für das Investorenzertifikat (CIE) stammt aus dem offiziellen PDF des SUACE-Portals, nicht aus einer Zusammenfassung von Sekundärquellen.",
@@ -713,7 +713,7 @@ build_investor()
 
 GRAZHDANSTVO = {
 "ru": dict(
-    title="Гражданство Парагвая: документы для натурализации | Grund Paraguay",
+    title="Гражданство Парагвая: документы для натурализации | Grand Paraguay",
     description="Официальный перечень документов Corte Suprema de Justicia для получения Carta de Naturalización — гражданства Парагвая — не раньше 3 лет после постоянной резиденции.",
     h1="Гражданство: документы для натурализации",
     lead="Натурализация возможна не раньше чем через 3 года после получения постоянной резиденции (ст. 148 Конституции). Дело ведёт не миграционная служба, а Верховный суд (Corte Suprema de Justicia) — список документов ниже получен напрямую с официальной страницы Poder Judicial.",
@@ -743,7 +743,7 @@ GRAZHDANSTVO = {
     p_next='Документы для предыдущего этапа — <a href="{dok-permanente}">постоянной резидентуры</a>. Если вы уже на этом этапе или хотите спланировать путь заранее — <a href="{kontakty}">оставьте заявку на консультацию</a>.',
 ),
 "es": dict(
-    title="Ciudadanía paraguaya: documentos para la naturalización | Grund Paraguay",
+    title="Ciudadanía paraguaya: documentos para la naturalización | Grand Paraguay",
     description="Lista oficial de documentos de la Corte Suprema de Justicia para obtener la Carta de Naturalización — la ciudadanía paraguaya — no antes de 3 años después de la residencia permanente.",
     h1="Ciudadanía: documentos para la naturalización",
     lead="La naturalización es posible recién 3 años después de obtener la residencia permanente (art. 148 de la Constitución). El trámite no lo lleva el servicio de migraciones, sino la Corte Suprema de Justicia — la lista de documentos a continuación se obtuvo directamente de la página oficial del Poder Judicial.",
@@ -773,7 +773,7 @@ GRAZHDANSTVO = {
     p_next='Documentos de la etapa anterior — <a href="{dok-permanente}">residencia permanente</a>. Si ya está en esta etapa o quiere planificar el camino con anticipación — <a href="{kontakty}">solicite una consulta</a>.',
 ),
 "en": dict(
-    title="Paraguayan Citizenship: Documents for Naturalization | Grund Paraguay",
+    title="Paraguayan Citizenship: Documents for Naturalization | Grand Paraguay",
     description="The official Corte Suprema de Justicia document list for obtaining the Carta de Naturalización — Paraguayan citizenship — not sooner than 3 years after permanent residency.",
     h1="Citizenship: Documents for Naturalization",
     lead="Naturalization is possible only 3 years after obtaining permanent residency (Art. 148 of the Constitution). The case is handled not by the migration service but by the Supreme Court (Corte Suprema de Justicia) — the document list below was taken directly from the official Poder Judicial page.",
@@ -803,7 +803,7 @@ GRAZHDANSTVO = {
     p_next='Documents for the previous stage — <a href="{dok-permanente}">permanent residency</a>. If you\'re already at this stage or want to plan the path ahead of time — <a href="{kontakty}">request a consultation</a>.',
 ),
 "de": dict(
-    title="Paraguayische Staatsbürgerschaft: Dokumente für die Einbürgerung | Grund Paraguay",
+    title="Paraguayische Staatsbürgerschaft: Dokumente für die Einbürgerung | Grand Paraguay",
     description="Die offizielle Dokumentenliste der Corte Suprema de Justicia für die Carta de Naturalización — die paraguayische Staatsbürgerschaft — frühestens 3 Jahre nach dem Daueraufenthalt.",
     h1="Staatsbürgerschaft: Dokumente für die Einbürgerung",
     lead="Die Einbürgerung ist frühestens 3 Jahre nach Erhalt des Daueraufenthalts möglich (Art. 148 der Verfassung). Das Verfahren führt nicht die Migrationsbehörde, sondern der Oberste Gerichtshof (Corte Suprema de Justicia) — die folgende Dokumentenliste stammt direkt von der offiziellen Seite des Poder Judicial.",

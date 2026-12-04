@@ -219,7 +219,7 @@ LANDING = {
               "Парагвае почти нет: телеграм-сообщества переехавших и интересующихся исчисляются тысячами, "
               "а внятных текстов и видео на русском — единицы. Этот раздел закрывает разрыв — рабочий "
               "справочник, к которому можно возвращаться на разных этапах решения.",
-        title_tag="Парагвай для переезда: климат, налоги, банки, визы, мифы | Grund Paraguay",
+        title_tag="Парагвай для переезда: климат, налоги, банки, визы, мифы | Grand Paraguay",
     ),
     "es": dict(
         h1="Paraguay para mudarse",
@@ -231,7 +231,7 @@ LANDING = {
               "Paraguay: las comunidades de Telegram de quienes ya se mudaron o están interesados se cuentan "
               "por miles, mientras que los textos y videos claros en ruso son escasos. Esta sección cubre ese "
               "vacío — un recurso de referencia al que se puede volver en distintas etapas de la decisión.",
-        title_tag="Paraguay para mudarse: clima, impuestos, bancos, visados, mitos | Grund Paraguay",
+        title_tag="Paraguay para mudarse: clima, impuestos, bancos, visados, mitos | Grand Paraguay",
     ),
     "en": dict(
         h1="Paraguay for Relocation",
@@ -244,7 +244,7 @@ LANDING = {
               "or are just curious run into the thousands, while clear, well-researched texts and videos in "
               "Russian are rare. This section closes that gap — a working reference you can come back to at "
               "different stages of the decision.",
-        title_tag="Paraguay for Relocation: Climate, Taxes, Banks, Visas, Myths | Grund Paraguay",
+        title_tag="Paraguay for Relocation: Climate, Taxes, Banks, Visas, Myths | Grand Paraguay",
     ),
     "de": dict(
         h1="Paraguay für Auswanderer",
@@ -257,7 +257,7 @@ LANDING = {
               "und Interessierten zählen in die Tausende, verständliche Texte und Videos auf Russisch dagegen "
               "sind rar. Dieser Abschnitt schließt diese Lücke — ein Nachschlagewerk, zu dem man in "
               "verschiedenen Phasen der Entscheidung zurückkehren kann.",
-        title_tag="Paraguay für Auswanderer: Klima, Steuern, Banken, Visa, Mythen | Grund Paraguay",
+        title_tag="Paraguay für Auswanderer: Klima, Steuern, Banken, Visa, Mythen | Grand Paraguay",
     ),
 }
 
@@ -408,10 +408,10 @@ def build_pochemu():
         }[lang]
         lead = DESC[lang]["pochemu-paragvay"]
         title_tag = {
-            "ru": "Почему Парагвай, а не Аргентина, Уругвай, Чили, Бразилия | Grund Paraguay",
-            "es": "Por qué Paraguay y no Argentina, Uruguay, Chile, Brasil | Grund Paraguay",
-            "en": "Why Paraguay, Not Argentina, Uruguay, Chile, Brazil | Grund Paraguay",
-            "de": "Warum Paraguay statt Argentinien, Uruguay, Chile, Brasilien | Grund Paraguay",
+            "ru": "Почему Парагвай, а не Аргентина, Уругвай, Чили, Бразилия | Grand Paraguay",
+            "es": "Por qué Paraguay y no Argentina, Uruguay, Chile, Brasil | Grand Paraguay",
+            "en": "Why Paraguay, Not Argentina, Uruguay, Chile, Brazil | Grand Paraguay",
+            "de": "Warum Paraguay statt Argentinien, Uruguay, Chile, Brasilien | Grand Paraguay",
         }[lang]
 
         head = POCHEMU_HEAD[lang]
@@ -721,10 +721,10 @@ def build_pochemu():
 
 H1_ZHIZN = {"ru": "Жизнь в Парагвае", "es": "Vida en Paraguay", "en": "Life in Paraguay", "de": "Leben in Paraguay"}
 TITLE_ZHIZN = {
-    "ru": "Жизнь в Парагвае: климат, Асунсьон, немецкие колонии юга | Grund Paraguay",
-    "es": "Vida en Paraguay: clima, Asunción, colonias alemanas del sur | Grund Paraguay",
-    "en": "Life in Paraguay: Climate, Asunción, German Colonies South | Grund Paraguay",
-    "de": "Leben in Paraguay: Klima, Asunción, deutsche Kolonien im Süden | Grund Paraguay",
+    "ru": "Жизнь в Парагвае: климат, Асунсьон, немецкие колонии юга | Grand Paraguay",
+    "es": "Vida en Paraguay: clima, Asunción, colonias alemanas del sur | Grand Paraguay",
+    "en": "Life in Paraguay: Climate, Asunción, German Colonies South | Grand Paraguay",
+    "de": "Leben in Paraguay: Klima, Asunción, deutsche Kolonien im Süden | Grand Paraguay",
 }
 
 ZHIZN_PROSE = {
@@ -891,10 +891,10 @@ H1_STZH = {
     "en": "How Much It Costs to Live in Paraguay", "de": "Was das Leben in Paraguay kostet",
 }
 TITLE_STZH = {
-    "ru": "Стоимость жизни в Парагвае: аренда, продукты, коммуналка | Grund Paraguay",
-    "es": "Costo de vida en Paraguay: alquiler, comida, servicios | Grund Paraguay",
-    "en": "Cost of Living in Paraguay: Rent, Food, Utilities | Grund Paraguay",
-    "de": "Lebenshaltungskosten in Paraguay: Miete, Essen, Nebenkosten | Grund Paraguay",
+    "ru": "Стоимость жизни в Парагвае: аренда, продукты, коммуналка | Grand Paraguay",
+    "es": "Costo de vida en Paraguay: alquiler, comida, servicios | Grand Paraguay",
+    "en": "Cost of Living in Paraguay: Rent, Food, Utilities | Grand Paraguay",
+    "de": "Lebenshaltungskosten in Paraguay: Miete, Essen, Nebenkosten | Grand Paraguay",
 }
 CALLOUT_LABEL = {"ru": "Методологическая оговорка", "es": "Aclaración metodológica",
                   "en": "Methodological note", "de": "Methodischer Hinweis"}
@@ -1030,10 +1030,10 @@ H1_NALOGI = {
     "en": "Taxes for Foreigners in Paraguay", "de": "Steuern für Ausländer in Paraguay",
 }
 TITLE_NALOGI = {
-    "ru": "Налоги в Парагвае для иностранцев: ставки IRE, IVA, IRP | Grund Paraguay",
-    "es": "Impuestos en Paraguay para extranjeros: IRE, IVA, IRP | Grund Paraguay",
-    "en": "Taxes in Paraguay for Foreigners: IRE, IVA, IRP Rates | Grund Paraguay",
-    "de": "Steuern in Paraguay für Ausländer: IRE, IVA, IRP | Grund Paraguay",
+    "ru": "Налоги в Парагвае для иностранцев: ставки IRE, IVA, IRP | Grand Paraguay",
+    "es": "Impuestos en Paraguay para extranjeros: IRE, IVA, IRP | Grand Paraguay",
+    "en": "Taxes in Paraguay for Foreigners: IRE, IVA, IRP Rates | Grand Paraguay",
+    "de": "Steuern in Paraguay für Ausländer: IRE, IVA, IRP | Grand Paraguay",
 }
 
 NALOGI_PROSE = {
@@ -1168,10 +1168,10 @@ H1_BANKI = {
     "en": "Banking, Accounts, and Money Transfers", "de": "Banken, Konten und Geldtransfers",
 }
 TITLE_BANKI = {
-    "ru": "Банки и переводы денег в Парагвае для россиян | Grund Paraguay",
-    "es": "Bancos y transferencias de dinero en Paraguay para rusos | Grund Paraguay",
-    "en": "Banking and Money Transfers in Paraguay for Russians | Grund Paraguay",
-    "de": "Banken und Geldtransfers in Paraguay für Russen | Grund Paraguay",
+    "ru": "Банки и переводы денег в Парагвае для россиян | Grand Paraguay",
+    "es": "Bancos y transferencias de dinero en Paraguay para rusos | Grand Paraguay",
+    "en": "Banking and Money Transfers in Paraguay for Russians | Grand Paraguay",
+    "de": "Banken und Geldtransfers in Paraguay für Russen | Grand Paraguay",
 }
 
 BANKI_PROSE = {
@@ -1320,10 +1320,10 @@ H1_VIZA = {
     "en": "Visa, Documents, and Entry", "de": "Visum, Dokumente und Einreise",
 }
 TITLE_VIZA = {
-    "ru": "Виза и документы для въезда в Парагвай из России | Grund Paraguay",
-    "es": "Visa y documentos para entrar a Paraguay desde Rusia | Grund Paraguay",
-    "en": "Visa and Documents to Enter Paraguay from Russia | Grund Paraguay",
-    "de": "Visum und Dokumente für die Einreise nach Paraguay | Grund Paraguay",
+    "ru": "Виза и документы для въезда в Парагвай из России | Grand Paraguay",
+    "es": "Visa y documentos para entrar a Paraguay desde Rusia | Grand Paraguay",
+    "en": "Visa and Documents to Enter Paraguay from Russia | Grand Paraguay",
+    "de": "Visum und Dokumente für die Einreise nach Paraguay | Grand Paraguay",
 }
 
 VIZA_PROSE = {
@@ -1492,10 +1492,10 @@ H1_MIFY = {
     "en": "Myths About Relocating to Paraguay", "de": "Mythen über den Umzug nach Paraguay",
 }
 TITLE_MIFY = {
-    "ru": "Мифы о переезде в Парагвай: 5 частых заблуждений | Grund Paraguay",
-    "es": "Mitos sobre mudarse a Paraguay: 5 ideas erróneas | Grund Paraguay",
-    "en": "Myths About Moving to Paraguay: 5 Common Misconceptions | Grund Paraguay",
-    "de": "Mythen über den Umzug nach Paraguay: 5 Irrtümer | Grund Paraguay",
+    "ru": "Мифы о переезде в Парагвай: 5 частых заблуждений | Grand Paraguay",
+    "es": "Mitos sobre mudarse a Paraguay: 5 ideas erróneas | Grand Paraguay",
+    "en": "Myths About Moving to Paraguay: 5 Common Misconceptions | Grand Paraguay",
+    "de": "Mythen über den Umzug nach Paraguay: 5 Irrtümer | Grand Paraguay",
 }
 QUOTE = {"ru": ("«", "»"), "es": ("«", "»"), "en": ("“", "”"), "de": ("„", "“")}
 MIFY_INTRO = {
@@ -1724,10 +1724,10 @@ def build_mify():
 H1_MEDITSINA = {"ru": "Медицина в Парагвае", "es": "Medicina en Paraguay",
                 "en": "Healthcare in Paraguay", "de": "Medizin in Paraguay"}
 TITLE_MEDITSINA = {
-    "ru": "Медицина в Парагвае: IPS, частная страховка, клиники | Grund Paraguay",
-    "es": "Medicina en Paraguay: IPS, seguro privado, clínicas | Grund Paraguay",
-    "en": "Healthcare in Paraguay: IPS, private insurance, clinics | Grund Paraguay",
-    "de": "Medizin in Paraguay: IPS, private Versicherung, Kliniken | Grund Paraguay",
+    "ru": "Медицина в Парагвае: IPS, частная страховка, клиники | Grand Paraguay",
+    "es": "Medicina en Paraguay: IPS, seguro privado, clínicas | Grand Paraguay",
+    "en": "Healthcare in Paraguay: IPS, private insurance, clinics | Grand Paraguay",
+    "de": "Medizin in Paraguay: IPS, private Versicherung, Kliniken | Grand Paraguay",
 }
 LEAD_MEDITSINA = {
     "ru": ("Как устроено здравоохранение в Парагвае для иностранца: три уровня системы, "
@@ -2184,10 +2184,10 @@ def build_meditsina():
 # design/rabota-v-paragvae-issledovanie.md (проект Cowork).
 
 TITLE_RABOTA = {
-    "ru": "Работа в Парагвае: документы для трудоустройства | Grund Paraguay",
-    "es": "Trabajo en Paraguay: documentos para el empleo | Grund Paraguay",
-    "en": "Working in Paraguay: Documents for Employment | Grund Paraguay",
-    "de": "Arbeiten in Paraguay: Dokumente für die Beschäftigung | Grund Paraguay",
+    "ru": "Работа в Парагвае: документы для трудоустройства | Grand Paraguay",
+    "es": "Trabajo en Paraguay: documentos para el empleo | Grand Paraguay",
+    "en": "Working in Paraguay: Documents for Employment | Grand Paraguay",
+    "de": "Arbeiten in Paraguay: Dokumente für die Beschäftigung | Grand Paraguay",
 }
 H1_RABOTA = {
     "ru": "Работа в Парагвае: как устроено официальное трудоустройство",
@@ -2665,10 +2665,10 @@ KARTA_CARD = {
 }
 
 TITLE_KARTA = {
-    "ru": "Карта Парагвая: где мы работаем, колонии и безопасность | Grund Paraguay",
-    "es": "Mapa de Paraguay: dónde trabajamos, colonias y seguridad | Grund Paraguay",
-    "en": "Map of Paraguay: Where We Work, Colonies and Safety | Grund Paraguay",
-    "de": "Karte von Paraguay: wo wir arbeiten, Kolonien und Sicherheit | Grund Paraguay",
+    "ru": "Карта Парагвая: где мы работаем, колонии и безопасность | Grand Paraguay",
+    "es": "Mapa de Paraguay: dónde trabajamos, colonias y seguridad | Grand Paraguay",
+    "en": "Map of Paraguay: Where We Work, Colonies and Safety | Grand Paraguay",
+    "de": "Karte von Paraguay: wo wir arbeiten, Kolonien und Sicherheit | Grand Paraguay",
 }
 H1_KARTA = {"ru": "Карта Парагвая", "es": "Mapa de Paraguay", "en": "Map of Paraguay", "de": "Karte von Paraguay"}
 LEAD_KARTA = {

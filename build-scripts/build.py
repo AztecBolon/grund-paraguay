@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Сборка мультиязычного статического сайта Grund Paraguay (ru/es/en/de).
+Сборка мультиязычного статического сайта Grand Paraguay (ru/es/en/de).
 Структура: /assets (общие), /ru/*.html, /es/*.html, /en/*.html, /de/*.html, / (языковой пикер).
 """
 import os, re, json
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # site root, one level above build-scripts/
 
-SITE_NAME = "Grund Paraguay"
+SITE_NAME = "Grand Paraguay"
 DOMAIN = "https://grandparaguay.com"
 LANGS = ["ru", "es", "en", "de"]
 DEFAULT_LANG = "ru"  # x-default / корневой редирект — первая целевая аудитория проекта
@@ -342,12 +342,9 @@ MENU_LABEL = {"ru": "Меню", "es": "Menú", "en": "Menu", "de": "Menü"}
 DOCS_LABEL = {"ru": "Документы", "es": "Documentos", "en": "Documents", "de": "Dokumente"}
 
 # контактные данные — язык-независимые, используются и в служебной строке хедера, и в подвале
-# (12.08.2026 — реальные реквизиты от заказчика: название, адрес, телефон, email. Telegram
-# заказчик не присылал — @grundparaguay остаётся тем же плейсхолдером, что был. Публичная пометка
-# об этом (FOOTER_DRAFT_NOTE) убрана 03.12.2026 при запуске на grandparaguay.com — вопрос открыт).
+# (12.08.2026 — реальные реквизиты от заказчика: название, адрес, телефон, email. Telegram-канал
+# так и не был подтверждён — 04.12.2026 убран с сайта по решению заказчика; связь — форма, email, телефон).
 CONTACT_PHONE = "+595 98 39 555 04"
-CONTACT_TELEGRAM_HANDLE = "@grundparaguay"
-CONTACT_TELEGRAM_URL = "https://t.me/grundparaguay"
 CONTACT_EMAIL = "office@fortuna-vida.com.py"
 CONTACT_LEGAL_NAME = "Fortuna Vida E.A.S."
 CONTACT_ADDRESS = "ETAPA 9009 San Isidro, 6000 Encarnación, Paraguay"
@@ -409,7 +406,6 @@ def header(lang, active_id):
   <div class="wrap">
     <div class="utility-contact">
       <a href="tel:{CONTACT_PHONE.replace(" ", "")}">{CONTACT_PHONE}</a>
-      <a href="{CONTACT_TELEGRAM_URL}">{CONTACT_TELEGRAM_HANDLE}</a>
       <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>
     </div>
     <div class="utility-right">
@@ -427,8 +423,8 @@ def header(lang, active_id):
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="{href_to('home', lang)}">
-      <img src="../assets/img/mark.png" alt="Grund Paraguay" width="80" height="80">
-      <span class="brand-word"><b>GRUND</b><span>PARAGUAY</span></span>
+      <img src="../assets/img/mark.png" alt="Grand Paraguay" width="80" height="80">
+      <span class="brand-word"><b>GRAND</b><span>PARAGUAY</span></span>
     </a>
     <button class="nav-toggle" aria-label="{MENU_LABEL[lang]}" aria-expanded="false" onclick="var n=document.getElementById('mainnav');var open=n.classList.toggle('open');this.setAttribute('aria-expanded',open);">☰</button>
     <nav class="main-nav" id="mainnav">
@@ -459,7 +455,7 @@ def footer(lang):
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <span class="brand-word"><b>GRUND</b><span>PARAGUAY</span></span>
+        <span class="brand-word"><b>GRAND</b><span>PARAGUAY</span></span>
         <p class="disclaimer">{disclaimer}</p>
       </div>
       <div>
@@ -477,7 +473,6 @@ def footer(lang):
       <div>
         <h4>{FOOTER_CONTACT_LABEL[lang]}</h4>
         <ul>
-          <li><a href="{CONTACT_TELEGRAM_URL}">Telegram: {CONTACT_TELEGRAM_HANDLE}</a></li>
           <li><a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a></li>
           <li>{CONTACT_PHONE}</li>
           <li>{FOOTER_HOURS[lang]}</li>
@@ -960,7 +955,6 @@ ORG_SCHEMA = {
         "addressLocality": "Encarnación",
         "addressCountry": "PY",
     },
-    "sameAs": ["https://t.me/grundparaguay"],
     "description": "Юридическое сопровождение переезда, резидентуры и бизнеса в Парагвае для русскоязычных клиентов."
 }
 

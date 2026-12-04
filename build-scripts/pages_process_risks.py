@@ -42,7 +42,7 @@ HONEST_SEAL = {
 
 PROCESS = {
 "ru": dict(
-    title="Сроки ВНЖ и гражданства Парагвая: таймлайн по нашему опыту | Grund Paraguay",
+    title="Сроки ВНЖ и гражданства Парагвая: таймлайн по нашему опыту | Grand Paraguay",
     description="Таймлайн переезда в Парагвай по нашему опыту: временная и постоянная резиденция, окно подачи документов и честный срок до гражданства — 7–8 лет, а не за один год.",
     h1="Процесс и сроки по опыту: от переезда до гражданства Парагвая",
     lead='Последовательность этапов на пути к постоянному статусу в Парагвае, без сокращений и без обещаний «оформим за неделю». Сроки ниже — по нашему опыту и официальным источникам; в конкретном случае они могут отличаться. Подробно о том, что входит в оформление каждого этапа, — на странице <a href="{uslugi}">«Услуги»</a>.',
@@ -64,7 +64,7 @@ PROCESS = {
     callout='Официально фиксированных нормативов по срокам рассмотрения самой заявки DNM (сколько именно занимает выдача Temporal или парагвайской <a href="{terminologiya}#cedula">Cédula</a> после подачи полного пакета) в открытых источниках на момент подготовки этого текста нет — это внутренняя административная практика, которая может меняться. Цифры на этой странице (около 8 недель на Temporal, в среднем 3–6 дней на RUC) — наш опыт, а не норматив: по каждому делу мы отслеживаем статус индивидуально и сообщаем клиенту актуальные сроки по мере продвижения.',
 ),
 "es": dict(
-    title="Plazos de residencia y ciudadanía en Paraguay: cronología según nuestra experiencia | Grund Paraguay",
+    title="Plazos de residencia y ciudadanía en Paraguay: cronología según nuestra experiencia | Grand Paraguay",
     description="Cronología de la mudanza a Paraguay según nuestra experiencia: residencia temporal y permanente, ventana para presentar documentos y el plazo honesto hasta la ciudadanía — 7 a 8 años, no en un año.",
     h1="Proceso y plazos según la experiencia: de la mudanza a la ciudadanía paraguaya",
     lead='La secuencia de etapas hacia el estatus permanente en Paraguay, sin atajos ni promesas de «lo tramitamos en una semana». Los plazos se basan en nuestra experiencia y en fuentes oficiales; en cada caso pueden variar. Los detalles de cada etapa están en la página <a href="{uslugi}">«Servicios»</a>.',
@@ -86,7 +86,7 @@ PROCESS = {
     callout='No existen normas oficiales fijadas sobre los plazos de tramitación de la solicitud ante la DNM (cuánto toma exactamente emitir la Temporal o la Cédula paraguaya (<a href="{terminologiya}#cedula">Cédula</a>) tras presentar el paquete completo) en fuentes abiertas al momento de preparar este texto — es una práctica administrativa interna que puede cambiar. Las cifras de esta página (unas 8 semanas para la Temporal, en promedio 3–6 días para el RUC) reflejan nuestra experiencia, no una norma: seguimos el estado de cada caso de forma individual e informamos al cliente los plazos vigentes a medida que avanza.',
 ),
 "en": dict(
-    title="Paraguay residency & citizenship timelines: based on our experience | Grund Paraguay",
+    title="Paraguay residency & citizenship timelines: based on our experience | Grand Paraguay",
     description="The timeline for moving to Paraguay, based on our experience: temporary and permanent residency, the filing window, and the honest timeline to citizenship — 7 to 8 years, not one year.",
     h1="Process & timelines from experience: from moving to Paraguayan citizenship",
     lead='The sequence of stages toward permanent status in Paraguay, with no shortcuts and no promises of "we\'ll handle it in a week." The timelines below are based on our experience and official sources; in an individual case they may vary. Details on what each stage involves are on the <a href="{uslugi}">"Services"</a> page.',
@@ -108,7 +108,7 @@ PROCESS = {
     callout='There are no officially fixed standards for how long the DNM takes to process an application itself (exactly how long it takes to issue Temporal status or a Paraguayan <a href="{terminologiya}#cedula">Cédula</a> after filing the full package) in open sources as of this writing — it\'s internal administrative practice that can change. The figures on this page (about 8 weeks for Temporal, 3–6 days on average for the RUC) reflect our experience, not an official standard: we track each case individually and tell clients the current timeline as it progresses.',
 ),
 "de": dict(
-    title="Fristen für Aufenthalt und Staatsbürgerschaft in Paraguay: Zeitachse nach Erfahrung | Grund Paraguay",
+    title="Fristen für Aufenthalt und Staatsbürgerschaft in Paraguay: Zeitachse nach Erfahrung | Grand Paraguay",
     description="Die Zeitachse für den Umzug nach Paraguay nach unserer Erfahrung: befristeter und unbefristeter Aufenthalt, das Antragsfenster und die ehrliche Frist bis zur Staatsbürgerschaft — 7 bis 8 Jahre, nicht ein Jahr.",
     h1="Prozess und Fristen nach Erfahrung: vom Umzug bis zur paraguayischen Staatsbürgerschaft",
     lead='Die Abfolge der Etappen auf dem Weg zum unbefristeten Status in Paraguay, ohne Abkürzungen und ohne Versprechen von „wir erledigen das in einer Woche\". Die Fristen unten beruhen auf unserer Erfahrung und offiziellen Quellen — im Einzelfall können sie abweichen. Details zu jeder Etappe finden Sie auf der Seite <a href="{uslugi}">„Leistungen"</a>.',
@@ -199,7 +199,7 @@ border_map_svg = lambda cap_lines: f'''
 
 RISKS = {
 "ru": dict(
-    title="Риски и трудности переезда в Парагвай: честный разбор | Grund Paraguay",
+    title="Риски и трудности переезда в Парагвай: честный разбор | Grand Paraguay",
     description="Мошенничество, денге, безопасность и регуляторные изменения 2026 года в Парагвае — честно, без запугивания и без замалчивания трудностей первого года.",
     h1="Честно о рисках и трудностях переезда в Парагвай",
     lead='Эта страница — не запугивание, а управление ожиданиями: то, что должно быть частью услуги с самого начала, а не выясняться постфактум. Если вы уже читали страницу <a href="{protsess}">«Процесс и сроки»</a> — здесь то же отношение к честности, только применительно к рискам, а не срокам.',
@@ -230,7 +230,7 @@ RISKS = {
     p_reg='С 6 июля 2026 года вступила в силу резолюция <a href="{terminologiya}#dnm">DNM</a> N° 407/2026 — более строгая проверка платёжеспособности по 12 категориям заявителей на Residencia Permanente. С 1 июля 2026 года также действуют новые государственные пошлины DNM (Decreto 6225/2026 и Resolución DNM N° 478/2026); эти пошлины ежегодно индексируются вместе с минимальным размером оплаты труда — то есть это не разовое повышение, а регулярно обновляемая величина, которую нужно проверять заново каждый год к 1 июля (актуальные суммы — на странице <a href="{stoimost}">«Стоимость и тарифы»</a>). Как индикатор общего направления политики: с 10 января 2026 года ужесточён въезд для граждан Венесуэлы (Decreto N° 5278/2026) — прямого отношения к гражданам России это решение не имеет, но показывает, что миграционная политика Парагвая в течение 2026 года в целом двигается в сторону более строгого контроля, а не либерализации. Это не повод для паники, но обоснованная причина не откладывать решение на неопределённый срок, если переезд уже рассматривается всерьёз — примеры того, как это выглядело для конкретных клиентов, в разделе <a href="{keisy}">«Кейсы и отзывы»</a>.',
 ),
 "es": dict(
-    title="Riesgos y dificultades de mudarse a Paraguay: un análisis honesto | Grund Paraguay",
+    title="Riesgos y dificultades de mudarse a Paraguay: un análisis honesto | Grand Paraguay",
     description="Fraude, dengue, seguridad y cambios regulatorios de 2026 en Paraguay — con honestidad, sin alarmismo y sin ocultar las dificultades del primer año.",
     h1="Honestamente sobre los riesgos y dificultades de mudarse a Paraguay",
     lead='Esta página no busca alarmar, sino gestionar expectativas: algo que debería ser parte del servicio desde el principio, no descubrirse después. Si ya leyó la página <a href="{protsess}">«Proceso y plazos»</a>, aquí aplicamos la misma honestidad, pero a los riesgos en lugar de los plazos.',
@@ -261,7 +261,7 @@ RISKS = {
     p_reg='El 6 de julio de 2026 entró en vigencia la resolución de la <a href="{terminologiya}#dnm">DNM</a> N.° 407/2026 — un control más estricto de solvencia para las 12 categorías de solicitantes de Residencia Permanente. Desde el 1 de julio de 2026 también rigen nuevas tasas estatales de la DNM (Decreto 6225/2026 y Resolución DNM N.° 478/2026); estas tasas se actualizan anualmente junto con el salario mínimo — es decir, no es un aumento puntual, sino un valor que se actualiza cada año y debe verificarse de nuevo cada 1 de julio (montos actuales en la página <a href="{stoimost}">«Costos y tarifas»</a>). Como indicador de la dirección general de la política: desde el 10 de enero de 2026 se endureció el ingreso para ciudadanos venezolanos (Decreto N.° 5278/2026) — esta decisión no tiene relación directa con los ciudadanos rusos, pero muestra que la política migratoria de Paraguay durante 2026 se mueve en general hacia un control más estricto, no hacia la liberalización. No es motivo de pánico, pero sí una razón fundada para no postergar la decisión indefinidamente si la mudanza ya se está considerando en serio — ejemplos de cómo fue esto para clientes concretos, en la sección <a href="{keisy}">«Casos y testimonios»</a>.',
 ),
 "en": dict(
-    title="Risks and difficulties of moving to Paraguay: an honest look | Grund Paraguay",
+    title="Risks and difficulties of moving to Paraguay: an honest look | Grand Paraguay",
     description="Fraud, dengue, safety, and 2026 regulatory changes in Paraguay — honestly, without scaremongering and without hiding first-year difficulties.",
     h1="Honestly: risks and difficulties of moving to Paraguay",
     lead='This page isn\'t meant to scare you — it\'s meant to manage expectations: something that should be part of the service from the start, not something you find out later. If you\'ve already read the <a href="{protsess}">"Process & Timeline"</a> page, this is the same commitment to honesty, applied to risks instead of timelines.',
@@ -292,7 +292,7 @@ RISKS = {
     p_reg='On July 6, 2026, <a href="{terminologiya}#dnm">DNM</a> resolution N° 407/2026 took effect — stricter financial-capacity checks across 12 applicant categories for Residencia Permanente. Since July 1, 2026, new DNM government fees have also applied (Decreto 6225/2026 and Resolución DNM N° 478/2026); these fees are indexed annually alongside the minimum wage — meaning this isn\'t a one-time hike but a regularly updated figure that needs re-checking every year around July 1 (current amounts are on the <a href="{stoimost}">"Pricing"</a> page). As an indicator of the broader policy direction: since January 10, 2026, entry has been tightened for Venezuelan citizens (Decreto N° 5278/2026) — this decision has no direct bearing on Russian citizens, but it shows that Paraguay\'s immigration policy in 2026 is generally moving toward tighter control, not liberalization. That\'s not a reason to panic, but it is a reasonable argument against putting off the decision indefinitely if a move is already being seriously considered — examples of how this played out for specific clients are in the <a href="{keisy}">"Case Studies"</a> section.',
 ),
 "de": dict(
-    title="Risiken und Schwierigkeiten beim Umzug nach Paraguay: ehrliche Betrachtung | Grund Paraguay",
+    title="Risiken und Schwierigkeiten beim Umzug nach Paraguay: ehrliche Betrachtung | Grand Paraguay",
     description="Betrug, Dengue, Sicherheit und regulatorische Änderungen 2026 in Paraguay — ehrlich, ohne Panikmache und ohne die Schwierigkeiten des ersten Jahres zu verschweigen.",
     h1="Ehrlich über Risiken und Schwierigkeiten beim Umzug nach Paraguay",
     lead='Diese Seite soll nicht abschrecken, sondern Erwartungen steuern: etwas, das von Anfang an Teil der Leistung sein sollte, nicht erst im Nachhinein auffallen. Wenn Sie bereits die Seite <a href="{protsess}">„Prozess und Fristen"</a> gelesen haben — hier gilt dieselbe Ehrlichkeit, nur bezogen auf Risiken statt auf Fristen.',

@@ -236,7 +236,7 @@ _COMPANY_SVG = {lang: _company_timing_svg(lang) for lang in ["ru", "es", "en", "
 PAGES = {
 "usluga-residencia": {
 "ru": dict(
-    title="Резидентура в Парагвае: Temporal → Permanente | Grund Paraguay",
+    title="Резидентура в Парагвае: Temporal → Permanente | Grand Paraguay",
     description="Как получить временную и постоянную резиденцию в Парагвае: документы по ст. 50 Ley 6984/22, 12 категорий DNM № 407/2026, статистика выданных резиденций и что нужно после получения статуса.",
     h1="Резидентура в Парагвае: от Temporal до Permanente",
     lead='Резидентура — вид на жительство в Парагвае, дающий право законно жить и работать в стране. Это не разовая услуга, а первый этап более длительного процесса: сначала временная (<a href="{terminologiya}#residencia-temporal">Residencia Temporal</a>, до 2 лет с продлением на такой же срок), затем — обычно через 2–5 лет — постоянная (<a href="{terminologiya}#residencia-permanente">Residencia Permanente</a>, на 10 лет с продлением). Мы проверяем комплект документов до подачи, а не после отказа.',
@@ -304,7 +304,7 @@ PAGES = {
 # ведёт на отдельную страницу «Begleitung und Compliance» (на DE она есть), а не на карточку
 # на «Услугах», как в RU-тексте, написанном до появления этой страницы.
 "de": dict(
-    title="Aufenthaltstitel in Paraguay: Temporal → Permanente | Grund Paraguay",
+    title="Aufenthaltstitel in Paraguay: Temporal → Permanente | Grand Paraguay",
     description="Wie man in Paraguay einen befristeten und unbefristeten Aufenthaltstitel erhält: Dokumente nach Art. 50 Ley 6984/22, 12 Kategorien der DNM-Resolution Nr. 407/2026, Statistik erteilter Aufenthaltstitel und was nach Erhalt des Status nötig ist.",
     h1="Aufenthaltstitel in Paraguay: von Temporal zu Permanente",
     lead='Der Aufenthaltstitel ist eine Aufenthaltserlaubnis in Paraguay, die das Recht gibt, legal im Land zu leben und zu arbeiten. Das ist keine einmalige Leistung, sondern die erste Etappe eines längeren Prozesses: zunächst der befristete (<a href="{terminologiya}#residencia-temporal">Residencia Temporal</a>, bis zu 2 Jahre mit Verlängerung um denselben Zeitraum), dann — meist nach 2–5 Jahren — der unbefristete (<a href="{terminologiya}#residencia-permanente">Residencia Permanente</a>, für 10 Jahre mit Verlängerung). Wir prüfen das Dokumentenpaket vor der Einreichung, nicht nach einer Ablehnung.',
@@ -375,7 +375,7 @@ PAGES = {
 },
 "usluga-investor": {
 "ru": dict(
-    title="Инвесторский путь в Парагвае: SUACE / Investor Pass | Grund Paraguay",
+    title="Инвесторский путь в Парагвае: SUACE / Investor Pass | Grand Paraguay",
     description="Прямой доступ к постоянной резиденции в Парагвае через инвестиции от 70 000 USD: сертификат инвестора (CIE) за 5 рабочих дней, резолюция MIC № 0283/2026, сравнение сроков со стандартным путём.",
     h1="Инвесторский путь: SUACE / Investor Pass",
     lead='Инвесторский путь — способ получить постоянную резиденцию напрямую, минуя временную: для инвестиций от 70 000 USD (производственная ветка, при бизнес-плане и создании 5 официальных рабочих мест) до 200 000 USD (недвижимость или финансовые инструменты) возможен прямой доступ к <a href="{terminologiya}#residencia-permanente">Residencia Permanente</a> без прохождения <a href="{terminologiya}#residencia-temporal">Residencia Temporal</a>.',
@@ -425,7 +425,7 @@ PAGES = {
 },
 "usluga-relocation": {
 "ru": dict(
-    title="Релокация организаций в Парагвай: компания, Maquila, резидентура команды | Grund Paraguay",
+    title="Релокация организаций в Парагвай: компания, Maquila, резидентура команды | Grand Paraguay",
     description="Комплекс услуг по переезду бизнеса в Парагвай: регистрация компании, льготный налоговый режим Maquila (1%) для экспортёров услуг, резидентура для команды, корпоративный счёт и комплаенс.",
     h1="Релокация организаций в Парагвай",
     lead='Релокация организации — не одна процедура, а пакет из нескольких уже отработанных услуг, собранных под задачу компании, а не физлица: регистрация юрлица, при необходимости — льготный налоговый режим <a href="{terminologiya}#maquila">Maquila</a>, резидентура для переезжающих сотрудников и открытие корпоративного счёта. Отдельной государственной процедуры «переезд компании» в Парагвае не существует — мы собираем её из механизмов, которые уже описаны на этом сайте по отдельности.',
@@ -520,7 +520,7 @@ PAGES = {
     final_cta="Оставить заявку на консультацию",
 ),
 "es": dict(
-    title="Relocalización de empresas a Paraguay: empresa, Maquila, residencia del equipo | Grund Paraguay",
+    title="Relocalización de empresas a Paraguay: empresa, Maquila, residencia del equipo | Grand Paraguay",
     description="Paquete de servicios para trasladar un negocio a Paraguay: registro de la empresa, régimen fiscal preferencial Maquila (1%) para exportadores de servicios, residencia para el equipo, cuenta corporativa y cumplimiento.",
     h1="Relocalización de empresas a Paraguay",
     lead='La relocalización de una empresa no es un único trámite, sino un paquete de varios servicios ya probados, armado para la necesidad de una empresa y no de una persona física: la inscripción de la persona jurídica, si corresponde, el régimen fiscal preferencial <a href="{terminologiya}#maquila">Maquila</a>, la residencia para los empleados que se trasladan y la apertura de una cuenta corporativa. En Paraguay no existe un trámite estatal independiente de «traslado de empresa» — lo armamos combinando mecanismos que ya están descritos por separado en este sitio.',
@@ -618,7 +618,7 @@ PAGES = {
     final_cta="Solicitar una consulta",
 ),
 "en": dict(
-    title="Relocating a business to Paraguay: company, Maquila, team residency | Grund Paraguay",
+    title="Relocating a business to Paraguay: company, Maquila, team residency | Grand Paraguay",
     description="A package of services for moving a business to Paraguay: company registration, the preferential Maquila tax regime (1%) for service exporters, residency for the team, a corporate account, and compliance.",
     h1="Relocating a business to Paraguay",
     lead='Relocating an organization isn\'t a single procedure — it\'s a package of several already-established services, put together for a company\'s needs rather than an individual\'s: registering the legal entity, the preferential <a href="{terminologiya}#maquila">Maquila</a> tax regime where it applies, residency for relocating employees, and opening a corporate bank account. There\'s no separate government procedure for "company relocation" in Paraguay — we assemble it from mechanisms already described separately on this site.',
@@ -711,7 +711,7 @@ PAGES = {
     final_cta="Request a consultation",
 ),
 "de": dict(
-    title="Unternehmensrelokation nach Paraguay: Firma, Maquila, Aufenthaltstitel fürs Team | Grund Paraguay",
+    title="Unternehmensrelokation nach Paraguay: Firma, Maquila, Aufenthaltstitel fürs Team | Grand Paraguay",
     description="Leistungspaket für den Umzug eines Unternehmens nach Paraguay: Firmengründung, steuerliches Vorzugsregime Maquila (1%) für Dienstleistungsexporteure, Aufenthaltstitel fürs Team, Firmenkonto und Compliance.",
     h1="Unternehmensrelokation nach Paraguay",
     lead='Die Relokation eines Unternehmens ist kein einzelnes Verfahren, sondern ein Paket aus mehreren bereits bewährten Leistungen, zusammengestellt für die Bedürfnisse eines Unternehmens, nicht einer Privatperson: die Eintragung der juristischen Person, bei Bedarf das steuerliche Vorzugsregime <a href="{terminologiya}#maquila">Maquila</a>, der Aufenthaltstitel für die umziehenden Mitarbeiter und die Eröffnung eines Firmenkontos. Ein eigenständiges staatliches Verfahren „Unternehmensumzug" gibt es in Paraguay nicht — wir stellen es aus Mechanismen zusammen, die auf dieser Website bereits einzeln beschrieben sind.',
@@ -812,7 +812,7 @@ PAGES = {
 },
 "usluga-medicina": {
 "ru": dict(
-    title="Медицинское сопровождение в Парагвае: переводчик у врача и подсказка по страховке | Grund Paraguay",
+    title="Медицинское сопровождение в Парагвае: переводчик у врача и подсказка по страховке | Grand Paraguay",
     description="Переводчик на приёме у врача с почасовой оплатой и подсказка по медицинской страховке в Парагвае — в том числе рекомендация типичных, распространённых страховщиков.",
     h1="Медицинское сопровождение в Парагвае",
     lead='Медицинское сопровождение у нас — это две вещи: переводчик на приёме у врача с почасовой оплатой и подсказка по медицинской страховке, включая рекомендацию типичных, распространённых страховщиков. Сам полис вы оформляете напрямую у страховой компании.',
@@ -861,7 +861,7 @@ PAGES = {
     final_cta="Оставить заявку на консультацию",
 ),
 "es": dict(
-    title="Asistencia médica en Paraguay: intérprete en la consulta y orientación sobre el seguro | Grund Paraguay",
+    title="Asistencia médica en Paraguay: intérprete en la consulta y orientación sobre el seguro | Grand Paraguay",
     description="Intérprete en la consulta médica con tarifa por hora y orientación sobre el seguro médico en Paraguay — incluida la recomendación de aseguradoras típicas y habituales.",
     h1="Asistencia médica en Paraguay",
     lead='Nuestra asistencia médica son dos cosas: un intérprete en la consulta médica, con tarifa por hora, y orientación sobre el seguro médico, incluida la recomendación de aseguradoras típicas y habituales. La póliza la contrata usted directamente con la aseguradora.',
@@ -911,7 +911,7 @@ PAGES = {
     final_cta="Solicitar una consulta",
 ),
 "en": dict(
-    title="Medical support in Paraguay: an interpreter at the doctor's and insurance pointers | Grund Paraguay",
+    title="Medical support in Paraguay: an interpreter at the doctor's and insurance pointers | Grand Paraguay",
     description="An interpreter at medical appointments, billed by the hour, and pointers on health insurance in Paraguay — including recommendations of typical, widely used insurers.",
     h1="Medical support in Paraguay",
     lead="Our medical support is two things: an interpreter at medical appointments, billed by the hour, and pointers on health insurance, including recommendations of typical, widely used insurers. You take out the policy directly with the insurer.",
@@ -960,7 +960,7 @@ PAGES = {
     final_cta="Request a consultation",
 ),
 "de": dict(
-    title="Medizinische Begleitung in Paraguay: Dolmetscher beim Arzt und Versicherungstipps | Grund Paraguay",
+    title="Medizinische Begleitung in Paraguay: Dolmetscher beim Arzt und Versicherungstipps | Grand Paraguay",
     description="Dolmetscher beim Arzttermin auf Stundenbasis und eine Orientierung zur Krankenversicherung in Paraguay — einschließlich Empfehlung typischer, verbreiteter Versicherer.",
     h1="Medizinische Begleitung in Paraguay",
     lead='Medizinische Begleitung heißt bei uns zwei Dinge: ein Dolmetscher beim Arzttermin, abgerechnet nach Stunden, und eine Orientierung zur Krankenversicherung — einschließlich der Empfehlung typischer, verbreiteter Versicherer. Die Police selbst schließen Sie direkt beim Versicherer ab.',
@@ -1014,7 +1014,7 @@ PAGES = {
 },
 "usluga-compliance": {
 "ru": dict(
-    title="Сопровождение и комплаенс в Парагвае: RUC и отчётность | Grund Paraguay",
+    title="Сопровождение и комплаенс в Парагвае: RUC и отчётность | Grand Paraguay",
     description="Абонентская услуга, которая держит статус резидента Парагвая в силе: регистрация RUC, регулярная налоговая отчётность и контроль срока перехода с Residencia Temporal на Permanente.",
     h1="Сопровождение и комплаенс",
     lead='Сопровождение и комплаенс — абонентская услуга, которая поддерживает статус резидента в силе на всём пути от временной резиденции к постоянной, чтобы он не был потерян из-за пропущенной отчётности.',
@@ -1066,7 +1066,7 @@ PAGES = {
     final_cta="Оставить заявку на консультацию",
 ),
 "es": dict(
-    title="Acompañamiento y cumplimiento en Paraguay: RUC y declaraciones | Grund Paraguay",
+    title="Acompañamiento y cumplimiento en Paraguay: RUC y declaraciones | Grand Paraguay",
     description="Servicio por suscripción que mantiene vigente el estatus de residente en Paraguay: inscripción del RUC, declaraciones tributarias regulares y seguimiento del plazo de Temporal a Permanente.",
     h1="Acompañamiento y cumplimiento",
     lead='El acompañamiento y cumplimiento es un servicio por suscripción que mantiene vigente el estatus de residente durante todo el camino de la temporal a la permanente, para que no se pierda por una declaración omitida.',
@@ -1118,7 +1118,7 @@ PAGES = {
     final_cta="Solicitar una consulta",
 ),
 "en": dict(
-    title="Ongoing Compliance in Paraguay: RUC and Tax Filings | Grund Paraguay",
+    title="Ongoing Compliance in Paraguay: RUC and Tax Filings | Grand Paraguay",
     description="A subscription service that keeps your Paraguayan resident status valid: RUC registration, regular tax filings, and tracking your timeline from Residencia Temporal to Permanente.",
     h1="Ongoing Compliance",
     lead="Ongoing compliance is a subscription service that keeps your resident status valid all the way from temporary to permanent, so it isn't lost over a missed filing.",
@@ -1169,7 +1169,7 @@ PAGES = {
     final_cta="Request a consultation",
 ),
 "de": dict(
-    title="Begleitung und Compliance in Paraguay: RUC und Meldungen | Grund Paraguay",
+    title="Begleitung und Compliance in Paraguay: RUC und Meldungen | Grand Paraguay",
     description="Abonnement-Leistung, die den Aufenthaltsstatus in Paraguay aufrechterhält: RUC-Registrierung, regelmäßige Steuermeldungen und Fristenkontrolle von Temporal zu Permanente.",
     h1="Begleitung und Compliance",
     lead="Begleitung und Compliance ist eine Abonnement-Leistung, die den Aufenthaltsstatus auf dem gesamten Weg von befristet zu unbefristet aufrechterhält, damit er nicht wegen einer versäumten Meldung verloren geht.",
@@ -1223,7 +1223,7 @@ PAGES = {
 },
 "usluga-citizenship": {
 "ru": dict(
-    title="Гражданство Парагвая: сроки, экзамен, стоимость | Grund Paraguay",
+    title="Гражданство Парагвая: сроки, экзамен, стоимость | Grand Paraguay",
     description="Натурализация в Парагвае коротко: подача через 3–5 лет при наличии Cédula, экзамен на знание основ государства на испанском, госпошлина ₲ 43 051, сопровождение с адвокатом — ориентировочно от 5000 USD.",
     h1="Гражданство Парагвая",
     lead='Гражданство Парагвая — статус, который даёт паспорт с безвизовым доступом примерно в 145 стран (Henley Passport Index) и более устойчивое правовое положение, чем резиденция.',
@@ -1269,7 +1269,7 @@ PAGES = {
     final_cta="Оставить заявку на консультацию",
 ),
 "es": dict(
-    title="Ciudadanía paraguaya: plazos, examen, costo | Grund Paraguay",
+    title="Ciudadanía paraguaya: plazos, examen, costo | Grand Paraguay",
     description="La naturalización en Paraguay en breve: solicitud a los 3–5 años con Cédula, examen sobre los fundamentos del Estado en español, arancel de ₲ 43.051, acompañamiento con abogado desde unos 5000 USD.",
     h1="Ciudadanía paraguaya",
     lead='La ciudadanía paraguaya otorga un pasaporte con acceso sin visa a unos 145 países (Henley Passport Index) y un estatus jurídico más estable que la residencia.',
@@ -1315,7 +1315,7 @@ PAGES = {
     final_cta="Solicitar una consulta",
 ),
 "en": dict(
-    title="Paraguayan Citizenship: Timeline, Exam, Cost | Grund Paraguay",
+    title="Paraguayan Citizenship: Timeline, Exam, Cost | Grand Paraguay",
     description="Naturalization in Paraguay in brief: apply after 3–5 years with a Cédula, an exam on the fundamentals of the state in Spanish, a ₲43,051 government fee, support with a lawyer from about 5,000 USD.",
     h1="Paraguayan Citizenship",
     lead="Paraguayan citizenship grants a passport with visa-free access to roughly 145 countries (Henley Passport Index) and a more stable legal status than residency.",
@@ -1360,7 +1360,7 @@ PAGES = {
     final_cta="Request a consultation",
 ),
 "de": dict(
-    title="Paraguayische Staatsbürgerschaft: Fristen, Prüfung, Kosten | Grund Paraguay",
+    title="Paraguayische Staatsbürgerschaft: Fristen, Prüfung, Kosten | Grand Paraguay",
     description="Einbürgerung in Paraguay kurz erklärt: Antrag nach 3–5 Jahren mit Cédula, Staatsbürgerschaftskunde-Test auf Spanisch, staatliche Gebühr ₲ 43.051, Begleitung mit Anwalt ab etwa 5000 USD.",
     h1="Paraguayische Staatsbürgerschaft",
     lead="Die paraguayische Staatsbürgerschaft verleiht einen Reisepass mit visumfreiem Zugang zu rund 145 Ländern (Henley Passport Index) und einen stabileren Rechtsstatus als der Aufenthaltstitel.",
@@ -1409,7 +1409,7 @@ PAGES = {
 },
 "usluga-realestate": {
 "ru": dict(
-    title="Проверка и покупка недвижимости в Парагвае: due diligence | Grund Paraguay",
+    title="Проверка и покупка недвижимости в Парагвае: due diligence | Grand Paraguay",
     description="Due diligence по конкретному объекту недвижимости в Парагвае: цепочка документов, риск lote agrario, escribano, удалённая доверенность и ежегодный Impuesto Inmobiliario.",
     h1="Проверка и покупка недвижимости",
     lead='Проверка и покупка недвижимости — услуга due diligence по конкретному объекту, которая защищает от переплаты и от скрытых рисков сделки. Мы не ведём каталог объектов: конкретную сделку проверяет наш партнёр на месте, а мы координируем процесс.',
@@ -1468,7 +1468,7 @@ PAGES = {
     final_cta="Оставить заявку на консультацию",
 ),
 "es": dict(
-    title="Verificación y compra de inmuebles en Paraguay: due diligence | Grund Paraguay",
+    title="Verificación y compra de inmuebles en Paraguay: due diligence | Grand Paraguay",
     description="Due diligence sobre un inmueble concreto en Paraguay: cadena de títulos, riesgo de lote agrario, escribano, poder a distancia e Impuesto Inmobiliario anual.",
     h1="Verificación y compra de inmuebles",
     lead='La verificación y compra de inmuebles es un servicio de due diligence sobre una propiedad concreta, que protege de sobrepagar o de riesgos ocultos en la operación. No manejamos un catálogo de propiedades: la operación concreta la verifica nuestro socio en el lugar, y nosotros coordinamos el proceso.',
@@ -1528,7 +1528,7 @@ PAGES = {
     final_cta="Solicitar una consulta",
 ),
 "en": dict(
-    title="Real Estate Verification & Purchase in Paraguay: Due Diligence | Grund Paraguay",
+    title="Real Estate Verification & Purchase in Paraguay: Due Diligence | Grand Paraguay",
     description="Due diligence on a specific property in Paraguay: chain of title, lote agrario risk, escribano, remote power of attorney, and the annual Impuesto Inmobiliario.",
     h1="Real Estate Verification & Purchase",
     lead="Real estate verification & purchase is a due-diligence service on a specific property, protecting you from overpaying or from hidden risks in the deal. We don't run a listings catalog: the specific deal is checked by our partner on the ground, and we coordinate the process.",
@@ -1588,7 +1588,7 @@ PAGES = {
     final_cta="Request a consultation",
 ),
 "de": dict(
-    title="Prüfung und Kauf von Immobilien in Paraguay: Due Diligence | Grund Paraguay",
+    title="Prüfung und Kauf von Immobilien in Paraguay: Due Diligence | Grand Paraguay",
     description="Due Diligence für ein konkretes Objekt in Paraguay: Eigentumskette, Risiko lote agrario, escribano, Fernvollmacht und die jährliche Impuesto Inmobiliario.",
     h1="Prüfung und Kauf von Immobilien",
     lead="Prüfung und Kauf von Immobilien ist eine Due-Diligence-Leistung für ein konkretes Objekt, die vor Überzahlung und vor verdeckten Risiken des Geschäfts schützt. Wir führen keinen Objektkatalog: Das konkrete Geschäft prüft unser Partner vor Ort, wir koordinieren den Ablauf.",
@@ -1651,7 +1651,7 @@ PAGES = {
 },
 "usluga-company": {
 "ru": dict(
-    title="Открытие компании в Парагвае: EAS, S.A., S.R.L. | Grund Paraguay",
+    title="Открытие компании в Парагвае: EAS, S.A., S.R.L. | Grand Paraguay",
     description="Регистрация юрлица в Парагвае: EAS через SUACE до 72 рабочих часов, S.A. 8–30 дней, S.R.L. 15–30 дней, требование Cédula для представителя EAS.",
     h1="Открытие компании (EAS/SRL)",
     lead='Открытие компании — регистрация юридического лица в Парагвае, которое даёт возможность вести бизнес легально: выставлять счета, нанимать сотрудников и открывать банковский счёт на компанию.',
@@ -1699,7 +1699,7 @@ PAGES = {
     final_cta="Оставить заявку на консультацию",
 ),
 "es": dict(
-    title="Apertura de empresa en Paraguay: EAS, S.A., S.R.L. | Grund Paraguay",
+    title="Apertura de empresa en Paraguay: EAS, S.A., S.R.L. | Grand Paraguay",
     description="Constitución de una persona jurídica en Paraguay: EAS por SUACE hasta 72 horas hábiles, S.A. 8–30 días, S.R.L. 15–30 días, requisito de Cédula para el representante de la EAS.",
     h1="Apertura de empresa (EAS/SRL)",
     lead='La apertura de empresa es la inscripción de una persona jurídica en Paraguay, que permite operar legalmente: facturar, contratar personal y abrir una cuenta bancaria a nombre de la empresa.',
@@ -1747,7 +1747,7 @@ PAGES = {
     final_cta="Solicitar una consulta",
 ),
 "en": dict(
-    title="Company Formation in Paraguay: EAS, S.A., S.R.L. | Grund Paraguay",
+    title="Company Formation in Paraguay: EAS, S.A., S.R.L. | Grand Paraguay",
     description="Registering a legal entity in Paraguay: EAS via SUACE in up to 72 business hours, S.A. 8–30 days, S.R.L. 15–30 days, the Cédula requirement for an EAS representative.",
     h1="Company Formation (EAS/SRL)",
     lead="Company formation is registering a legal entity in Paraguay, which lets you do business legally: issue invoices, hire staff, and open a bank account in the company's name.",
@@ -1795,7 +1795,7 @@ PAGES = {
     final_cta="Request a consultation",
 ),
 "de": dict(
-    title="Unternehmensgründung in Paraguay: EAS, S.A., S.R.L. | Grund Paraguay",
+    title="Unternehmensgründung in Paraguay: EAS, S.A., S.R.L. | Grand Paraguay",
     description="Eintragung einer juristischen Person in Paraguay: EAS über SUACE bis zu 72 Werkstunden, S.A. 8–30 Tage, S.R.L. 15–30 Tage, Cédula-Pflicht für den EAS-Vertreter.",
     h1="Unternehmensgründung (EAS/SRL)",
     lead="Die Unternehmensgründung ist die Eintragung einer juristischen Person in Paraguay, die es ermöglicht, legal Geschäfte zu tätigen: Rechnungen zu stellen, Personal einzustellen und ein Firmenkonto zu eröffnen.",
@@ -1845,7 +1845,7 @@ PAGES = {
 },
 "usluga-business": {
 "ru": dict(
-    title="Покупка и продажа бизнеса в Парагвае | Grund Paraguay",
+    title="Покупка и продажа бизнеса в Парагвае | Grand Paraguay",
     description="Сопровождение сделки купли-продажи готового бизнеса в Парагвае: независимая оценка, проверка предложения, сопровождение передачи — на непрозрачном рынке без стандартной статистики.",
     h1="Покупка и продажа бизнеса",
     lead='Покупка и продажа бизнеса — сопровождение сделки для тех, кто хочет войти в дело через готовую компанию или выйти из своей, а не запускать регистрацию с нуля.',
@@ -1883,7 +1883,7 @@ PAGES = {
     final_cta="Оставить заявку на консультацию",
 ),
 "es": dict(
-    title="Compra y venta de empresas en Paraguay | Grund Paraguay",
+    title="Compra y venta de empresas en Paraguay | Grand Paraguay",
     description="Acompañamiento de la compraventa de una empresa en marcha en Paraguay: valuación independiente, verificación de la oferta, acompañamiento en la transferencia — en un mercado opaco sin estadística estándar.",
     h1="Compra y venta de empresas",
     lead='La compra y venta de empresas es el acompañamiento de una operación para quienes prefieren entrar a un negocio ya en marcha o salir del propio, en lugar de registrar uno desde cero.',
@@ -1921,7 +1921,7 @@ PAGES = {
     final_cta="Solicitar una consulta",
 ),
 "en": dict(
-    title="Buying & Selling a Business in Paraguay | Grund Paraguay",
+    title="Buying & Selling a Business in Paraguay | Grand Paraguay",
     description="Deal support for buying or selling a running business in Paraguay: independent valuation, offer verification, handover support — in an opaque market with no standard statistics.",
     h1="Buying & Selling a Business",
     lead="Buying & selling a business is deal support for those who'd rather step into a running company or exit their own, instead of registering one from scratch.",
@@ -1958,7 +1958,7 @@ PAGES = {
     final_cta="Request a consultation",
 ),
 "de": dict(
-    title="Kauf und Verkauf von Unternehmen in Paraguay | Grund Paraguay",
+    title="Kauf und Verkauf von Unternehmen in Paraguay | Grand Paraguay",
     description="Begleitung beim Kauf oder Verkauf eines laufenden Unternehmens in Paraguay: unabhängige Bewertung, Prüfung des Angebots, Begleitung der Übergabe — auf einem intransparenten Markt ohne Standardstatistik.",
     h1="Kauf und Verkauf von Unternehmen",
     lead="Kauf und Verkauf von Unternehmen ist die Begleitung einer Transaktion für alle, die lieber in ein laufendes Unternehmen einsteigen oder aus dem eigenen aussteigen möchten, statt eines von Grund auf neu zu registrieren.",

@@ -101,26 +101,26 @@ DOCS_SUBCHILDREN = {"dokumenty": ["dok-temporal", "dok-permanente", "dok-investo
 
 SITEMAP = {
 "ru": dict(
-    title="Карта сайта — все страницы Grund Paraguay",
-    description="Полный список разделов и страниц сайта Grund Paraguay со ссылками — быстрый способ найти нужный раздел.",
+    title="Карта сайта — все страницы Grand Paraguay",
+    description="Полный список разделов и страниц сайта Grand Paraguay со ссылками — быстрый способ найти нужный раздел.",
     h1="Карта сайта",
     lead="Полный список разделов и страниц сайта — если не получилось найти нужное через меню.",
 ),
 "es": dict(
-    title="Mapa del sitio — todas las páginas de Grund Paraguay",
-    description="Lista completa de las secciones y páginas del sitio de Grund Paraguay con enlaces — una forma rápida de encontrar lo que busca.",
+    title="Mapa del sitio — todas las páginas de Grand Paraguay",
+    description="Lista completa de las secciones y páginas del sitio de Grand Paraguay con enlaces — una forma rápida de encontrar lo que busca.",
     h1="Mapa del sitio",
     lead="Lista completa de las secciones y páginas del sitio — por si no encontró lo que buscaba a través del menú.",
 ),
 "en": dict(
-    title="Sitemap — all Grund Paraguay pages",
-    description="A complete list of Grund Paraguay's sections and pages with links — a quick way to find what you're looking for.",
+    title="Sitemap — all Grand Paraguay pages",
+    description="A complete list of Grand Paraguay's sections and pages with links — a quick way to find what you're looking for.",
     h1="Sitemap",
     lead="A complete list of the site's sections and pages — in case the menu didn't get you where you needed.",
 ),
 "de": dict(
-    title="Seitenübersicht — alle Seiten von Grund Paraguay",
-    description="Vollständige Liste der Bereiche und Seiten von Grund Paraguay mit Links — ein schneller Weg, um das Gesuchte zu finden.",
+    title="Seitenübersicht — alle Seiten von Grand Paraguay",
+    description="Vollständige Liste der Bereiche und Seiten von Grand Paraguay mit Links — ein schneller Weg, um das Gesuchte zu finden.",
     h1="Seitenübersicht",
     lead="Vollständige Liste der Bereiche und Seiten der Website — falls Sie über das Menü nicht gefunden haben, was Sie suchten.",
 ),

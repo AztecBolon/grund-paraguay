@@ -19,8 +19,8 @@ def L(lang):
 
 HUB = {
 "ru": dict(
-    title="Как мы работаем: процесс, сроки и риски | Grund Paraguay",
-    description="Как устроена работа с Grund Paraguay: пошаговый процесс от заявки до резидентства и честный разбор рисков и трудностей переезда в Парагвай.",
+    title="Как мы работаем: процесс, сроки и риски | Grand Paraguay",
+    description="Как устроена работа с Grand Paraguay: пошаговый процесс от заявки до резидентства и честный разбор рисков и трудностей переезда в Парагвай.",
     h1="Как мы работаем",
     lead="Два раздела, которые вместе отвечают на вопрос «чего реально ждать от работы с нами»: пошаговая дорожная карта с честными сроками и прямой разговор о рисках и трудностях, с которыми сталкиваются переезжающие — без нагнетания, но и без замалчивания.",
     card1_title="Процесс и сроки",
@@ -30,8 +30,8 @@ HUB = {
     more="Подробнее →",
 ),
 "es": dict(
-    title="Cómo trabajamos: proceso, plazos y riesgos | Grund Paraguay",
-    description="Cómo es trabajar con Grund Paraguay: hoja de ruta paso a paso hacia la residencia y un análisis honesto de los riesgos de mudarse a Paraguay.",
+    title="Cómo trabajamos: proceso, plazos y riesgos | Grand Paraguay",
+    description="Cómo es trabajar con Grand Paraguay: hoja de ruta paso a paso hacia la residencia y un análisis honesto de los riesgos de mudarse a Paraguay.",
     h1="Cómo trabajamos",
     lead="Dos secciones que juntas responden a la pregunta «qué esperar realmente de trabajar con nosotros»: una hoja de ruta paso a paso con plazos honestos, y una conversación directa sobre los riesgos y dificultades que enfrentan quienes se mudan — sin alarmismo, pero sin ocultar nada.",
     card1_title="Proceso y plazos",
@@ -41,8 +41,8 @@ HUB = {
     more="Más →",
 ),
 "en": dict(
-    title="How We Work: Process, Timeline & Risks | Grund Paraguay",
-    description="How working with Grund Paraguay actually works: a step-by-step roadmap to residency and an honest look at the risks of relocating to Paraguay.",
+    title="How We Work: Process, Timeline & Risks | Grand Paraguay",
+    description="How working with Grand Paraguay actually works: a step-by-step roadmap to residency and an honest look at the risks of relocating to Paraguay.",
     h1="How We Work",
     lead="Two sections that together answer the question «what to actually expect from working with us»: a step-by-step roadmap with honest timelines, and a direct conversation about the risks and difficulties people relocating actually face — without alarmism, but without hiding anything either.",
     card1_title="Process & Timeline",
@@ -52,8 +52,8 @@ HUB = {
     more="Learn more →",
 ),
 "de": dict(
-    title="Wie wir arbeiten: Prozess, Fristen und Risiken | Grund Paraguay",
-    description="Wie die Zusammenarbeit mit Grund Paraguay abläuft: ein Schritt-für-Schritt-Fahrplan bis zur Aufenthaltsgenehmigung und eine ehrliche Betrachtung der Risiken eines Umzugs nach Paraguay.",
+    title="Wie wir arbeiten: Prozess, Fristen und Risiken | Grand Paraguay",
+    description="Wie die Zusammenarbeit mit Grand Paraguay abläuft: ein Schritt-für-Schritt-Fahrplan bis zur Aufenthaltsgenehmigung und eine ehrliche Betrachtung der Risiken eines Umzugs nach Paraguay.",
     h1="Wie wir arbeiten",
     lead="Zwei Bereiche, die gemeinsam die Frage beantworten, was man von der Zusammenarbeit mit uns wirklich erwarten kann: ein Schritt-für-Schritt-Fahrplan mit ehrlichen Fristen und ein direktes Gespräch über die Risiken und Schwierigkeiten, denen Umziehende tatsächlich begegnen — ohne Panikmache, aber auch ohne etwas zu verschweigen.",
     card1_title="Prozess und Fristen",
