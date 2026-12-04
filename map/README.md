@@ -10,7 +10,7 @@
 - `data/build/` — нормализованные данные (единая схема, поля источника/лицензии/даты/зоны обязательны).
 - `pipeline/` — скрипты выгрузки и нормализации (этап 1), тайлы и поисковые индексы карты (этап 3).
 - `site/` — публикуемый сайт: `ru/`, `es/`, `assets/`, `index.html`, `sitemap.xml`, `robots.txt`.
-  `site/build-scripts/` — генератор (по образцу build.py Grund Paraguay); на хостинг не выкладывается.
+  `site/build-scripts/` — генератор (по образцу build.py Grand Paraguay); на хостинг не выкладывается.
 - `docs/` — решения, скриншоты проверок.
 
 ## Локальный запуск (Windows, одной командой)
@@ -61,14 +61,14 @@ OSM (ODbL) хранится отдельным слоем; дедупликац�
 `osm_id ↔ overture_id ↔ id госреестра`, без слияния записей; всё производное от OSM публикуется
 открыто под ODbL. Госданные — Декрет 4064/2015, ст. 38 (источник + дата, без впечатления официальности).
 
-## Раздел «Иммигрантам» и связь с Grund Paraguay (этап 6)
+## Раздел «Иммигрантам» и связь с Grand Paraguay (этап 6)
 
 - Данные — `data/curation/inmigrantes.json` (вручную, у каждой записи источник и дата) и
   `data/curation/horarios-terminal-encarnacion.csv` (расписание автовокзала с сайта муниципалитета).
   Страницы — `site/build-scripts/pages_inmigrantes.py`. Нотариусы — рубрика `escribanias` городов.
 - Рекламный блок: `AD_SLOTS` в `build.py` (выключен; предпросмотр мест — `site/_dev/reklama.html`).
-- Сайт Grund: модуль `map_link.py` в его `build-scripts` генерируется `python3 tools/export_grund_map.py <build-scripts Grund>`.
-  Блоки на сайте Grund включаются флагом `MAP_LIVE = True` в `map_link.py` после публикации карты.
+- Сайт Grand: модуль `map_link.py` в его `build-scripts` генерируется `python3 tools/export_grund_map.py <build-scripts Grand>`.
+  Блоки на сайте Grand включаются флагом `MAP_LIVE = True` в `map_link.py` после публикации карты.
 
 ## Здания Google Open Buildings и открытые данные (13–15.10.2026)
 

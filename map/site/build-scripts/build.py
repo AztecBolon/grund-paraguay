@@ -3,9 +3,9 @@
 """
 Сборка статического сайта «Карта Парагвая» (map.grandparaguay.com), RU + ES.
 
-Устроено по образцу build.py сайта Grund Paraguay: общие помощники (slug/href_to,
+Устроено по образцу build.py сайта Grand Paraguay: общие помощники (slug/href_to,
 шапка, подвал, page()) здесь, каждая группа страниц — свой pages_*.py, выход —
-на уровень выше build-scripts/ (корень site/). Отличия от Grund:
+на уровень выше build-scripts/ (корень site/). Отличия от Grand:
   - есть общий раннер build_all.py (одна команда сборки);
   - флаг INDEXING: False ставит всем страницам noindex,follow (сейчас True);
   - шрифты самохостятся (assets/fonts), без Google Fonts — см. FONT_FACES ниже.
@@ -25,7 +25,7 @@ INDEXING = True       # False — все страницы noindex,follow (реш
 BUILD_DATE = "2026-10-05"
 
 # ------------------------------------------------------------------ slugs ----
-# Служебные страницы — свой slug на каждом языке (как у Grund). Страницы территорий
+# Служебные страницы — свой slug на каждом языке (как у Grand). Страницы территорий
 # (этап 2) получат общие slug'и из оригинальных названий: /ru/itapua/encarnacion/.
 SLUGS = {
     "home":      {"ru": "index.html",    "es": "index.html"},

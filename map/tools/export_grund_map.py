@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Этап 6: модуль для сайта Grund Paraguay — ссылки на карту и контурная карта департаментов.
+"""Этап 6: модуль для сайта Grand Paraguay — ссылки на карту и контурная карта департаментов.
 
-  python3 tools/export_grund_map.py <путь к build-scripts Grund>  →  <...>/map_link.py
+  python3 tools/export_grund_map.py <путь к build-scripts Grand>  →  <...>/map_link.py
 
 Пути департаментов — из той же мини-карты страны, что и на map.grandparaguay.com (INE, Decreto 4064/2015).
-На сайте Grund блоки выводятся, только когда MAP_LIVE = True (карта опубликована) — до этого ссылки
+На сайте Grand блоки выводятся, только когда MAP_LIVE = True (карта опубликована) — до этого ссылки
 вели бы на несуществующий сайт."""
 import gzip, json, os, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

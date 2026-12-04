@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Проверка внутренних ссылок и якорей по всему собранному сайту.
-Перенесено из check_links.py Grund Paraguay; добавлено: ссылки на папку («ru/»)
+Перенесено из check_links.py Grand Paraguay; добавлено: ссылки на папку («ru/»)
 разрешаются в index.html, url(...) в CSS проверяются на существование файлов."""
 import os, re, sys
 

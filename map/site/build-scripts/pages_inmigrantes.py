@@ -11,7 +11,7 @@ data/curation/horarios-terminal-encarnacion.csv (расписание с сай�
   /ru/immigrantam/<группа>/             страница группы        /es/inmigrantes/<grupo>/
   /ru/immigrantam/avtobusy/raspisanie-enkarnasion/  расписание автовокзала Энкарнасьона
 Правила: адреса, часы и телефоны — как в источнике (по-испански), с датой источника; точка на карте —
-из OSM или приблизительно по перекрёстку из адреса (так и подписано); тексты услуг Grund не дублируются —
+из OSM или приблизительно по перекрёстку из адреса (так и подписано); тексты услуг Grand не дублируются —
 только ссылки на страницы grandparaguay.com.
 """
 import csv, json, os, html
@@ -36,9 +36,9 @@ GROUPS = {  # ключ: (slug ru, slug es, иконка)
 GROUP_ORDER = list(GROUPS)
 SCHED_SLUG = {"ru": "raspisanie-enkarnasion/", "es": "horarios-encarnacion/"}
 
-# Ссылки на сайт Grund Paraguay: только адрес страницы и короткая подпись, без пересказа услуг.
+# Ссылки на сайт Grand Paraguay: только адрес страницы и короткая подпись, без пересказа услуг.
 GRUND = "https://grandparaguay.com"
-GRUND_PAGES = {  # page_id Grund: {язык: slug}; без ES-версии — ссылка не ставится на ES-странице
+GRUND_PAGES = {  # page_id Grand: {язык: slug}; без ES-версии — ссылка не ставится на ES-странице
     "uslugi": {"ru": "uslugi.html", "es": "servicios.html"},
     "usluga-residencia": {"ru": "rezidentura.html"},
     "dokumenty": {"ru": "dokumenty-po-programmam.html", "es": "documentos-por-programa.html"},
@@ -51,7 +51,7 @@ GRUND_PAGES = {  # page_id Grund: {язык: slug}; без ES-версии — �
     "kontakty": {"ru": "kontakty.html", "es": "contacto.html"},
 }
 GRUND_LABEL = {
-    "uslugi": ("Все услуги Grund Paraguay", "Todos los servicios de Grund Paraguay"),
+    "uslugi": ("Все услуги Grand Paraguay", "Todos los servicios de Grand Paraguay"),
     "usluga-residencia": ("Оформление резиденции", None),
     "dokumenty": ("Документы по программам резиденции", "Documentos por programa de residencia"),
     "dok-temporal": ("Документы для временной резиденции", "Documentos para la residencia temporal"),
@@ -120,7 +120,7 @@ T = {
         "mre_addr": "Источники расходятся: МИД Парагвая называет центральный офис на Alberdi esquina Haedo, а Гаагская конференция (HCCH) и страница полиции — 14 de Mayo между Estrella и Palma. Уточняйте перед визитом.",
         "enc_pdf": "У муниципалитета есть и PDF с расписанием 2023 года — в нём 120 отправлений. Ниже — более свежая таблица со страницы муниципалитета (обновлена 08.04.2025).",
     },
-    grund_h="Чем поможет Grund Paraguay", grund_note="Grund Paraguay — компания, которая сопровождает переезд в Парагвай; этот справочник — её проект. Ссылки ведут на сайт компании.",
+    grund_h="Чем поможет Grand Paraguay", grund_note="Grand Paraguay — компания, которая сопровождает переезд в Парагвай; этот справочник — её проект. Ссылки ведут на сайт компании.",
     disclaimer="Справочник не официальный и не заменяет консультацию. Данные собраны из открытых источников и могут устареть — уточняйте у учреждения перед визитом.",
     open_group="Открыть раздел →", items_n="записей", cities_h="По городам", city_link="{n} {w} — список", census="по переписи 2022 (INE) в дистрикте {n} {w}",
     banks_cities="Все банки и обменники по городам", sched_h="Расписание отправлений из Энкарнасьона",
@@ -174,7 +174,7 @@ T = {
         "mre_addr": "Las fuentes no coinciden: el MRE indica la sede central en Alberdi esquina Haedo; la HCCH y la página de la Policía, en 14 de Mayo entre Estrella y Palma. Confirmá antes de ir.",
         "enc_pdf": "La Municipalidad también publica un PDF con el horario 2023 (120 salidas). Abajo, la tabla más reciente de su página (actualizada el 08/04/2025).",
     },
-    grund_h="Cómo ayuda Grund Paraguay", grund_note="Grund Paraguay acompaña mudanzas al Paraguay; esta guía es un proyecto de la empresa. Los enlaces llevan a su sitio.",
+    grund_h="Cómo ayuda Grand Paraguay", grund_note="Grand Paraguay acompaña mudanzas al Paraguay; esta guía es un proyecto de la empresa. Los enlaces llevan a su sitio.",
     disclaimer="Esta guía no es oficial ni reemplaza el asesoramiento profesional. Los datos provienen de fuentes abiertas y pueden cambiar: confirmá con la institución antes de ir.",
     open_group="Abrir sección →", items_n="registros", cities_h="Por ciudad", city_link="{n} {w} — lista", census="según el Censo 2022 (INE), el distrito tiene {n} {w}",
     banks_cities="Todos los bancos y casas de cambio por ciudad", sched_h="Salidas desde Encarnación",
