@@ -316,12 +316,12 @@ PAGES = {
     eigentliche Arbeit beginnt nach Erhalt des Status.</p>
 
     <h2>Was vorbereitet werden muss</h2>
-    <p>Das Dokumentenpaket — nach Art. 50 des Ley N° 6984/22 „De Migraciones" — prüfen wir noch
+    <p>Das Dokumentenpaket — nach Art. 50 des Ley N° 6984/22 „De Migraciones“ — prüfen wir noch
     vor der Einreichung: Reisepass, konsularisches Visum, Geburtsurkunde, Familienstandsbescheinigung,
     internationales Führungszeugnis und eine Reihe weiterer Dokumente je nach Antragstellerkategorie.</p>
     <p>Die vollständige Checkliste — mit den Anforderungen an Apostille und Übersetzung — steht auf
-    den Seiten <a href="{l['dok-temporal']}">„Befristeter Aufenthalt: Dokumente"</a> und
-    <a href="{l['dok-permanente']}">„Daueraufenthalt: Dokumente"</a> im Bereich „Dokumente".</p>
+    den Seiten <a href="{l['dok-temporal']}">„Befristeter Aufenthalt: Dokumente“</a> und
+    <a href="{l['dok-permanente']}">„Daueraufenthalt: Dokumente“</a> im Bereich „Dokumente“.</p>
 
     <h2>12 Antragstellerkategorien — DNM-Resolution Nr. 407/2026</h2>
     <p>Seit dem 6. Juli 2026 gilt die neue Resolution der Migrationsbehörde
@@ -337,7 +337,7 @@ PAGES = {
     </div>
     <p>Die steigende Zahl erteilter Aufenthaltstitel ist kein Grund, sich mit den Fristen Zeit zu
     lassen: Eine solche Zuwanderungswelle geht einer Verschärfung der Bedingungen meist voraus (mehr
-    dazu auf der Seite <a href="{l['pochemu-paragvay']}">„Warum Paraguay"</a> — am Beispiel
+    dazu auf der Seite <a href="{l['pochemu-paragvay']}">„Warum Paraguay“</a> — am Beispiel
     Argentiniens, das diesen Zyklus bereits durchlaufen hat).</p>
 
     <h2>Nach der Temporal: verpflichtende Compliance</h2>
@@ -346,7 +346,7 @@ PAGES = {
     <a href="{l['terminologiya']}#cedula">Cédula</a>; nach Erhalt der Cédula (CI) wird die RUC in der
     Regel durchschnittlich innerhalb von 3–6 Tagen erteilt) und regelmäßig Steuererklärungen
     einzureichen, einschließlich Nullmeldungen, wenn keine Tätigkeit stattfand — das ist eine
-    eigenständige Leistung (siehe <a href="{l['usluga-compliance']}">„Begleitung und Compliance"</a>),
+    eigenständige Leistung (siehe <a href="{l['usluga-compliance']}">„Begleitung und Compliance“</a>),
     ohne die sich die Umwandlung in den unbefristeten Aufenthaltstitel verzögern oder scheitern kann.</p>
 
     <h2>Wie es weitergeht — die Staatsbürgerschaft</h2>
@@ -355,16 +355,16 @@ PAGES = {
     meist bei 7–8 Jahren. Das Verfahren führt der Oberste Gerichtshof
     (<a href="{l['terminologiya']}#corte-suprema">Corte Suprema de Justicia</a>), nicht die
     Migrationsbehörde; die vollständige Dokumentenliste steht auf der Seite
-    <a href="{l['dok-grazhdanstvo']}">„Staatsbürgerschaft: Dokumente"</a>.</p>
+    <a href="{l['dok-grazhdanstvo']}">„Staatsbürgerschaft: Dokumente“</a>.</p>
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['protsess']}">„Prozess und Fristen"</a> — die vollständige Zeitachse vom Antrag
+      <li><a href="{l['protsess']}">„Prozess und Fristen“</a> — die vollständige Zeitachse vom Antrag
       bis zum Pass</li>
-      <li><a href="{l['riski']}">„Ehrlich über Risiken"</a> — wie sich die Einstiegsbedingungen mit
+      <li><a href="{l['riski']}">„Ehrlich über Risiken“</a> — wie sich die Einstiegsbedingungen mit
       der Zeit ändern</li>
-      <li><a href="{l['keisy']}">„Fallstudien"</a> — typische Mandantengeschichten</li>
-      <li><a href="{l['usluga-investor']}">„Investorenweg"</a> — der schnellere Weg zum unbefristeten
+      <li><a href="{l['keisy']}">„Fallstudien“</a> — typische Mandantengeschichten</li>
+      <li><a href="{l['usluga-investor']}">„Investorenweg“</a> — der schnellere Weg zum unbefristeten
       Aufenthaltstitel bei Investitionen ab 70 000 USD</li>
     </ul>
     ''',
@@ -714,7 +714,7 @@ PAGES = {
     title="Unternehmensrelokation nach Paraguay: Firma, Maquila, Aufenthaltstitel fürs Team | Grand Paraguay",
     description="Leistungspaket für den Umzug eines Unternehmens nach Paraguay: Firmengründung, steuerliches Vorzugsregime Maquila (1%) für Dienstleistungsexporteure, Aufenthaltstitel fürs Team, Firmenkonto und Compliance.",
     h1="Unternehmensrelokation nach Paraguay",
-    lead='Die Relokation eines Unternehmens ist kein einzelnes Verfahren, sondern ein Paket aus mehreren bereits bewährten Leistungen, zusammengestellt für die Bedürfnisse eines Unternehmens, nicht einer Privatperson: die Eintragung der juristischen Person, bei Bedarf das steuerliche Vorzugsregime <a href="{terminologiya}#maquila">Maquila</a>, der Aufenthaltstitel für die umziehenden Mitarbeiter und die Eröffnung eines Firmenkontos. Ein eigenständiges staatliches Verfahren „Unternehmensumzug" gibt es in Paraguay nicht — wir stellen es aus Mechanismen zusammen, die auf dieser Website bereits einzeln beschrieben sind.',
+    lead='Die Relokation eines Unternehmens ist kein einzelnes Verfahren, sondern ein Paket aus mehreren bereits bewährten Leistungen, zusammengestellt für die Bedürfnisse eines Unternehmens, nicht einer Privatperson: die Eintragung der juristischen Person, bei Bedarf das steuerliche Vorzugsregime <a href="{terminologiya}#maquila">Maquila</a>, der Aufenthaltstitel für die umziehenden Mitarbeiter und die Eröffnung eines Firmenkontos. Ein eigenständiges staatliches Verfahren „Unternehmensumzug“ gibt es in Paraguay nicht — wir stellen es aus Mechanismen zusammen, die auf dieser Website bereits einzeln beschrieben sind.',
     body=lambda l: f'''
     <p>Der Unterschied zur gewöhnlichen Firmengründung liegt im Umfang und in der Abfolge: Statt
     eines einzelnen Gründers und eines einzelnen Aufenthaltstitels gibt es hier in der Regel mehrere
@@ -726,12 +726,12 @@ PAGES = {
     <ul>
       <li><strong>Eintragung der juristischen Person</strong> —
       <a href="{l['terminologiya']}#eas">EAS</a>, <a href="{l['terminologiya']}#sa">S.A.</a> oder
-      <a href="{l['terminologiya']}#srl">S.R.L.</a>, dieselbe Leistung „Unternehmensgründung" (siehe
-      die Karte auf der Seite <a href="{l['uslugi']}">„Leistungen"</a>).</li>
+      <a href="{l['terminologiya']}#srl">S.R.L.</a>, dieselbe Leistung „Unternehmensgründung“ (siehe
+      die Karte auf der Seite <a href="{l['uslugi']}">„Leistungen“</a>).</li>
       <li><strong>Eintragung im Maquila-Regime</strong> — wenn das Geschäft zur Fertigung oder zu
       exportierbaren Dienstleistungen gehört (mehr dazu weiter unten).</li>
       <li><strong>Aufenthaltstitel fürs Team</strong> — ein Paket aus mehreren Verfahren im Rahmen
-      der bereits bestehenden Leistung <a href="{l['usluga-residencia']}">„Aufenthaltstitel"</a>,
+      der bereits bestehenden Leistung <a href="{l['usluga-residencia']}">„Aufenthaltstitel“</a>,
       eines pro umziehendem Mitarbeiter.</li>
       <li><strong>Eröffnung eines Firmenkontos</strong> — unter Berücksichtigung der Anforderungen,
       die Banken speziell an juristische Personen stellen (siehe Abschnitt unten).</li>
@@ -748,7 +748,7 @@ PAGES = {
     Vergünstigungen zählen die Aussetzung von Zöllen auf Rohstoff- und Ausrüstungseinfuhren, die
     Befreiung von Zoll- und Hafengebühren sowie die Mehrwertsteuerrückerstattung. Das Regime steht
     ausdrücklich nicht nur der Fertigung offen: Laut einem offiziellen MIC-Dokument gibt es unter den
-    aktuellen Nutzern des Regimes eine eigene Kategorie „Exportadores de Servicios"
+    aktuellen Nutzern des Regimes eine eigene Kategorie „Exportadores de Servicios“
     (Dienstleistungsexporteure) — das Regime eignet sich also auch für die Relokation eines IT- oder
     Outsourcing-Unternehmens, nicht nur einer Fabrik.</p>
     <div class="callout"><span class="callout-label">Was nicht geklärt ist</span>Das konkrete
@@ -761,7 +761,7 @@ PAGES = {
     <p>Die Registrierungsfristen entsprechen denen einer gewöhnlichen Firmengründung: EAS über
     SUACE — bis zu 72 Werkstunden bei Standardsatzung, S.A. — 8–30 Werktage, S.R.L. — 15–30 Werktage.
     Für die EAS muss der gesetzliche Vertreter zwingend die paraguayische Staatsbürgerschaft oder
-    eine paraguayische Cédula besitzen — „ohne Ausnahmen" —; bei einer Relokation, bei der noch kein
+    eine paraguayische Cédula besitzen — „ohne Ausnahmen“ —; bei einer Relokation, bei der noch kein
     Mitarbeiter über einen Aufenthaltstitel verfügt, übernimmt zu Beginn ein Bevollmächtigter diese
     Rolle, bis jemand aus dem Team eine Cédula erhält.</p>
 
@@ -776,33 +776,33 @@ PAGES = {
     nicht auftreten, sondern nur, dass wir dafür keine direkte Bestätigung gefunden haben. Wir klären
     dies konkret für Ihren Fall vor Beginn der Arbeit, nicht im Nachhinein.</p>
 
-    <h2>Aufenthaltstitel für Mitarbeiter — ohne gesondertes „Unternehmensvisum"</h2>
+    <h2>Aufenthaltstitel für Mitarbeiter — ohne gesondertes „Unternehmensvisum“</h2>
     <p>Ein spezielles Visum für umziehende Mitarbeiter oder digitale Nomaden gibt es in Paraguay
     nicht: Der gesamte Ablauf läuft über denselben Mechanismus, der bereits auf der Seite
-    <a href="{l['usluga-residencia']}">„Aufenthaltstitel"</a> beschrieben ist — die
+    <a href="{l['usluga-residencia']}">„Aufenthaltstitel“</a> beschrieben ist — die
     <a href="{l['terminologiya']}#residencia-temporal">Residencia Temporal</a> nach dem allgemeinen
     Migrationsgesetz, bei der Remote-Arbeit und ein Vertrag mit dem ausländischen (in diesem Fall dem
     relokierenden) Arbeitgeber Teil des Dokumentenpakets sind, das die Einkommensquelle belegt. Eine
     offiziell festgelegte Mindesteinkommensgrenze gibt es nicht — die Migrationsbehörde bewertet die
     Zahlungsfähigkeit anhand von Kontoauszügen und Verträgen. Die Bearbeitung dauert nach Erfahrung in der Regel etwa 8 Wochen, kann aber abweichen. In
-    der Praxis bedeutet das: Die „Relokation des Teams" ist kein einzelnes Verfahren, sondern mehrere
+    der Praxis bedeutet das: Die „Relokation des Teams“ ist kein einzelnes Verfahren, sondern mehrere
     parallele Aufenthaltstitel-Verfahren, nur mit Unternehmensdokumenten (Vertrag, Kontoauszüge der
     Firma) anstelle eines Teils der persönlichen Unterlagen.</p>
 
     <h2>Kosten</h2>
     <p>Der Preis wird für jeden Fall individuell festgelegt — nach Stundensatz, abhängig von der
     Anzahl der Mitarbeiter, davon, ob das Maquila-Regime benötigt wird, und weiteren Faktoren.
-    Einen festen Preis für ein „Relokationspaket" gibt es nicht. Richtwerte für einzelne
+    Einen festen Preis für ein „Relokationspaket“ gibt es nicht. Richtwerte für einzelne
     Leistungen (etwa den Aufenthaltstitel) stehen auf der Seite
-    <a href="{l['stoimost']}">„Preise"</a>.</p>
+    <a href="{l['stoimost']}">„Preise“</a>.</p>
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel"</a> — die Leistung, aus der der
+      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel“</a> — die Leistung, aus der der
       Aufenthaltstitel jedes Teammitglieds zusammengestellt wird</li>
-      <li><a href="{l['uslugi']}">„Leistungen"</a> — die vollständige Liste, einschließlich
+      <li><a href="{l['uslugi']}">„Leistungen“</a> — die vollständige Liste, einschließlich
       Unternehmensgründung und Geschäftsbegleitung</li>
-      <li><a href="{l['stoimost']}">„Preise"</a> — die Kosten der einzelnen Paketkomponenten</li>
+      <li><a href="{l['stoimost']}">„Preise“</a> — die Kosten der einzelnen Paketkomponenten</li>
     </ul>
     ''',
     final_h2="Planen Sie die Relokation eines Unternehmens nach Paraguay?",
@@ -966,10 +966,10 @@ PAGES = {
     lead='Medizinische Begleitung heißt bei uns zwei Dinge: ein Dolmetscher beim Arzttermin, abgerechnet nach Stunden, und eine Orientierung zur Krankenversicherung — einschließlich der Empfehlung typischer, verbreiteter Versicherer. Die Police selbst schließen Sie direkt beim Versicherer ab.',
     body=lambda l: f'''
     <p>Das Gesundheitssystem Paraguays behandeln wir ausführlich auf einer eigenen Seite,
-    <a href="{l['meditsina-v-paragvae']}">„Medizin in Paraguay"</a> — hier kurz: drei Ebenen
+    <a href="{l['meditsina-v-paragvae']}">„Medizin in Paraguay“</a> — hier kurz: drei Ebenen
     (Grundversorgung über MSPBS, das an Beschäftigung gekoppelte Sozialversicherungssystem IPS,
     Privatmedizin), und für die meisten Umziehenden lautet die eigentliche Frage nicht
-    „kostenlos oder kostenpflichtig", sondern welcher private Plan zu welchen Bedingungen
+    „kostenlos oder kostenpflichtig“, sondern welcher private Plan zu welchen Bedingungen
     infrage kommt.</p>
 
     <h2>Woraus die Begleitung besteht</h2>
@@ -985,11 +985,11 @@ PAGES = {
 
     <h2>Warum das überhaupt nötig ist</h2>
     <p>Dengue ist ein reales saisonales Risiko, keine Seltenheit (mehr dazu mit Quellen auf der
-    Seite <a href="{l['mify-voprosy']}">„Mythen und Fragen"</a>, Abschnitt „Gesundheit und
-    Klima"). Das offizielle britische Reiseportal weist ausdrücklich darauf hin: gute private
+    Seite <a href="{l['mify-voprosy']}">„Mythen und Fragen“</a>, Abschnitt „Gesundheit und
+    Klima“). Das offizielle britische Reiseportal weist ausdrücklich darauf hin: gute private
     medizinische Versorgung ist in Paraguay vor allem in Großstädten verfügbar, und private
     Kliniken verlangen in der Regel sofortige Zahlung vor Ort — die Versicherung ist also kein
-    „für den Fall der Fälle", sondern ein Arbeitswerkzeug, das man bereits im ersten Jahr
+    „für den Fall der Fälle“, sondern ein Arbeitswerkzeug, das man bereits im ersten Jahr
     braucht.</p>
 
     <h2>Kosten</h2>
@@ -999,11 +999,11 @@ PAGES = {
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['meditsina-v-paragvae']}">„Medizin in Paraguay"</a> — ausführlich zum
+      <li><a href="{l['meditsina-v-paragvae']}">„Medizin in Paraguay“</a> — ausführlich zum
       Aufbau des Systems: MSPBS, IPS, Privatmedizin, Kliniken</li>
-      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel"</a> — der Status, von dem die
+      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel“</a> — der Status, von dem die
       Verfügbarkeit eines Teils der Versicherungspläne abhängt</li>
-      <li><a href="{l['mify-voprosy']}">„Mythen und Fragen"</a> — Dengue und andere
+      <li><a href="{l['mify-voprosy']}">„Mythen und Fragen“</a> — Dengue und andere
       Gesundheitsrisiken beim Umzug</li>
     </ul>
     ''',
@@ -1174,7 +1174,7 @@ PAGES = {
     h1="Begleitung und Compliance",
     lead="Begleitung und Compliance ist eine Abonnement-Leistung, die den Aufenthaltsstatus auf dem gesamten Weg von befristet zu unbefristet aufrechterhält, damit er nicht wegen einer versäumten Meldung verloren geht.",
     body=lambda l: f'''
-    <p>Das ist die Fortsetzung von <a href="{l['usluga-residencia']}">„Aufenthaltstitel"</a>, keine
+    <p>Das ist die Fortsetzung von <a href="{l['usluga-residencia']}">„Aufenthaltstitel“</a>, keine
     Alternative dazu: Der Aufenthaltstitel eröffnet den Status, Compliance hält ihn die ganze Zeit
     aufrecht, in der er läuft — meist 2 bis 5 Jahre bis zur Umwandlung in Permanente.</p>
 
@@ -1205,15 +1205,15 @@ PAGES = {
     <p>Ohne laufende Compliance riskiert die Umwandlung in den unbefristeten Aufenthaltstitel,
     sich zu verzögern oder zu scheitern — versäumte Meldungen summieren sich und werden genau im
     Moment der Beantragung der Permanente zum Problem, nicht früher. Die vollständigen Kosten des
-    Abonnements stehen auf der Seite <a href="{l['stoimost']}">„Preise"</a>.</p>
+    Abonnements stehen auf der Seite <a href="{l['stoimost']}">„Preise“</a>.</p>
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel"</a> — die vorherige Etappe, die
+      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel“</a> — die vorherige Etappe, die
       diese Pflicht auslöst</li>
-      <li><a href="{l['nalogi-inostrantsev']}">„Steuern für Ausländer"</a> — was die Meldungen
+      <li><a href="{l['nalogi-inostrantsev']}">„Steuern für Ausländer“</a> — was die Meldungen
       genau umfassen (IRE, IVA, IRP)</li>
-      <li><a href="{l['stoimost']}">„Preise"</a> — die vollständigen Kosten des Abonnements</li>
+      <li><a href="{l['stoimost']}">„Preise“</a> — die vollständigen Kosten des Abonnements</li>
     </ul>
     ''',
     final_h2="Sollen Meldungen Sie nicht vom Wesentlichen ablenken?",
@@ -1372,7 +1372,7 @@ PAGES = {
     <h2>Wann der Antrag möglich ist</h2>
     <p>Nach unserer Erfahrung kann man die Einbürgerung nach 3–5 Jahren beantragen, wenn man eine
     paraguayische <a href="{l['terminologiya']}#cedula">Cédula</a> besitzt (Rechtsgrundlage:
-    Art. 148 der paraguayischen Verfassung). Eine Staatsbürgerschaft „in einem Jahr", wie sie
+    Art. 148 der paraguayischen Verfassung). Eine Staatsbürgerschaft „in einem Jahr“, wie sie
     manchmal auf dem Markt versprochen wird, gibt es nicht.</p>
 
     <h2>Prüfung auf Spanisch</h2>
@@ -1391,15 +1391,15 @@ PAGES = {
 
     <h2>Dokumente</h2>
     <p>Die vollständige Dokumentenliste für die Einbürgerung steht auf der Seite
-    <a href="{l['dok-grazhdanstvo']}">„Staatsbürgerschaft: Dokumente"</a> im Bereich „Dokumente".</p>
+    <a href="{l['dok-grazhdanstvo']}">„Staatsbürgerschaft: Dokumente“</a> im Bereich „Dokumente“.</p>
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel"</a> — die verpflichtende
+      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel“</a> — die verpflichtende
       vorherige Etappe</li>
-      <li><a href="{l['riski']}">„Risiken und Schwierigkeiten"</a> — warum „Staatsbürgerschaft in
-      einem Jahr" nicht der Realität entspricht</li>
-      <li><a href="{l['keisy']}">„Fallstudien"</a> — typische Mandantengeschichten</li>
+      <li><a href="{l['riski']}">„Risiken und Schwierigkeiten“</a> — warum „Staatsbürgerschaft in
+      einem Jahr“ nicht der Realität entspricht</li>
+      <li><a href="{l['keisy']}">„Fallstudien“</a> — typische Mandantengeschichten</li>
     </ul>
     ''',
     final_h2="Fragen zur Staatsbürgerschaft?",
@@ -1593,7 +1593,7 @@ PAGES = {
     h1="Prüfung und Kauf von Immobilien",
     lead="Prüfung und Kauf von Immobilien ist eine Due-Diligence-Leistung für ein konkretes Objekt, die vor Überzahlung und vor verdeckten Risiken des Geschäfts schützt. Wir führen keinen Objektkatalog: Das konkrete Geschäft prüft unser Partner vor Ort, wir koordinieren den Ablauf.",
     body=lambda l: f'''
-    <p>Das Ergebnis ist keine Liste „guter Angebote", sondern ein Bericht zu einem konkreten
+    <p>Das Ergebnis ist keine Liste „guter Angebote“, sondern ein Bericht zu einem konkreten
     Objekt: ob es sich sicher kaufen lässt und worauf vor der Unterschrift zu achten ist.</p>
 
     <h2>Was der Partner prüft</h2>
@@ -1601,7 +1601,7 @@ PAGES = {
       <li><strong>Die Kette der Eigentumsdokumente</strong> — wer das Objekt vor dem Verkäufer
       besaß und auf welcher Grundlage.</li>
       <li><strong>Den Status des Grundstücks</strong> — insbesondere das Risiko einer Einstufung
-      als „lote agrario" (unveräußerliches Agrarreformland des
+      als „lote agrario“ (unveräußerliches Agrarreformland des
       <a href="{l['terminologiya']}#indert">INDERT</a>), das nicht frei an Ausländer verkauft
       werden darf.</li>
       <li><strong>Die Abwicklung über einen unabhängigen Notar</strong>
@@ -1628,20 +1628,20 @@ PAGES = {
     <p>Neben der jährlichen Eigentumssteuer fallen beim Kauf selbst separate einmalige Kosten an —
     Notargebühren, eine Registrierungsgebühr, eine kommunale Übertragungssteuer und Mehrwertsteuer
     auf die Übertragung, falls der Verkäufer mehrwertsteuerpflichtig ist. Die detaillierte
-    Kostenaufstellung steht auf der Seite <a href="{l['stoimost']}">„Preise"</a>.</p>
+    Kostenaufstellung steht auf der Seite <a href="{l['stoimost']}">„Preise“</a>.</p>
 
     <h2>Kosten der Prüfung</h2>
     <p>Der Preis der Due Diligence ist ein Festpreis pro Bericht — unabhängig davon, ob das
     Geschäft zustande kommt; der genaue Betrag steht auf der Seite
-    <a href="{l['stoimost']}">„Preise"</a>.</p>
+    <a href="{l['stoimost']}">„Preise“</a>.</p>
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['stoimost']}">„Preise"</a> — einmalige Transaktionskosten und die Kosten
+      <li><a href="{l['stoimost']}">„Preise“</a> — einmalige Transaktionskosten und die Kosten
       der Prüfung</li>
-      <li><a href="{l['terminologiya']}#escribano">„Terminologie": escribano</a> — die Rolle des
+      <li><a href="{l['terminologiya']}#escribano">„Terminologie“: escribano</a> — die Rolle des
       unabhängigen Notars im Geschäft</li>
-      <li><a href="{l['keisy']}">„Fallstudien"</a> — typische Mandantengeschichten</li>
+      <li><a href="{l['keisy']}">„Fallstudien“</a> — typische Mandantengeschichten</li>
     </ul>
     ''',
     final_h2="Haben Sie ein konkretes Objekt im Blick?",
@@ -1802,7 +1802,7 @@ PAGES = {
     body=lambda l: f'''
     <p>Die Registrierung des Unternehmens übergeben wir an einen geprüften Partner vor Ort und
     koordinieren den Ablauf. Die Registrierung erfolgt nur mit persönlicher Anwesenheit — eine
-    Online-Abwicklung „im Paket mit dem Aufenthaltstitel" bieten wir nicht an.</p>
+    Online-Abwicklung „im Paket mit dem Aufenthaltstitel“ bieten wir nicht an.</p>
 
     <h2>Drei Formen, drei Registrierungsfristen</h2>
     <div class="diagram">
@@ -1813,28 +1813,28 @@ PAGES = {
     <p>Die <a href="{l['terminologiya']}#eas">EAS</a> (vereinfachte Aktiengesellschaft) ist die
     schnellste Form, aber mit einer strengen Bedingung: Der gesetzliche Vertreter muss zwingend
     die paraguayische Staatsbürgerschaft oder eine paraguayische
-    <a href="{l['terminologiya']}#cedula">Cédula</a> besitzen — „ohne Ausnahmen". Liegt noch kein
+    <a href="{l['terminologiya']}#cedula">Cédula</a> besitzen — „ohne Ausnahmen“. Liegt noch kein
     Aufenthaltstitel vor, übernimmt zu Beginn ein Bevollmächtigter diese Rolle. Die
     <a href="{l['terminologiya']}#sa">S.A.</a> und die
     <a href="{l['terminologiya']}#srl">S.R.L.</a> werden langsamer registriert, aber ohne diese
     Anforderung an den Vertreter.</p>
 
     <h2>Kosten</h2>
-    <p>Die Registrierungskosten und der Preis der Leistung stehen auf der Seite <a href="{l['stoimost']}">„Preise"</a>.</p>
+    <p>Die Registrierungskosten und der Preis der Leistung stehen auf der Seite <a href="{l['stoimost']}">„Preise“</a>.</p>
 
     <h2>Nach der Registrierung: RUC und Meldungen</h2>
     <p>Für ein registriertes Unternehmen gilt dieselbe Logik wie für eine Privatperson nach Erhalt
     des Aufenthaltstitels: Es braucht eine RUC und regelmäßige Meldungen, damit sein Status gültig
     bleibt. Das ist eine eigene Leistung — siehe
-    <a href="{l['usluga-compliance']}">„Begleitung und Compliance"</a>.</p>
+    <a href="{l['usluga-compliance']}">„Begleitung und Compliance“</a>.</p>
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel"</a> — oft parallel zur
+      <li><a href="{l['usluga-residencia']}">„Aufenthaltstitel“</a> — oft parallel zur
       Unternehmensgründung</li>
-      <li><a href="{l['usluga-compliance']}">„Begleitung und Compliance"</a> — was nach der
+      <li><a href="{l['usluga-compliance']}">„Begleitung und Compliance“</a> — was nach der
       Registrierung nötig ist</li>
-      <li><a href="{l['usluga-relocation']}">„Unternehmensrelokation"</a> — wenn nicht nur ein
+      <li><a href="{l['usluga-relocation']}">„Unternehmensrelokation“</a> — wenn nicht nur ein
       Gründer umzieht, sondern das ganze Team</li>
     </ul>
     ''',
@@ -1985,11 +1985,11 @@ PAGES = {
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['usluga-company']}">„Unternehmensgründung (EAS/SRL)"</a> — falls es
+      <li><a href="{l['usluga-company']}">„Unternehmensgründung (EAS/SRL)“</a> — falls es
       einfacher und schneller ist, ein neues Unternehmen zu registrieren, statt ein bestehendes zu
       kaufen</li>
-      <li><a href="{l['keisy']}">„Fallstudien"</a> — typische Mandantengeschichten</li>
-      <li><a href="{l['stoimost']}">„Preise"</a> — wie individuell zugeschnittene Leistungen ohne
+      <li><a href="{l['keisy']}">„Fallstudien“</a> — typische Mandantengeschichten</li>
+      <li><a href="{l['stoimost']}">„Preise“</a> — wie individuell zugeschnittene Leistungen ohne
       Festpreis bewertet werden</li>
     </ul>
     ''',

@@ -353,7 +353,7 @@ FOOTER_DISCLAIMER = {
     "ru": 'Сопровождаем переезд, резидентуру и бизнес в Парагвае по письменной договорённости с фиксированной ценой. Мы не обещаем гражданство «за год» — срок по нашему опыту и то, откуда он берётся, — на странице <a href="{protsess}">«Процесс и сроки»</a>.',
     "es": 'Acompañamos la mudanza, la residencia y los negocios en Paraguay con un acuerdo por escrito de precio fijo. No prometemos la ciudadanía «en un año» — el plazo según nuestra experiencia y de dónde sale, en la página <a href="{protsess}">«Proceso y plazos»</a>.',
     "en": 'We support relocation, residency and business in Paraguay under a written fixed-price agreement. We don\'t promise citizenship "in a year" — the timeline from our experience, and where it comes from, is on the <a href="{protsess}">"Process & Timeline"</a> page.',
-    "de": 'Wir begleiten den Umzug, die Aufenthaltsgenehmigung und das Geschäft in Paraguay auf Basis einer schriftlichen Vereinbarung mit Festpreis. Wir versprechen keine Staatsbürgerschaft „in einem Jahr" — die Frist nach unserer Erfahrung und woher sie stammt, steht auf der Seite <a href="{protsess}">„Prozess und Fristen"</a>.',
+    "de": 'Wir begleiten den Umzug, die Aufenthaltsgenehmigung und das Geschäft in Paraguay auf Basis einer schriftlichen Vereinbarung mit Festpreis. Wir versprechen keine Staatsbürgerschaft „in einem Jahr“ — die Frist nach unserer Erfahrung und woher sie stammt, steht auf der Seite <a href="{protsess}">„Prozess und Fristen“</a>.',
 }
 FOOTER_SECTIONS_LABEL = {"ru": "Разделы", "es": "Secciones", "en": "Sections", "de": "Bereiche"}
 FOOTER_DOCS_LABEL = {"ru": "Документы", "es": "Documentos", "en": "Documents", "de": "Dokumente"}
@@ -889,6 +889,12 @@ def schema_breadcrumb(items):
         ]
     }
 
+def attr(text):
+    """Текст для атрибута content=\"…\": прямая кавычка внутри обрывала бы атрибут (так было с
+    „…\" в DE-описаниях до 17.12.2026). Сущности вроде &amp; в текстах уже есть — их не трогаем."""
+    return text.replace('"', "&quot;")
+
+
 def page(page_id, lang, title, description, body_html, extra_schema=None, robots="index,follow"):
     fname = f"{lang}/{slug(page_id, lang)}"
     canonical = f"/{lang}/{slug(page_id, lang)}"
@@ -911,15 +917,15 @@ def page(page_id, lang, title, description, body_html, extra_schema=None, robots
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="description" content="{description}">
+<meta name="description" content="{attr(description)}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{DOMAIN}{canonical}">
 {hreflang_tags}
 <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
 <meta property="og:site_name" content="{SITE_NAME}">
-<meta property="og:title" content="{title}">
-<meta property="og:description" content="{description}">
+<meta property="og:title" content="{attr(title)}">
+<meta property="og:description" content="{attr(description)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{html_lang}">
 <meta property="og:image" content="{DOMAIN}/assets/img/favicon-512.png">

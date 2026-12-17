@@ -200,7 +200,7 @@ DESC = {
         "viza-vyezd": 'Das visumfreie Regime zwischen Russland und Paraguay, Apostille, Dokumentenübersetzung und '
                       'Aufenthaltskategorien — eine praktische Checkliste vor der Reise.',
         "mify-voprosy": 'Wir prüfen fünf häufige Behauptungen über den Umzug nach Paraguay — von '
-                         '„Staatsbürgerschaft in einem Jahr" bis zu Mythen über Visum und Kryptotransfers — mit '
+                         '„Staatsbürgerschaft in einem Jahr“ bis zu Mythen über Visum und Kryptotransfers — mit '
                          'Quellenangabe zu jedem Punkt.',
     },
 }
@@ -390,7 +390,7 @@ POCHEMU_ROWS = {
         ("Argentinien", "2 Jahre", "— das ist bereits die Standardfrist, ohne zusätzliche Bedingungen"),
         ("Chile", "5 Jahre", "2 Jahre — nur bei Ehe mit einem chilenischen Staatsbürger/einer chilenischen Staatsbürgerin"),
         ("Brasilien", "4 Jahre", "1 Jahr — nur für Staatsangehörige portugiesischsprachiger Länder oder bei Ehe mit einem/einer Brasilianer(in)"),
-        ("Uruguay", "3 Jahre (bei „gegründeter Familie\" im Land) / 5 Jahre", "eigener Steuerwohnsitz für Investoren — ab ≈377.000 USD"),
+        ("Uruguay", "3 Jahre (bei „gegründeter Familie“ im Land) / 5 Jahre", "eigener Steuerwohnsitz für Investoren — ab ≈377.000 USD"),
         ("Paraguay", "7–8 Jahre (realistische Frist)", "der Weg steht offen ohne Ehe mit einem einheimischen Staatsbürger, ohne Staatsbürgerschaft eines Drittlands und ohne Einlage in Höhe von Hunderttausenden Dollar"),
     ],
 }
@@ -634,7 +634,7 @@ def build_pochemu():
         else:  # de
             prose = f'''
     <p>Vergleicht man die Länder der Region anhand einer einzigen Zahl — „nach wie vielen Jahren gibt es
-    die Staatsbürgerschaft" —, scheint die Wahl auf den ersten Blick nicht für Paraguay zu sprechen:</p>
+    die Staatsbürgerschaft“ —, scheint die Wahl auf den ersten Blick nicht für Paraguay zu sprechen:</p>
 
     {table_html}
 
@@ -643,20 +643,20 @@ def build_pochemu():
     ausschließt.</p>
 
     <p>Bei Chile und Brasilien ist die kurze Frist nicht der allgemeine Weg, sondern die Ausnahme. Die
-    zwei Jahre in Chile sind eine Verkürzung nur „bei qualifizierenden Bindungen" — in der Praxis eine
+    zwei Jahre in Chile sind eine Verkürzung nur „bei qualifizierenden Bindungen“ — in der Praxis eine
     Ehe mit einem Staatsbürger des Landes; der Standardweg dauert 5 Jahre. Das eine Jahr in Brasilien
     gilt nur für Staatsangehörige portugiesischsprachiger Länder oder bei Ehe mit einem/einer
     Brasilianer(in); ohne das sind es 4 Jahre — also nicht einmal wesentlich schneller als Paraguay.
     Hat die auswandernde Person keinen einheimischen Ehepartner und keine Staatsbürgerschaft
     Portugals, Angolas oder Mosambiks, gelten diese Zahlen für sie schlicht nicht.</p>
 
-    <p>Bei Uruguay liegt der Fall anders: drei Jahre bei „gegründeter Familie" im Land (fünf ohne sie)
-    klingen für sich genommen attraktiv, aber die Version des „schnellen Uruguay", die meist in der
+    <p>Bei Uruguay liegt der Fall anders: drei Jahre bei „gegründeter Familie“ im Land (fünf ohne sie)
+    klingen für sich genommen attraktiv, aber die Version des „schnellen Uruguay“, die meist in der
     Werbung auftaucht, ist ein eigener Steuerwohnsitz für Investoren, der bei ≈377.000 USD beginnt
     (die Schwelle gilt seit der Reform von 2020). Zum Vergleich: Der Investorenweg in Paraguay (mehr
     dazu bei unseren <a href="{l['uslugi']}">Dienstleistungen</a>) steht bereits ab 70.000 USD offen. Für jemanden
     mit Einkommen aus Remote-Arbeit statt großem Kapital ist die uruguayische Option nicht „eine
-    teurere Alternative", sondern faktisch unerreichbar.</p>
+    teurere Alternative“, sondern faktisch unerreichbar.</p>
 
     <p>Argentinien ist der stärkste Konkurrent in dieser Tabelle, und hier gibt es inhaltlich nichts an
     den Bedingungen zu entlarven: zwei Jahre ununterbrochener Aufenthalt sind eine der kürzesten
@@ -665,7 +665,7 @@ def build_pochemu():
     verschärft. Seit dem 29. Mai 2025 gilt das Dekret Nr. 366/2025: Es führte die Anforderung von zwei
     Jahren ununterbrochenen Aufenthalts ohne Ausreisen für die Staatsbürgerschaft ein — anstelle der
     bisherigen Praxis, die Frist über Verlängerungen befristeter Visa anzusammeln —, verkürzte die
-    Gültigkeit des befristeten Status („precaria") von 180 auf 90 Tage, beschränkte die kostenlose
+    Gültigkeit des befristeten Status („precaria“) von 180 auf 90 Tage, beschränkte die kostenlose
     Gesundheitsversorgung und Hochschulbildung auf Daueraufenthaltsberechtigte und erweiterte die
     Gründe für eine Abschiebung. Seit dem 31. Juli 2026 gilt ein weiteres Dekret (Nr. 681/2026) — es
     erlaubt, Ausländern die Einreise zu verweigern und sie auszuweisen wegen öffentlicher Äußerungen,
@@ -696,7 +696,7 @@ def build_pochemu():
     Infrastruktur ist gut, und der Höchststeuersatz liegt bei 10%. Kurz gesagt: in Sicherheit und
     Freiheit im Herzen Südamerikas leben, ohne hohe Steuern zu zahlen.</p>
 
-    <p>Diese Zugänglichkeit hat einen Preis — Zeit. Die realistische Frist „von der Ankunft bis zum Pass"
+    <p>Diese Zugänglichkeit hat einen Preis — Zeit. Die realistische Frist „von der Ankunft bis zum Pass“
     beträgt 7 bis 8 Jahre, nicht ein Jahr, wie es unseriöse Agenturen mitunter versprechen; das ist
     die direkte Einschätzung des Direktors der paraguayischen Migrationsbehörde (DNM), Jorge
     Kronawetter (04.05.2026, ABC Color) — dieselbe Zahl wurde bereits auf der
@@ -843,15 +843,15 @@ ZHIZN_PROSE = {
     Immobilienmaklern stammende) Übersicht konkreter Stadtviertel nach Lebensqualität ließ sich nicht
     finden — sämtliche entsprechenden frei zugänglichen Inhalte erwiesen sich als Marketing von
     Immobilienagenturen und Expat-Diensten, deshalb gibt es hier kein Ranking „Top 5 Stadtviertel zum
-    Leben".</p>
+    Leben“.</p>
 
     <p>Der Süden des Landes ist ein eigener, nicht touristischer Grund, warum Paraguay vertrauter klingen
     kann, als es auf den ersten Blick scheint. Die deutsche Kolonisierung der Region Itapúa begann mit
     dem Ort Hohenau, gegründet 1900 (die Entscheidung zur Landzuteilung fiel bereits 1898); später kam
-    Obligado (1912) hinzu; beide gehören zum Cluster „Colonias Unidas". In den 1930er–40er-Jahren kamen
+    Obligado (1912) hinzu; beide gehören zum Cluster „Colonias Unidas“. In den 1930er–40er-Jahren kamen
     zu den deutschen Siedlern polnische, ukrainische und russische Kolonisten hinzu, ab 1958
     japanische. Das ist eine gewachsene Gemeinschaft mit fast einem Jahrhundert gemischter
-    europäischer Einwanderungsgeschichte, nicht ein abstraktes „Deutschland in Südamerika".</p>
+    europäischer Einwanderungsgeschichte, nicht ein abstraktes „Deutschland in Südamerika“.</p>
 
     <p>Eine eigenständige und zahlenmäßig größere Gemeinschaft sind die rund 25.000 Mennoniten im
     Departement Boquerón, in der Region Chaco. Sie sind Nachkommen niederländisch-preußischer Siedler,
@@ -993,18 +993,18 @@ def build_stoimost_zhizni():
 
     <p>Nach Expatistan: Die monatlichen Ausgaben einer vierköpfigen Familie liegen bei etwa 15,9
     Millionen Guaraní, die einer Einzelperson bei etwa 7,8 Millionen; der Dienst selbst weist darauf
-    hin, dass seine Schätzungen auf „einer geringen Datenmenge" beruhen. Nach derselben Quelle ist
+    hin, dass seine Schätzungen auf „einer geringen Datenmenge“ beruhen. Nach derselben Quelle ist
     Asunción etwa 16 % günstiger als Buenos Aires.</p>
 
     <p>Amtliche staatliche Statistiken zu den Kosten eines Warenkorbs (von der Zentralbank Paraguays oder
     der nationalen Statistikbehörde) waren frei zugänglich nicht auffindbar — solche Daten wären
     zuverlässiger als Numbeo und Expatistan.</p>
 
-    <p>Diese Seite sollte nicht mit <a href="{l['stoimost']}">„Kosten und Tarife"</a> auf der Website verwechselt
+    <p>Diese Seite sollte nicht mit <a href="{l['stoimost']}">„Kosten und Tarife“</a> auf der Website verwechselt
     werden — dort geht es um den Preis unserer Dienstleistungen und die staatlichen Gebühren der DNM,
-    hier um die laufenden Lebenshaltungskosten im Land — das sind zwei unterschiedliche „Kosten".
+    hier um die laufenden Lebenshaltungskosten im Land — das sind zwei unterschiedliche „Kosten“.
     Beträge in Guaraní lassen sich am besten mit dem aktuellen Wechselkurs auf der Seite
-    <a href="{l['terminologiya']}#kurs-valyuty">„Terminologie"</a> abgleichen.</p>'''
+    <a href="{l['terminologiya']}#kurs-valyuty">„Terminologie“</a> abgleichen.</p>'''
 
         body = f'''
 {crumbs(lang, BREADCRUMB_LABEL[lang]["stoimost-zhizni"])}
@@ -1280,18 +1280,18 @@ BANKI_PROSE = {
     reguliert wird.</p>
 
     <p>Gesondert lohnt sich, die Reputationsfrage zu klären: Mitte 2026 steht Paraguay nicht auf der
-    „grauen Liste" der FATF (der internationalen Gruppe gegen Geldwäsche) — das widerlegt direkt
+    „grauen Liste“ der FATF (der internationalen Gruppe gegen Geldwäsche) — das widerlegt direkt
     mögliche Bedenken zu einem erhöhten Bankrisiko allein aufgrund des Status des Landes.</p>
 
     <p>Die Bedingungen für die Kontoeröffnung (Mindestsaldo, Unterlagen) unterscheiden sich von
     Bank zu Bank in Paraguay und ändern sich mit der Zeit — die genaue Liste wird daher unmittelbar
     vor der Kontoeröffnung geklärt. Wir können Ihnen die Eröffnung eines Kontos bei einer der
-    „großen 5" Banken Paraguays anbieten.</p>
+    „großen 5“ Banken Paraguays anbieten.</p>
 
     <p>Ein gesonderter praktischer Kontext sind sanktionsbedingte Beschränkungen bei Überweisungen
     aus Russland. Seit 2022 werden sie schrittweise ausgeweitet: Abkopplung russischer Banken von
     SWIFT, Transaktionsverbote der EU für immer mehr russische Banken, Beschränkungen für SBP, das
-    Zahlungssystem „Mir" und den Rubel-Stablecoin — und sie ändern sich weiter. Geldtransfers aus
+    Zahlungssystem „Mir“ und den Rubel-Stablecoin — und sie ändern sich weiter. Geldtransfers aus
     Russland nach Paraguay sind ein Thema, das eine individuelle Prüfung der konkreten Situation im
     Beratungsgespräch erfordert, keine allgemeine, für alle geltende Anleitung.</p>''',
 }
@@ -1453,7 +1453,7 @@ VIZA_PROSE = {
     Scheidungsdokumenten genügt statt des vollständigen Satzes an Apostillen eine Fotokopie gegen
     eine Zusatzgebühr über die Botschaft der Russischen Föderation in Asunción.</p>
 
-    <p>Nach geltendem Recht gibt es im Land drei Aufenthaltskategorien: „spontan" (occasional, Tourismus —
+    <p>Nach geltendem Recht gibt es im Land drei Aufenthaltskategorien: „spontan“ (occasional, Tourismus —
     bis zu 90 Tage), befristete Residenz und Daueraufenthalt. Daueraufenthaltsberechtigte, die ihren
     Status nach der Reform von 2022 erhalten haben, müssen ihn alle 10 Jahre verlängern — das ist
     keine einmalige Entscheidung für immer, sondern ein Status, der aufrechterhalten werden muss.</p>
@@ -1465,7 +1465,7 @@ VIZA_PROSE = {
 
     <p>Vollständige Dokumenten-Checklisten für jedes Programm — befristeter und unbefristeter
     Aufenthalt, Investorenweg, Staatsbürgerschaft — sind im Bereich <a href="{dokumenty}">„Dokumente
-    nach Programm"</a> zusammengestellt.</p>''',
+    nach Programm“</a> zusammengestellt.</p>''',
 }
 
 
@@ -1533,7 +1533,7 @@ MIFY_CLOSING = {
           'Migrationsbehörden Chiles und Perus veröffentlicht haben) ließ sich nicht finden — das bedeutet '
           'nicht, dass es eine solche Warnung nicht gibt, sie ist in offenen Quellen möglicherweise einfach '
           'nicht verfügbar. Allgemeine Vorsicht bei der Wahl einer Agentur auf diesem Markt wird '
-          'ausführlicher auf der Seite <a href="{riski}">„Ehrlich über die Risiken"</a> behandelt.',
+          'ausführlicher auf der Seite <a href="{riski}">„Ehrlich über die Risiken“</a> behandelt.',
 }
 
 # Каждый миф: (bare_question, answer_html_template, plain_answer)
@@ -1639,12 +1639,12 @@ MYTHS = {
     "de": [
         ("Staatsbürgerschaft in einem Jahr",
          'Entspricht nicht der Realität. Die Verfassung Paraguays (Art. 148) verlangt mindestens drei '
-         'Jahre „radicación" — und diese Frist wird ab dem Datum des Erhalts der '
+         'Jahre „radicación“ — und diese Frist wird ab dem Datum des Erhalts der '
          'Daueraufenthaltsberechtigung gerechnet, nicht ab der Einreise ins Land. Die offizielle Seite '
          'der paraguayischen Justiz (Poder Judicial) bestätigt dies. Rechnet man die Zeit für den Erhalt '
          'der Residenz selbst hinzu, liegt die tatsächliche Gesamtfrist in der Regel deutlich über einem '
-         'Jahr — mehr dazu auf der Seite <a href="{pochemu}">„Warum Paraguay"</a>.',
-         'Die Verfassung Paraguays (Art. 148) verlangt mindestens drei Jahre „radicación", gerechnet ab dem Datum des Erhalts der Daueraufenthaltsberechtigung, nicht ab der Einreise; die tatsächliche Gesamtfrist liegt in der Regel deutlich über einem Jahr.'),
+         'Jahr — mehr dazu auf der Seite <a href="{pochemu}">„Warum Paraguay“</a>.',
+         'Die Verfassung Paraguays (Art. 148) verlangt mindestens drei Jahre „radicación“, gerechnet ab dem Datum des Erhalts der Daueraufenthaltsberechtigung, nicht ab der Einreise; die tatsächliche Gesamtfrist liegt in der Regel deutlich über einem Jahr.'),
         ("Residenz durch eine Einlage von 5.000 USD",
          'Der Betrag im Mythos ist zu hoch, und das Modell gilt nicht mehr. Früher musste man beim '
          'Antrag auf die Cédula tatsächlich eine Einlage bei einer staatlichen Bank als Sicherheit '
@@ -1655,14 +1655,14 @@ MYTHS = {
         ("Russen brauchen ein Visum, um einen Residenzantrag zu stellen",
          'Entspricht in Bezug auf die Einreise nicht der Realität — zwischen Russland und Paraguay gilt '
          'seit 2014 ein visumfreies Regime (mehr auf der Seite <a href="{viza}">„Visum und '
-         'Einreise"</a>). Eine gesonderte verfahrenstechnische Nuance — ob man formal '
+         'Einreise“</a>). Eine gesonderte verfahrenstechnische Nuance — ob man formal '
          'Residenzunterlagen einreichen kann, während man sich bereits visumfrei im touristischen Status '
          'in Paraguay befindet — ist nicht durch ein direktes offizielles Zitat der DNM bestätigt.',
          'Zwischen Russland und Paraguay gilt seit 2014 ein visumfreies Regime; eine gesonderte Nuance zur Einreichung von Residenzunterlagen innerhalb des Landes ist nicht durch ein direktes offizielles Zitat der DNM bestätigt.'),
         ("Paraguay steht auf der schwarzen oder grauen Liste der FATF, Bankgeschäfte sind besonders riskant",
          'Entspricht nicht der Realität: Mitte 2026 steht das Land nicht auf dieser Liste (mehr auf der '
-         'Seite <a href="{banki}">„Banken und Geldtransfers"</a>).',
-         'Mitte 2026 steht Paraguay nicht auf der „grauen Liste" der FATF.'),
+         'Seite <a href="{banki}">„Banken und Geldtransfers“</a>).',
+         'Mitte 2026 steht Paraguay nicht auf der „grauen Liste“ der FATF.'),
         ("Krypto und Stablecoins sind ein risikofreier Weg, um Geld unter Umgehung von Beschränkungen zu transferieren",
          'Entspricht nicht der Realität: Seit dem Steuerjahr 2026 gilt in Paraguay eine steuerliche '
          'Meldepflicht für Kryptowerte, und die Zentralbank des Landes bezeichnet Kryptowährungen '
@@ -2078,7 +2078,7 @@ def build_meditsina():
     Ebene ist die Privatmedizin — Kliniken und Versicherungspläne, die am Ende die meisten
     Ausländer unabhängig von ihrem Status nutzen. Der Unterschied zwischen MSPBS und IPS ist
     der häufigste Verwechslungspunkt in englischsprachigen Quellen, und genau er erklärt,
-    warum verschiedene Webseiten die Frage „ist die Medizin für Ausländer kostenlos?"
+    warum verschiedene Webseiten die Frage „ist die Medizin für Ausländer kostenlos?“
     unterschiedlich beantworten.</p>
 
     <h2>IPS: Wer hat Zugang und was bietet es</h2>
@@ -2095,21 +2095,21 @@ def build_meditsina():
     als Kleinunternehmer wird dafür erst ab 2028 verpflichtend, das heißt, für 2026 ist das
     noch keine geltende Regel, sondern Zukunftsmusik.</p>
     <p class="confidence-note">Verschiedene Quellen beschreiben den Zugang von Touristen zu
-    öffentlichen Krankenhäusern unterschiedlich — von „nur Notfallversorgung" bis „mit Ausweis
-    für alle vollständig kostenlos". Eine direkte, eindeutige Antwort speziell für den
+    öffentlichen Krankenhäusern unterschiedlich — von „nur Notfallversorgung“ bis „mit Ausweis
+    für alle vollständig kostenlos“. Eine direkte, eindeutige Antwort speziell für den
     Touristenstatus ließ sich nicht finden — falls das für Ihre Situation entscheidend ist,
     klären wir das gesondert, statt uns auf eine allgemeine Formulierung zu verlassen.</p>
 
     <h2>Privatmedizin: lokale und internationale Pläne</h2>
     <p>Auf dem spanischsprachigen Markt wird für eine Police vom Typ einer
     Krankenzusatzversicherung der Begriff <em>medicina prepaga</em> (vorausbezahlter
-    medizinischer Plan) verwendet — eine eigene Kategorie neben „seguro médico" (klassische
+    medizinischer Plan) verwendet — eine eigene Kategorie neben „seguro médico“ (klassische
     Versicherung mit Kostenerstattung). Lokale Versicherer haben Besonderheiten, die man
-    vorher kennen sollte. MAPFRE Paraguay (Plan „Trébol Salud Global") bietet zum Beispiel zwei
+    vorher kennen sollte. MAPFRE Paraguay (Plan „Trébol Salud Global“) bietet zum Beispiel zwei
     Varianten — mit 80% oder 100% Erstattung (einschließlich Geburt, bis zu 7.000 USD) —,
     verlangt aber den Status eines <strong>unbefristeten Residenten</strong>: In der Phase des
     befristeten Aufenthalts ist dieser Plan schlicht nicht verfügbar. Ein weiterer großer
-    lokaler Anbieter, Asismed, hat strenge Wartezeiten („carencias"): 6 Monate für angegebene
+    lokaler Anbieter, Asismed, hat strenge Wartezeiten („carencias“): 6 Monate für angegebene
     chronische Erkrankungen, mindestens 12 Monate für Krebs- und Nieren-/Lebererkrankungen, und
     nicht angegebene Zustände werden überhaupt nicht gedeckt; bei Vertragsabschluss ist eine
     Gesundheitserklärung verpflichtend, und Unterlagen zu einem Versicherungsfall müssen
@@ -2122,7 +2122,7 @@ def build_meditsina():
     Monat je nach Deckung —, bieten dafür aber Zugang zu einem breiteren Klinik-Netzwerk und
     verlangen keinen Aufenthaltstitel. Wer sich für einen internationalen Plan entscheidet,
     sollte sinnvollerweise sechs Punkte prüfen: Übersetzung medizinischer Befunde in eine
-    verständliche Sprache, Deckung der Evakuierung, weltweite Deckung gegenüber „nur Region",
+    verständliche Sprache, Deckung der Evakuierung, weltweite Deckung gegenüber „nur Region“,
     Bedingungen für Vorerkrankungen, die Struktur der Selbstbeteiligung und die Deckung von
     Notfallversorgung und Krankenhausaufenthalt.</p>
 
@@ -2139,24 +2139,24 @@ def build_meditsina():
 
     <h2>Risiken, wegen derer eine Versicherung keine Formalität ist</h2>
     <p>Dengue ist ein reales saisonales Risiko, keine Seltenheit; Details und Quellen auf der
-    Seite <a href="{l['mify-voprosy']}">„Mythen und Fragen"</a>, Abschnitt „Gesundheit und
-    Klima". Das offizielle britische Reiseportal weist gesondert darauf hin: Private Kliniken
+    Seite <a href="{l['mify-voprosy']}">„Mythen und Fragen“</a>, Abschnitt „Gesundheit und
+    Klima“. Das offizielle britische Reiseportal weist gesondert darauf hin: Private Kliniken
     in Paraguay verlangen die Zahlung in der Regel sofort vor Ort, ohne auf die Erstattung
     durch die Versicherung zu warten — die Versicherung ist also kein „für den Fall der
-    Fälle", sondern ein Arbeitswerkzeug für das erste Jahr.</p>
+    Fälle“, sondern ein Arbeitswerkzeug für das erste Jahr.</p>
 
     <h2>Wenn Sie Hilfe bei der Wahl brauchen</h2>
     <p>Ein Dolmetscher beim Arzttermin (nach Stunden) und eine Orientierung zur Versicherung —
     einschließlich der Empfehlung typischer, verbreiteter Versicherer — sind eine eigene Leistung,
-    <a href="{l['usluga-medicina']}">„Medizinische Begleitung"</a>.</p>
+    <a href="{l['usluga-medicina']}">„Medizinische Begleitung“</a>.</p>
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['usluga-medicina']}">„Medizinische Begleitung"</a> —
+      <li><a href="{l['usluga-medicina']}">„Medizinische Begleitung“</a> —
       Dolmetscher beim Arzt und Orientierung zur Versicherung</li>
-      <li><a href="{l['mify-voprosy']}">„Mythen und Fragen"</a> — Dengue und andere
+      <li><a href="{l['mify-voprosy']}">„Mythen und Fragen“</a> — Dengue und andere
       Gesundheitsrisiken</li>
-      <li><a href="{l['terminologiya']}#ips">„Terminologie": IPS</a> — kurze Definition mit
+      <li><a href="{l['terminologiya']}#ips">„Terminologie“: IPS</a> — kurze Definition mit
       Bezug zu Beschäftigung und Residentenstatus</li>
     </ul>'''
 
@@ -2461,11 +2461,11 @@ def build_rabota():
     </ul>'''
     else:  # de
         prose = f'''
-    <p>Eine gesonderte „Arbeitserlaubnis", unabhängig vom Aufenthaltsstatus, gibt es in Paraguay
+    <p>Eine gesonderte „Arbeitserlaubnis“, unabhängig vom Aufenthaltsstatus, gibt es in Paraguay
     nicht — das Recht, legal zu arbeiten, entsteht durch die Aufenthaltserlaubnis selbst. Die
-    Frage ist nicht „welche Erlaubnis beantragen", sondern welche Dokumente und Anmeldungen bei
+    Frage ist nicht „welche Erlaubnis beantragen“, sondern welche Dokumente und Anmeldungen bei
     jedem Schritt nötig sind — von der Aufenthaltserlaubnis bis zum Arbeitsvertrag. Ein
-    „Arbeitsbuch" wie in Russland üblich gibt es in Paraguay ebenfalls nicht: Die Beschäftigung
+    „Arbeitsbuch“ wie in Russland üblich gibt es in Paraguay ebenfalls nicht: Die Beschäftigung
     wird durch den Arbeitsvertrag und die Anmeldung im Sozialversicherungssystem nachgewiesen.</p>
 
     <h2>Aufenthaltserlaubnis — zwingende Voraussetzung</h2>
@@ -2473,10 +2473,10 @@ def build_rabota():
     (<a href="{l['terminologiya']}#residencia-temporal">Residencia Temporal</a>) oder
     unbefristete (<a href="{l['terminologiya']}#residencia-permanente">Residencia
     Permanente</a>) Aufenthaltserlaubnis — Quellen beschreiben keinen gesonderten
-    „Arbeitsvisum"-Weg neben der Aufenthaltserlaubnis. Ohne gültige Aufenthaltserlaubnis ist eine
+    „Arbeitsvisum“-Weg neben der Aufenthaltserlaubnis. Ohne gültige Aufenthaltserlaubnis ist eine
     formelle Beschäftigung nicht möglich. Die Dokumentenliste für die Beantragung steht auf der
     Seite <a href="{l['dok-temporal']}">„Dokumente für die befristete
-    Aufenthaltserlaubnis"</a>.</p>
+    Aufenthaltserlaubnis“</a>.</p>
 
     <h2>Paraguayische Cédula de identidad</h2>
     <p>Seit August 2024 kann die paraguayische <a href="{l['terminologiya']}#cedula">Cédula</a>
@@ -2507,7 +2507,7 @@ def build_rabota():
     <a href="{l['terminologiya']}#ruc">RUC</a> anzumelden und Steuererklärungen einzureichen —
     das gilt gleichermaßen für Angestellte und Unternehmer, nur die Nachweisdokumente für die
     Tätigkeit unterscheiden sich. Sätze und die zugrunde liegende Logik der Besteuerung stehen
-    auf der Seite <a href="{l['nalogi-inostrantsev']}">„Steuern für Ausländer"</a>.</p>
+    auf der Seite <a href="{l['nalogi-inostrantsev']}">„Steuern für Ausländer“</a>.</p>
 
     <h2>IPS und Arbeitsvertrag beim Arbeitgeber</h2>
     <p>Die Formalisierung des Arbeitsverhältnisses durch einen Vertrag ist nach dem
@@ -2533,18 +2533,18 @@ def build_rabota():
     <h2>Wenn Sie Hilfe brauchen</h2>
     <p>Die laufende Erklärungsführung nach der RUC-Anmeldung, die Fristenkontrolle und die
     Begleitung im Schriftverkehr mit den Behörden sind eine eigene Leistung,
-    <a href="{l['usluga-compliance']}">„Begleitung und Compliance"</a>.</p>
+    <a href="{l['usluga-compliance']}">„Begleitung und Compliance“</a>.</p>
 
     <h2>Siehe auch</h2>
     <ul>
       <li><a href="{l['dok-temporal']}">Dokumente für die befristete Aufenthaltserlaubnis</a> —
       womit der rechtliche Status beginnt</li>
-      <li><a href="{l['nalogi-inostrantsev']}">„Steuern für Ausländer"</a> — Sätze von IRE,
+      <li><a href="{l['nalogi-inostrantsev']}">„Steuern für Ausländer“</a> — Sätze von IRE,
       IVA, IRP und die RUC-Pflicht</li>
-      <li><a href="{l['terminologiya']}#ips">„Terminologie": IPS</a>,
+      <li><a href="{l['terminologiya']}#ips">„Terminologie“: IPS</a>,
       <a href="{l['terminologiya']}#cedula">Cédula</a> und
       <a href="{l['terminologiya']}#ruc">RUC</a> — kurze Definitionen</li>
-      <li><a href="{l['usluga-compliance']}">„Begleitung und Compliance"</a> — laufende
+      <li><a href="{l['usluga-compliance']}">„Begleitung und Compliance“</a> — laufende
       Erklärungsführung nach dem Arbeitsbeginn</li>
     </ul>'''
 
@@ -2800,13 +2800,13 @@ def build_karta():
     Dokumente. Viele bleiben anschließend in der Gegend von Hohenau, Obligado oder Bella Vista. Wer
     dort nicht leben möchte, für den finden wir über andere Partner einen anderen passenden Ort in
     Paraguay. Wie der Ablauf insgesamt aussieht, steht auf der Seite
-    <a href="{l['protsess']}">„Prozess und Fristen"</a>.</p>
+    <a href="{l['protsess']}">„Prozess und Fristen“</a>.</p>
 
     <h2>Sicherheit nach Regionen</h2>
     <p>Nach unserer Erfahrung vor Ort sind Encarnación und das Departamento Itapúa eine ruhigere
     Region. In Ciudad del Este, Asunción und im Chaco ist mehr Vorsicht angebracht. Zahlen und
     Quellen zur Sicherheit im ganzen Land stehen auf der Seite
-    <a href="{l['riski']}">„Risiken und Schwierigkeiten"</a>.</p>
+    <a href="{l['riski']}">„Risiken und Schwierigkeiten“</a>.</p>
 
     <h2>Historische Kolonien: Mennoniten aus Russland und der UdSSR</h2>
     <ul>
@@ -2816,7 +2816,7 @@ def build_karta():
       <li><strong>Neuland</strong> — ebenfalls 1947, Flüchtlinge aus der UdSSR.</li>
     </ul>
     <p>Mehr über Filadelfia und die Mennonitenkolonien als Reiseziel auf der Seite
-    <a href="{l['attr-filadelfia']}">„Filadelfia und die mennonitischen Kolonien"</a>.</p>
+    <a href="{l['attr-filadelfia']}">„Filadelfia und die mennonitischen Kolonien“</a>.</p>
 
     <h2>Die neue Einwanderungswelle</h2>
     <p>Mit COVID und dem Krieg in der Ukraine hat eine neue Einwanderungswelle eingesetzt. In den
@@ -2826,9 +2826,9 @@ def build_karta():
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['zhizn-v-paragvae']}">„Leben in Paraguay"</a> — Städte, Klima, Alltag</li>
-      <li><a href="{l['riski']}">„Risiken und Schwierigkeiten"</a> — Sicherheit und Gesundheit im Detail</li>
-      <li><a href="{l['protsess']}">„Prozess und Fristen"</a> — die Etappen des Verfahrens</li>
+      <li><a href="{l['zhizn-v-paragvae']}">„Leben in Paraguay“</a> — Städte, Klima, Alltag</li>
+      <li><a href="{l['riski']}">„Risiken und Schwierigkeiten“</a> — Sicherheit und Gesundheit im Detail</li>
+      <li><a href="{l['protsess']}">„Prozess und Fristen“</a> — die Etappen des Verfahrens</li>
     </ul>'''
 
     body = f'''

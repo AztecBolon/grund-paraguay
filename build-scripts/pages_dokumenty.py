@@ -68,7 +68,7 @@ METHOD_NOTE = {
         'mit einem Vertrauensvermerk zu jedem Punkt. Zwei Dokumente auf dieser Seite stammen direkt '
         'aus offiziellen Quellen — dies ist gesondert vermerkt. Bevor eine der folgenden Listen bei '
         'der Einreichung von Dokumenten als endgültig verwendet wird, lohnt sich eine Rücksprache mit '
-        'einem Partneranwalt in Paraguay — besonders dort, wo „mittleres" oder „niedriges" Vertrauen '
+        'einem Partneranwalt in Paraguay — besonders dort, wo „mittleres“ oder „niedriges“ Vertrauen '
         'vermerkt ist.'
     ),
 }
@@ -101,7 +101,7 @@ STEP_LABELS = {
 }
 STEP_NAV_ARIA = {
     "ru": "Программы раздела «Документы»", "es": "Programas de la sección «Documentos»",
-    "en": "Programs in the Documents section", "de": 'Programme im Bereich „Dokumente"',
+    "en": "Programs in the Documents section", "de": 'Programme im Bereich „Dokumente“',
 }
 
 
@@ -309,11 +309,11 @@ TEMPORAL = {
     title="Befristeter Aufenthalt: Dokumentenliste (Residencia Temporal) | Grand Paraguay",
     description="Die vollständige Dokumentenliste für den befristeten Aufenthalt in Paraguay gemäß Art. 50 des Ley N° 6984/22: Apostille, Übersetzung, Gebühr und Gültigkeitsdauer des Status.",
     h1="Befristeter Aufenthalt: welche Dokumente nötig sind",
-    lead='Die Residencia Temporal ist ein Status, der das Recht gibt, legal in Paraguay zu leben: Sie wird für 2 Jahre mit Verlängerungsoption erteilt und öffnet den Weg zum Daueraufenthalt. Sie ist der erste Schritt zur Legalisierung, gemeinsam für jedes der weiteren Programme; das einheitliche Dokumentenpaket dafür ist in Art. 50 des Ley N° 6984/22 „De Migraciones" festgelegt.',
-    intro='Das Dokumentenpaket für den befristeten Aufenthalt hängt nicht von der Kategorie des Antragstellers ab — anders als beim Daueraufenthalt (siehe Seite <a href="{dok-permanente}">„Daueraufenthalt"</a>), wo seit 2026 ein eigenes System aus 12 Kategorien gilt. Benötigt werden:',
+    lead='Die Residencia Temporal ist ein Status, der das Recht gibt, legal in Paraguay zu leben: Sie wird für 2 Jahre mit Verlängerungsoption erteilt und öffnet den Weg zum Daueraufenthalt. Sie ist der erste Schritt zur Legalisierung, gemeinsam für jedes der weiteren Programme; das einheitliche Dokumentenpaket dafür ist in Art. 50 des Ley N° 6984/22 „De Migraciones“ festgelegt.',
+    intro='Das Dokumentenpaket für den befristeten Aufenthalt hängt nicht von der Kategorie des Antragstellers ab — anders als beim Daueraufenthalt (siehe Seite <a href="{dok-permanente}">„Daueraufenthalt“</a>), wo seit 2026 ein eigenes System aus 12 Kategorien gilt. Benötigt werden:',
     items=[
         "Reisepass — gültig, mit ausreichender Restgültigkeit für den gesamten Prozess.",
-        'Konsularisches Visum — für russische Staatsbürger dank der visumfreien Regelung seit 2014 nicht erforderlich (mehr auf der Seite <a href="{viza-vyezd}">„Visum, Dokumente und Einreise"</a>).',
+        'Konsularisches Visum — für russische Staatsbürger dank der visumfreien Regelung seit 2014 nicht erforderlich (mehr auf der Seite <a href="{viza-vyezd}">„Visum, Dokumente und Einreise“</a>).',
         'Geburtsurkunde — apostilliert, ins Spanische übersetzt von einem in Paraguay registrierten vereidigten Übersetzer (<a href="{terminologiya}#traductor-publico">Traductor Público matriculado</a>).',
         "Familienstandsbescheinigung / Heiratsurkunde — falls zutreffend.",
         'Internationales Führungszeugnis — mit <a href="{terminologiya}#apostil">Apostille</a>, übersetzt.',
@@ -324,7 +324,7 @@ TEMPORAL = {
     gap_label="Nicht offiziell bestätigt",
     gap='In Quellen von Einwanderungsdienstleistern findet sich eine Anforderung, wonach das Führungszeugnis ab Ausstellungsdatum 90 Tage gültig sein muss; im offiziellen Gesetzestext ist das nicht festgelegt. Wir betrachten diese Frist nicht als endgültig und klären die aktuell geltenden Anforderungen vor der Einreichung individuell.',
     p_fee='Die staatliche Gebühr im allgemeinen Regime beträgt ₲2.787.550 (bar) / ₲2.864.208 (Karte), gültig seit dem 1. Juli 2025. Der Status wird für 2 Jahre erteilt, mit Verlängerungsoption um denselben Zeitraum, und erlischt bei ununterbrochener Abwesenheit vom Land von mehr als 1 Jahr.',
-    p_confidence='Quellen: Ley N° 6984/22 „De Migraciones" (Art. 50) — wiedergegeben von paraguayischen Anwaltskanzleien, ohne direkten Abgleich mit dem Gesetzestext auf dem offiziellen Portal; VF Paraguay Gestiones, Romero Machuca &amp; Asociados. Vertrauen bezüglich der Dokumentenliste — mittel-hoch; bezüglich der Gültigkeitsdauer des Führungszeugnisses — niedrig-mittel.',
+    p_confidence='Quellen: Ley N° 6984/22 „De Migraciones“ (Art. 50) — wiedergegeben von paraguayischen Anwaltskanzleien, ohne direkten Abgleich mit dem Gesetzestext auf dem offiziellen Portal; VF Paraguay Gestiones, Romero Machuca &amp; Asociados. Vertrauen bezüglich der Dokumentenliste — mittel-hoch; bezüglich der Gültigkeitsdauer des Führungszeugnisses — niedrig-mittel.',
     p_next='Als Nächstes folgt die Umwandlung in den <a href="{dok-permanente}">Daueraufenthalt</a>. Wenn Sie sich bereits für den Umzug entschieden haben, <a href="{kontakty}">fordern Sie eine Beratung an</a> — wir prüfen Ihr Dokumentenpaket vor der Einreichung, nicht nach einer Ablehnung.',
 ),
 }
@@ -415,7 +415,7 @@ CATEGORIES_407 = {
 ],
 "de": [
     ("1", "Fachkraft (Akademiker)", "Beim MEC registrierter Hochschulabschluss, zusätzlich IPS-Eintragung, registrierter Arbeitsvertrag oder aktuelle IVA/IRP-Steuererklärungen mit Steuerunbedenklichkeitsbescheinigung", "Ein Abschluss allein reicht nicht — tatsächliches Einkommen/Beschäftigung muss nachgewiesen werden"),
-    ("2", "Techniker", "Beim MEC registrierter Technikerabschluss, zusätzlich dieselbe Alternative (Beschäftigung oder Steuererklärungen)", 'Analog zur Kategorie „Fachkraft"'),
+    ("2", "Techniker", "Beim MEC registrierter Technikerabschluss, zusätzlich dieselbe Alternative (Beschäftigung oder Steuererklärungen)", 'Analog zur Kategorie „Fachkraft“'),
     ("3", "Angestellter", "IPS-Versichertenbescheinigung oder beim Arbeitsministerium registrierter Arbeitsvertrag", "Die Beschäftigung muss formal nachweisbar sein"),
     ("4", "Selbstständiger / Unabhängiger", "Registrierung als Einzelsteuerpflichtiger, zusätzlich IVA-Erklärungen der letzten 3 Monate oder die letzte IRP-Erklärung mit Steuerunbedenklichkeitsbescheinigung", "Die Unterlagen müssen reale Bewegung/Aktivität zeigen"),
     ("5", "Remote-Arbeiter / digitaler Nomade", "Arbeitsbescheinigung oder Nachweis des Beschäftigungsverhältnisses mit Angabe des Einkommens und der Art seines Erhalts", "Ausländische Dokumente — Apostille/Legalisation + Übersetzung"),
@@ -492,15 +492,15 @@ PERMANENTE = {
     h2_transition="Allgemeiner Übergang vom befristeten Aufenthalt",
     p_transition="Der Antrag wird innerhalb von 90 Tagen vor Ablauf der Residencia Temporal gestellt, vorausgesetzt der Status bestand volle 2 Jahre. Der Daueraufenthalt wird für 10 Jahre mit Verlängerungsoption erteilt und erlischt bei ununterbrochener Abwesenheit von mehr als 3 Jahren.",
     h2_categories="12 Antragstellerkategorien — Resolución DNM N° 407/2026",
-    p_categories='Die Resolution (<a href="{terminologiya}#resolucion-407">Resolución DNM N° 407/2026</a>) regelt speziell den Nachweis der wirtschaftlichen Leistungsfähigkeit — sie ersetzt nicht das allgemeine Dokumentenpaket für den befristeten Aufenthalt (siehe Seite <a href="{dok-temporal}">„Befristeter Aufenthalt"</a>), sondern ergänzt es um kategorie-spezifische Anforderungen. Sie gilt für Verfahren, die seit dem 6. Juli 2026 eingereicht wurden.',
+    p_categories='Die Resolution (<a href="{terminologiya}#resolucion-407">Resolución DNM N° 407/2026</a>) regelt speziell den Nachweis der wirtschaftlichen Leistungsfähigkeit — sie ersetzt nicht das allgemeine Dokumentenpaket für den befristeten Aufenthalt (siehe Seite <a href="{dok-temporal}">„Befristeter Aufenthalt“</a>), sondern ergänzt es um kategorie-spezifische Anforderungen. Sie gilt für Verfahren, die seit dem 6. Juli 2026 eingereicht wurden.',
     gap_label="Vertrauensniveau zur folgenden Tabelle",
-    gap='Die Struktur aus 12 Kategorien wird von drei unabhängigen Quellen bestätigt, die detaillierte Dokumentenliste je Kategorie stammt jedoch nur von einem kommerziellen Einwanderungsdienstleister, ohne zeilenweise Gegenprüfung. Vor Einreichung von Dokumenten für eine konkrete Kategorie lohnt sich eine Rücksprache direkt mit der DNM oder einem Partneranwalt — besonders bei den Kategorien „Selbstständiger", „Aktionär" und „Angehöriger", die für Kunden der Agentur am wahrscheinlichsten sind.',
+    gap='Die Struktur aus 12 Kategorien wird von drei unabhängigen Quellen bestätigt, die detaillierte Dokumentenliste je Kategorie stammt jedoch nur von einem kommerziellen Einwanderungsdienstleister, ohne zeilenweise Gegenprüfung. Vor Einreichung von Dokumenten für eine konkrete Kategorie lohnt sich eine Rücksprache direkt mit der DNM oder einem Partneranwalt — besonders bei den Kategorien „Selbstständiger“, „Aktionär“ und „Angehöriger“, die für Kunden der Agentur am wahrscheinlichsten sind.',
     table_caption="Dokumente nach Kategorie — Resolución DNM N° 407/2026",
     table_head=["Kategorie", "Erforderliche Dokumente", "Kommentar"],
     h2_general="Allgemeine Anforderungen für alle Kategorien",
     p_general='Die Dokumente müssen der während des befristeten Aufenthalts angegebenen Tätigkeit entsprechen; eine objektive Prüfung des tatsächlichen Einkommens oder der Mittelherkunft ermöglichen; und aktuell sein. Ausländische Dokumente — mit <a href="{terminologiya}#apostil">Apostille</a> und Übersetzung durch einen vereidigten Übersetzer. Die Resolution legt keine einheitliche Mindesteinkommensschwelle für alle Kategorien fest — der Schwerpunkt liegt auf der Ausreichung und Nachprüfbarkeit des Nachweises, nicht auf einem festen Betrag.',
-    p_confidence='Quellen: Paraguay Sovereign („Resolution 407 Explained"), MERSAN, ADN Digital (25.06.2026). Vertrauen bezüglich der Existenz der Resolution, ihres Datums und der 12-Kategorien-Struktur — hoch; bezüglich der Dokumente innerhalb jeder Kategorie — mittel.',
-    p_next='Ein schnellerer Weg zum Daueraufenthalt — ohne die befristete Phase zu durchlaufen — wird auf der Seite <a href="{dok-investor}">„Investorenweg"</a> beschrieben. Die nächste Legalisierungsetappe nach dem Daueraufenthalt ist die <a href="{dok-grazhdanstvo}">Staatsbürgerschaft</a>. Wenn Sie eine Einschätzung Ihrer Kategorie benötigen — <a href="{kontakty}">fordern Sie eine Beratung an</a>.',
+    p_confidence='Quellen: Paraguay Sovereign („Resolution 407 Explained“), MERSAN, ADN Digital (25.06.2026). Vertrauen bezüglich der Existenz der Resolution, ihres Datums und der 12-Kategorien-Struktur — hoch; bezüglich der Dokumente innerhalb jeder Kategorie — mittel.',
+    p_next='Ein schnellerer Weg zum Daueraufenthalt — ohne die befristete Phase zu durchlaufen — wird auf der Seite <a href="{dok-investor}">„Investorenweg“</a> beschrieben. Die nächste Legalisierungsetappe nach dem Daueraufenthalt ist die <a href="{dok-grazhdanstvo}">Staatsbürgerschaft</a>. Wenn Sie eine Einschätzung Ihrer Kategorie benötigen — <a href="{kontakty}">fordern Sie eine Beratung an</a>.',
 ),
 }
 
@@ -646,7 +646,7 @@ INVESTOR = {
     h1="Investorenweg: Dokumente für das Investorenzertifikat",
     lead="Direkter Zugang zum Daueraufenthalt ohne befristete Phase — ab 70.000 USD Investition. Die folgende Dokumentenliste für das Investorenzertifikat (CIE) stammt aus dem offiziellen PDF des SUACE-Portals, nicht aus einer Zusammenfassung von Sekundärquellen.",
     source_label="Primärquelle",
-    source='Die folgende Liste stammt aus dem offiziellen PDF von suace.gov.py „Requisitos para solicitar la Constancia de Inversionista Extranjero". Vertrauen: hoch.',
+    source='Die folgende Liste stammt aus dem offiziellen PDF von suace.gov.py „Requisitos para solicitar la Constancia de Inversionista Extranjero“. Vertrauen: hoch.',
     h2_docs='Dokumente für das Investorenzertifikat (<a href="{terminologiya}#cie">CIE</a>)',
     items=[
         "Notariell beglaubigte Kopie des Ausweisdokuments — Cédula des Herkunftslands oder Reisepass.",
@@ -660,10 +660,10 @@ INVESTOR = {
     h2_thresholds="Mindestinvestitionssummen nach Zweig",
     p_thresholds='Ab 70.000 USD — Produktionszweig (mit Geschäftsplan und Schaffung von 5 offiziellen Arbeitsplätzen); ab 200.000 USD — Immobilien oder Finanzinstrumente; ab 150.000 USD — Tourismus (mit Geschäftsplan und halbjährlicher Berichterstattung). Das offizielle Dokument mit der Liste der CIE-Dokumente unterteilt die Liste nicht nach Zweigen — offenbar wird dasselbe Paket unabhängig vom gewählten Regime eingereicht, und die höheren Schwellenwerte werden durch den Text der <a href="{terminologiya}#investor-pass">Resolución MIC N° 0283/2026</a> selbst geregelt, nicht durch die Dokumentenliste des Zertifikats.',
     gap_label="Was nicht geklärt ist",
-    gap='Das SUACE-Dokument gibt nicht an, ob für die Zweige „Immobilien" und „Finanzinstrumente" zusätzliche Dokumente (z. B. Kaufvertrag oder Einlagennachweis) über die obige Basisliste hinaus erforderlich sind — dies klären wir individuell in der Beratung.',
+    gap='Das SUACE-Dokument gibt nicht an, ob für die Zweige „Immobilien“ und „Finanzinstrumente“ zusätzliche Dokumente (z. B. Kaufvertrag oder Einlagennachweis) über die obige Basisliste hinaus erforderlich sind — dies klären wir individuell in der Beratung.',
     p_timing="Das CIE-Zertifikat wird offiziell innerhalb von 5 Werktagen ab Einreichung des vollständigen Dokumentenpakets ausgestellt. Der Daueraufenthalt selbst nimmt laut Brancheneinschätzungen weitere etwa 3–6 Monate zusätzlich in Anspruch — das ist keine offizielle Vorschrift, sondern eine Schätzung.",
     p_confidence='Quellen: offizielles PDF von suace.gov.py (Dokumente für das CIE, Primärquelle); IMI Daily, Fragomen (Schwellenwerte nach Zweig und Aufenthaltsfristen). Vertrauen bezüglich der Dokumentenliste — hoch; bezüglich der Fristen für den Daueraufenthalt selbst — mittel (Brancheneinschätzung, keine offizielle Vorschrift).',
-    p_next='Die allgemeine Umwandlung in den Daueraufenthalt ohne Investition wird auf der Seite <a href="{dok-permanente}">„Daueraufenthalt"</a> beschrieben. Wenn Sie den Investorenweg in Erwägung ziehen — <a href="{kontakty}">fordern Sie eine Beratung an</a>, wir klären, welcher Zweig zu Ihnen passt.',
+    p_next='Die allgemeine Umwandlung in den Daueraufenthalt ohne Investition wird auf der Seite <a href="{dok-permanente}">„Daueraufenthalt“</a> beschrieben. Wenn Sie den Investorenweg in Erwägung ziehen — <a href="{kontakty}">fordern Sie eine Beratung an</a>, wir klären, welcher Zweig zu Ihnen passt.',
 ),
 }
 
@@ -808,7 +808,7 @@ GRAZHDANSTVO = {
     h1="Staatsbürgerschaft: Dokumente für die Einbürgerung",
     lead="Die Einbürgerung ist frühestens 3 Jahre nach Erhalt des Daueraufenthalts möglich (Art. 148 der Verfassung). Das Verfahren führt nicht die Migrationsbehörde, sondern der Oberste Gerichtshof (Corte Suprema de Justicia) — die folgende Dokumentenliste stammt direkt von der offiziellen Seite des Poder Judicial.",
     source_label="Primärquelle",
-    source='Die Dokumentenliste stammt von der offiziellen Poder-Judicial-Seite „Carta de Naturalización", keine Zusammenfassung. Vertrauen: hoch.',
+    source='Die Dokumentenliste stammt von der offiziellen Poder-Judicial-Seite „Carta de Naturalización“, keine Zusammenfassung. Vertrauen: hoch.',
     h2_docs='Dokumente für den Erhalt der <a href="{terminologiya}#carta-naturalizacion">Carta de Naturalización</a>',
     items=[
         "Passfotos — von vorne und im Profil, Format 15×10 cm.",
@@ -829,7 +829,7 @@ GRAZHDANSTVO = {
     p_conditions="Zusätzliche Bedingungen: Der Antragsteller muss volljährig sein; das persönliche Erscheinen zur Unterzeichnung der eidesstattlichen Erklärung ist Pflicht; alle Dokumente müssen Originale oder beglaubigte Kopien sein; nicht-spanischsprachige Dokumente werden von einem beim Obersten Gerichtshof registrierten Übersetzer übersetzt.",
     gap_label="Offene Frage",
     gap='Die offizielle Seite erwähnt keine Prüfung in Spanisch/Guaraní oder paraguayischer Geschichte — obwohl der Senat 2019 einen entsprechenden Gesetzentwurf gebilligt hat und dessen aktueller Status (verabschiedet/nicht verabschiedet) nicht geklärt werden konnte. Wir klären diese Frage individuell, falls sie zum Zeitpunkt Ihrer Antragstellung relevant sein sollte.',
-    p_confidence='Quelle: offizielle Poder-Judicial-Seite „Carta de Naturalización" (Primärquelle, staatliche Domain). Vertrauen bezüglich der Dokumentenliste — hoch; bezüglich der Sprachprüfungsfrage — nicht geklärt.',
+    p_confidence='Quelle: offizielle Poder-Judicial-Seite „Carta de Naturalización“ (Primärquelle, staatliche Domain). Vertrauen bezüglich der Dokumentenliste — hoch; bezüglich der Sprachprüfungsfrage — nicht geklärt.',
     p_next='Dokumente für die vorherige Etappe — <a href="{dok-permanente}">Daueraufenthalt</a>. Falls Sie sich bereits in dieser Etappe befinden oder den Weg im Voraus planen möchten — <a href="{kontakty}">fordern Sie eine Beratung an</a>.',
 ),
 }
