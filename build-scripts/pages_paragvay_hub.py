@@ -210,9 +210,9 @@ HUB_PAGE_ORDER = ["pochemu-paragvay", "zhizn-v-paragvae", "stoimost-zhizni", "na
 # текст, RU/ES/EN — переводы. Слайдер «Paraguay in Zahlen» оставлен под указателем.
 LANDING = {
     "de": dict(
-        title_tag="Paraguay: Wichtig zu wissen – von A bis Z | Grand Paraguay",
-        description="Das Wichtigste über Paraguay von A bis Z: Arbeiten, Banken, Dokumente, Lebenshaltungskosten, Medizin, Staatsbürgerschaft, Steuern, Visum und mehr – kompakt und mit Quellen.",
-        lead="Hier haben wir unser Wissen über Paraguay zusammengetragen – aus eigener Erfahrung und aus offiziellen Quellen. Die Themen sind alphabetisch geordnet; jede Seite bietet einen kompakten Überblick.",
+        title_tag="Paraguay: Wichtig zu wissen — von A bis Z | Grand Paraguay",
+        description="Das Wichtigste über Paraguay von A bis Z: Arbeiten, Banken, Dokumente, Lebenshaltungskosten, Medizin, Staatsbürgerschaft, Steuern, Visum und mehr — kompakt und mit Quellen.",
+        lead="Hier haben wir unser Wissen über Paraguay zusammengetragen — aus eigener Erfahrung und aus offiziellen Quellen. Die Themen sind alphabetisch geordnet; jede Seite bietet einen kompakten Überblick.",
         note="Die Angaben entsprechen dem Stand ihrer Veröffentlichung; maßgeblich sind stets die Vorgaben der zuständigen Behörden.",
         index_h2="Von A bis Z",
         stats_heading="Paraguay in Zahlen",
@@ -631,8 +631,8 @@ def build_pochemu():
     Unterentwicklung lesen, sondern als Hinweis darauf, dass es hier weniger Vermittler gibt, die um
     Kunden konkurrieren, und weniger bereits erstarrte, festgefahrene Praktiken.</p>
 
-    <p>Hinzu kommt etwas, das der Anstieg der Einwandererzahlen der letzten Jahre selbst zeigt: Der
-    Aufenthaltstitel ist vergleichsweise leicht zu erhalten, das Land ist sicher und frei, die
+    <p>Hinzu kommt etwas, das der Anstieg der Einwandererzahlen der letzten Jahre selbst zeigt: Die
+    Aufenthaltsgenehmigung ist vergleichsweise leicht zu erhalten, das Land ist sicher und frei, die
     Infrastruktur ist gut, und der Höchststeuersatz liegt bei 10%. Kurz gesagt: in Sicherheit und
     Freiheit im Herzen Südamerikas leben, ohne hohe Steuern zu zahlen.</p>
 
@@ -1805,7 +1805,7 @@ def build_meditsina():
 
     <h2>Смотрите также</h2>
     <ul>
-      <li><a href="{l['alltag']}">«Сопровождение в повседневной жизни»</a> — переводчик у врача и
+      <li><a href="{l['alltag']}">«Сопровождение в повседневной жизни в Энкарнасьоне»</a> — переводчик у врача и
       подсказка по страховке</li>
       <li><a href="{l['mify-voprosy']}">«Мифы и вопросы»</a> — денге и другие риски здоровья</li>
       <li><a href="{l['terminologiya']}#ips">«Терминология»: IPS</a> — короткое определение с
@@ -1899,7 +1899,7 @@ def build_meditsina():
 
     <h2>Vea también</h2>
     <ul>
-      <li><a href="{l['alltag']}">«Acompañamiento en la vida diaria»</a> — intérprete en la consulta y
+      <li><a href="{l['alltag']}">«Acompañamiento en la vida diaria en Encarnación»</a> — intérprete en la consulta y
       orientación sobre el seguro</li>
       <li><a href="{l['mify-voprosy']}">«Mitos y preguntas»</a> — el dengue y otros riesgos de
       salud</li>
@@ -1990,7 +1990,7 @@ def build_meditsina():
 
     <h2>See also</h2>
     <ul>
-      <li><a href="{l['alltag']}">"Everyday Assistance"</a> — an interpreter at the doctor's and
+      <li><a href="{l['alltag']}">"Everyday Assistance in Encarnación"</a> — an interpreter at the doctor's and
       insurance pointers</li>
       <li><a href="{l['mify-voprosy']}">"Myths & Questions"</a> — dengue and other health
       risks</li>
@@ -2060,7 +2060,7 @@ def build_meditsina():
     überschneiden sich zwischen den Quellen nicht mehr). Internationale Versicherungen (Cigna
     Global, Allianz Care, April International und andere) kosten mehr — etwa 150–800 USD im
     Monat je nach Deckung —, bieten dafür aber Zugang zu einem breiteren Klinik-Netzwerk und
-    verlangen keinen Aufenthaltstitel. Wer sich für einen internationalen Plan entscheidet,
+    verlangen keine Aufenthaltsgenehmigung. Wer sich für einen internationalen Plan entscheidet,
     sollte sinnvollerweise sechs Punkte prüfen: Übersetzung medizinischer Befunde in eine
     verständliche Sprache, Deckung der Evakuierung, weltweite Deckung gegenüber „nur Region“,
     Bedingungen für Vorerkrankungen, die Struktur der Selbstbeteiligung und die Deckung von
@@ -2092,7 +2092,7 @@ def build_meditsina():
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['alltag']}">„Begleitung im Alltag“</a> —
+      <li><a href="{l['alltag']}">„Begleitung im Alltag in Encarnación“</a> —
       Dolmetscher beim Arzt und Orientierung zur Versicherung</li>
       <li><a href="{l['mify-voprosy']}">„Mythen und Fragen“</a> — Dengue und andere
       Gesundheitsrisiken</li>

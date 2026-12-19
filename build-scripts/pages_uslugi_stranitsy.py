@@ -68,7 +68,7 @@ COMPANY_CHART_CAPTION = {
     "ru": "Сроки регистрации: EAS — около 72 рабочих часов, S.A. — 8–30 рабочих дней, S.R.L. — 15–30 рабочих дней.",
     "es": "Plazos de inscripción: EAS, unas 72 horas hábiles; S.A., 8 a 30 días hábiles; S.R.L., 15 a 30 días hábiles.",
     "en": "Registration times: EAS — about 72 business hours, S.A. — 8 to 30 business days, S.R.L. — 15 to 30 business days.",
-    "de": "Eintragungsfristen: EAS – etwa 72 Arbeitsstunden, S.A. – 8 bis 30 Werktage, S.R.L. – 15 bis 30 Werktage.",
+    "de": "Eintragungsfristen: EAS — etwa 72 Arbeitsstunden, S.A. — 8 bis 30 Werktage, S.R.L. — 15 bis 30 Werktage.",
 }
 _COMPANY_SVG = {lang: _company_timing_svg(lang) for lang in LANGS4}
 
@@ -101,33 +101,33 @@ def residencia_body(lang, l):
     if lang == "de":
         return f'''
     <h2>Der Weg in zwei Etappen</h2>
-    {ul([f"<strong>{rt}</strong> – die befristete Aufenthaltsgenehmigung, erteilt für bis zu zwei Jahre.",
-         f"<strong>{rp}</strong> – die unbefristete Aufenthaltsgenehmigung, erteilt für zehn Jahre und verlängerbar; sie wird im Anschluss an die Temporal beantragt."])}
+    {ul([f"<strong>{rt}</strong> — die befristete Aufenthaltsgenehmigung, erteilt für bis zu zwei Jahre.",
+         f"<strong>{rp}</strong> — die unbefristete Aufenthaltsgenehmigung, erteilt für zehn Jahre und verlängerbar; sie wird im Anschluss an die Temporal beantragt."])}
     <p>Mit der Aufenthaltsgenehmigung erhalten Sie die <a href="{T}#cedula">Cédula</a>. Sie weist Sie im Alltag aus und ist Voraussetzung für die paraguayische Steuernummer ({ruc}).</p>
 
     <h2>Unsere Leistung</h2>
-    {ul([f"Erstgespräch und Einordnung in die passende Antragstellerkategorie – die Migrationsbehörde ({dnm}) unterscheidet seit Juli 2026 zwölf Kategorien (Resolution Nr. 407/2026).",
-         f'Zusammenstellung und Prüfung Ihrer Unterlagen vor der Einreichung – Reisepass, Geburtsurkunde, Führungszeugnis und weitere Nachweise, einschließlich <a href="{T}#apostil">Apostille</a> und Übersetzung.',
+    {ul([f"Erstgespräch und Einordnung in die passende Antragstellerkategorie — die Migrationsbehörde ({dnm}) unterscheidet seit Juli 2026 zwölf Kategorien (Resolution Nr. 407/2026).",
+         f'Zusammenstellung und Prüfung Ihrer Unterlagen vor der Einreichung — Reisepass, Geburtsurkunde, Führungszeugnis und weitere Nachweise, einschließlich <a href="{T}#apostil">Apostille</a> und Übersetzung.',
          "Koordination der Termine bei den zuständigen Behörden und Begleitung zu allen Terminen, die Ihre persönliche Anwesenheit erfordern.",
          "Begleitung bis zur Cédula und später bei der Umwandlung in die Residencia Permanente."])}
     <p>Die vollständigen Checklisten finden Sie unter <a href="{l['dok-temporal']}">„Befristeter Aufenthalt: Dokumente“</a> und <a href="{l['dok-permanente']}">„Daueraufenthalt: Dokumente“</a>.</p>
 
     <h2>Nach Erhalt: den Status sichern</h2>
-    <p>Mit der Residencia Temporal entsteht die Pflicht, eine Steuernummer ({ruc}) zu führen und regelmäßig Steuererklärungen abzugeben – auch Nullmeldungen, wenn keine Tätigkeit stattfindet. Versäumte Meldungen können die Umwandlung in die Residencia Permanente gefährden. Auf Wunsch übernehmen wir diese laufende Betreuung: RUC, Meldungen und Fristenkontrolle bis zur unbefristeten Aufenthaltsgenehmigung.</p>
+    <p>Mit der Residencia Temporal entsteht die Pflicht, eine Steuernummer ({ruc}) zu führen und regelmäßig Steuererklärungen abzugeben — auch Nullmeldungen, wenn keine Tätigkeit stattfindet. Versäumte Meldungen können die Umwandlung in die Residencia Permanente gefährden. Auf Wunsch übernehmen wir diese laufende Betreuung: RUC, Meldungen und Fristenkontrolle bis zur unbefristeten Aufenthaltsgenehmigung.</p>
 
     <h2>Investorenweg</h2>
     <p>Wer in Paraguay investiert, kann unter den Voraussetzungen der {mic}-Resolution Nr. 0283/2026 direkt die unbefristete Aufenthaltsgenehmigung beantragen, ohne vorherige Residencia Temporal. Voraussetzungen und Unterlagen: <a href="{l['dok-investor']}">„Investorenweg: Dokumente“</a>.</p>
 
     <h2>Weiterführend</h2>
-    {ul([f'<a href="{l["dok-grazhdanstvo"]}">„Staatsbürgerschaft und Einbürgerung“</a> – der Schritt nach der Residencia Permanente',
-         f'<a href="{l["protsess"]}">„Prozess und Fristen“</a> – der gesamte Ablauf im Überblick',
-         f'<a href="{l["paragvay-hub"]}">„Paraguay: Wichtig zu wissen“</a> – alle Informationsseiten von A bis Z'])}
+    {ul([f'<a href="{l["dok-grazhdanstvo"]}">„Staatsbürgerschaft und Einbürgerung“</a> — der Schritt nach der Residencia Permanente',
+         f'<a href="{l["protsess"]}">„Prozess und Fristen“</a> — der gesamte Ablauf im Überblick',
+         f'<a href="{l["paragvay-hub"]}">„Paraguay: Wichtig zu wissen“</a> — alle Informationsseiten von A bis Z'])}
 '''
     if lang == "ru":
         return f'''
     <h2>Путь в два этапа</h2>
-    {ul([f"<strong>{rt}</strong> — временный вид на жительство, выдаётся на срок до двух лет.",
-         f"<strong>{rp}</strong> — постоянный вид на жительство, выдаётся на десять лет с возможностью продления; оформляется после Temporal."])}
+    {ul([f"<strong>{rt}</strong> — временный вид на жительство (временная резиденция), выдаётся на срок до двух лет.",
+         f"<strong>{rp}</strong> — постоянный вид на жительство (постоянная резиденция), выдаётся на десять лет с возможностью продления; оформляется после Temporal."])}
     <p>Вместе с видом на жительство вы получаете <a href="{T}#cedula">седулу</a>. Она удостоверяет вашу личность в повседневной жизни и нужна для получения парагвайского налогового номера ({ruc}).</p>
 
     <h2>Наша услуга</h2>
@@ -208,20 +208,20 @@ def realestate_body(lang, l):
     if lang == "de":
         return f'''
     <h2>Mieten</h2>
-    {ul(["Suche nach passenden Objekten gemeinsam mit Immobilienmaklern vor Ort – nach Ihren Vorgaben zu Lage, Größe und Budget.",
+    {ul(["Suche nach passenden Objekten gemeinsam mit Immobilienmaklern vor Ort — nach Ihren Vorgaben zu Lage, Größe und Budget.",
          "Begleitung zu Besichtigungen, auf Wunsch in Ihrer Landessprache.",
-         "Prüfung des Mietvertrags vor der Unterschrift: Laufzeit, Kaution, Nebenkosten, Kündigung – verständlich erläutert.",
+         "Prüfung des Mietvertrags vor der Unterschrift: Laufzeit, Kaution, Nebenkosten, Kündigung — verständlich erläutert.",
          "Begleitung bei Vertragsunterzeichnung und Übergabe."])}
 
     <h2>Kaufen</h2>
     {ul(["Prüfung der Eigentumskette: wer das Objekt vor dem Verkäufer besaß und auf welcher Grundlage.",
          f"Prüfung des Grundstücksstatus, insbesondere ob es sich um Land der Agrarreform handelt („lote agrario“, {indert}), das nicht frei an Ausländer verkauft werden darf.",
-         f"Abschluss über einen unabhängigen Notar ({esc.replace('>escribano<', '>Escribano<')}), nicht über einen vom Verkäufer vorgeschlagenen.",
+         f"Abschluss über einen unabhängigen Notar ({esc}), nicht über einen vom Verkäufer vorgeschlagenen.",
          "Vollmacht, falls Sie beim Abschluss nicht persönlich anwesend sein können."])}
     <p>Das Ergebnis ist ein Bericht zu Ihrem konkreten Objekt: ob es sich sicher erwerben lässt und worauf vor der Unterschrift zu achten ist.</p>
 
     <h2>Laufende und einmalige Kosten</h2>
-    <p>Eigentümer zahlen jährlich die Grundsteuer (Impuesto Inmobiliario) in Höhe von 1 % des steuerlichen Werts. Beim Kauf fallen zusätzlich einmalige Kosten an – Notar, Registrierung und die kommunale Übertragungssteuer. Eine Übersicht finden Sie unter <a href="{l['stoimost']}">„Preise“</a>.</p>
+    <p>Eigentümer zahlen jährlich die Grundsteuer (Impuesto Inmobiliario) in Höhe von 1 % des steuerlichen Werts. Beim Kauf fallen zusätzlich einmalige Kosten an — Notar, Registrierung und die kommunale Übertragungssteuer. Eine Übersicht finden Sie unter <a href="{l['stoimost']}">„Preise“</a>.</p>
 
     <h2>Region</h2>
     <p>Vor Ort sind wir in Encarnación und im Departamento Itapúa tätig. Objekte in anderen Landesteilen prüfen wir mit unseren Partnern aus der Ferne.</p>
@@ -303,19 +303,18 @@ def company_body(lang, l):
     ire = f'<a href="{T}#ire">IRE</a>'
     chart = f'''<div class="diagram">
       {_COMPANY_SVG[lang]}
-      <p class="diagram-caption">{COMPANY_CHART_CAPTION[lang]}</p>
     </div>'''
     if lang == "de":
         return f'''
     <h2>Die passende Rechtsform</h2>
-    {ul([f"<strong>{eas}</strong> (vereinfachte Aktiengesellschaft) – die schnellste Form: Eintragung über {suace} in etwa 72 Arbeitsstunden bei Standardsatzung. Der gesetzliche Vertreter muss die paraguayische Staatsbürgerschaft oder eine Cédula besitzen; bis dahin kann ein Bevollmächtigter diese Rolle übernehmen.",
-         f"<strong>{sa}</strong> (Aktiengesellschaft) – Eintragung in 8 bis 30 Werktagen, ohne diese Anforderung an den Vertreter.",
-         f"<strong>{srl}</strong> (Gesellschaft mit beschränkter Haftung) – Eintragung in 15 bis 30 Werktagen, ebenfalls ohne diese Anforderung."])}
+    {ul([f"<strong>{eas}</strong> (vereinfachte Aktiengesellschaft) — die schnellste Form: Eintragung über {suace} in etwa 72 Arbeitsstunden bei Standardsatzung. Der gesetzliche Vertreter muss die paraguayische Staatsbürgerschaft oder eine Cédula besitzen; solange niemand im Unternehmen diese Voraussetzung erfüllt, kann ein Bevollmächtigter die Rolle übernehmen.",
+         f"<strong>{sa}</strong> (Aktiengesellschaft) — Eintragung in 8 bis 30 Werktagen, ohne diese Anforderung an den Vertreter.",
+         f"<strong>{srl}</strong> (Gesellschaft mit beschränkter Haftung) — Eintragung in 15 bis 30 Werktagen, ebenfalls ohne diese Anforderung."])}
     {chart}
 
     <h2>Unsere Leistung</h2>
     {ul(["Beratung zur Rechtsform, abgestimmt auf Ihr Vorhaben.",
-         "Koordination der Eintragung – mit Ihrer persönlichen Anwesenheit in Paraguay.",
+         "Koordination der Eintragung — mit Ihrer persönlichen Anwesenheit in Paraguay.",
          f"Steuernummer ({ruc}) der Gesellschaft und, auf Wunsch, die laufenden Meldungen.",
          "Begleitung bei der Eröffnung des Firmenkontos."])}
 
@@ -328,7 +327,7 @@ def company_body(lang, l):
     if lang == "ru":
         return f'''
     <h2>Подходящая правовая форма</h2>
-    {ul([f"<strong>{eas}</strong> (упрощённое акционерное общество) — самая быстрая форма: регистрация через {suace} примерно за 72 рабочих часа по типовому уставу. Законный представитель должен иметь парагвайское гражданство или седулу; до этого его роль может выполнять представитель по доверенности.",
+    {ul([f"<strong>{eas}</strong> (упрощённое акционерное общество) — самая быстрая форма: регистрация через {suace} примерно за 72 рабочих часа по типовому уставу. Законный представитель должен иметь парагвайское гражданство или седулу; пока в компании нет человека, отвечающего этому условию, эту роль может выполнять представитель по доверенности.",
          f"<strong>{sa}</strong> (акционерное общество) — регистрация за 8–30 рабочих дней, без этого требования к представителю.",
          f"<strong>{srl}</strong> (общество с ограниченной ответственностью) — регистрация за 15–30 рабочих дней, также без этого требования."])}
     {chart}
@@ -348,7 +347,7 @@ def company_body(lang, l):
     if lang == "es":
         return f'''
     <h2>La forma jurídica adecuada</h2>
-    {ul([f"<strong>{eas}</strong> (Empresa por Acciones Simplificada): la forma más rápida, con inscripción a través de {suace} en unas 72 horas hábiles con estatuto tipo. El representante legal debe tener ciudadanía paraguaya o cédula; hasta entonces, un apoderado puede asumir esa función.",
+    {ul([f"<strong>{eas}</strong> (Empresa por Acciones Simplificada): la forma más rápida, con inscripción a través de {suace} en unas 72 horas hábiles con estatuto tipo. El representante legal debe tener ciudadanía paraguaya o cédula; mientras nadie en la empresa cumpla ese requisito, un apoderado puede asumir esa función.",
          f"<strong>{sa}</strong> (Sociedad Anónima): inscripción en 8 a 30 días hábiles, sin ese requisito para el representante.",
          f"<strong>{srl}</strong> (Sociedad de Responsabilidad Limitada): inscripción en 15 a 30 días hábiles, también sin ese requisito."])}
     {chart}
@@ -367,7 +366,7 @@ def company_body(lang, l):
 '''
     return f'''
     <h2>The right legal form</h2>
-    {ul([f"<strong>{eas}</strong> (simplified joint-stock company) — the fastest form: registration through {suace} in about 72 business hours with a standard charter. The legal representative must hold Paraguayan citizenship or a cédula; until then, a proxy can take on this role.",
+    {ul([f"<strong>{eas}</strong> (simplified joint-stock company) — the fastest form: registration through {suace} in about 72 business hours with a standard charter. The legal representative must hold Paraguayan citizenship or a cédula; until someone in the company meets this requirement, a proxy can take on the role.",
          f"<strong>{sa}</strong> (joint-stock company) — registration in 8 to 30 business days, without this requirement for the representative.",
          f"<strong>{srl}</strong> (limited liability company) — registration in 15 to 30 business days, also without this requirement."])}
     {chart}
@@ -391,13 +390,13 @@ PAGES = {
     body=residencia_body,
     de=dict(title="Aufenthaltsgenehmigung und Cédula in Paraguay | Grand Paraguay",
             description="Befristete und unbefristete Aufenthaltsgenehmigung in Paraguay und die Cédula: Vorbereitung und Prüfung der Unterlagen, Begleitung bei den Behörden, Erhalt des Status.",
-            lead="Die Aufenthaltsgenehmigung erlaubt Ihnen, in Paraguay zu leben und zu arbeiten; die Cédula de Identidad ist das zugehörige paraguayische Ausweisdokument. Wir begleiten Sie durch das gesamte Verfahren – von den ersten Unterlagen bis zur Cédula in Ihren Händen.",
+            lead="Die Aufenthaltsgenehmigung erlaubt Ihnen, in Paraguay zu leben und zu arbeiten; die Cédula de Identidad ist das zugehörige paraguayische Ausweisdokument. Wir begleiten Sie durch das gesamte Verfahren — von den ersten Unterlagen bis zur Cédula in Ihren Händen.",
             final_h2="Sprechen Sie uns an",
             final_p="Wir klären Ihre Antragstellerkategorie und die nötigen Unterlagen.",
             note=NOTE_AUTHORITIES["de"]),
     ru=dict(title="ВНЖ и седула в Парагвае | Grand Paraguay",
             description="Временный и постоянный вид на жительство в Парагвае и седула: подготовка и проверка документов, сопровождение в ведомствах, получение статуса.",
-            lead="Вид на жительство даёт право жить и работать в Парагвае; Cédula de Identidad — соответствующее парагвайское удостоверение личности. Мы сопровождаем вас на протяжении всей процедуры — от первых документов до седулы у вас в руках.",
+            lead="Вид на жительство (резиденция) даёт право жить и работать в Парагвае; Cédula de Identidad — соответствующее парагвайское удостоверение личности. Мы сопровождаем вас на протяжении всей процедуры — от первых документов до седулы у вас в руках.",
             final_h2="Свяжитесь с нами",
             final_p="Определим вашу категорию заявителя и нужные документы.",
             note=NOTE_AUTHORITIES["ru"]),
@@ -417,8 +416,8 @@ PAGES = {
 "usluga-realestate": dict(
     body=realestate_body,
     de=dict(title="Mieten und Kaufen von Immobilien in Paraguay | Grand Paraguay",
-            description="Immobilie in Paraguay mieten oder kaufen: Suche, Prüfung von Vertrag und Eigentumsverhältnissen, Abschluss über einen unabhängigen Notar – in Encarnación und Itapúa.",
-            lead="Ein passendes Zuhause ist die Grundlage für Ihren Neuanfang. Wir begleiten Sie bei Miete und Kauf – von der Suche über die Prüfung bis zum Abschluss – gemeinsam mit Immobilienmaklern und unabhängigen Notaren vor Ort.",
+            description="Immobilie in Paraguay mieten oder kaufen: Suche, Prüfung von Vertrag und Eigentumsverhältnissen, Abschluss über einen unabhängigen Notar — in Encarnación und Itapúa.",
+            lead="Ein passendes Zuhause ist die Grundlage für Ihren Neuanfang. Wir begleiten Sie bei Miete und Kauf — von der Suche über die Prüfung bis zum Abschluss — gemeinsam mit Immobilienmaklern und unabhängigen Notaren vor Ort.",
             final_h2="Haben Sie ein Objekt im Blick oder suchen Sie noch?",
             final_p="",
             note="Die Prüfung verringert die Risiken eines Geschäfts; die Entscheidung über Miete oder Kauf treffen Sie."),
@@ -444,7 +443,7 @@ PAGES = {
 "usluga-company": dict(
     body=company_body,
     de=dict(title="Geschäftsgründung in Paraguay: EAS, S.A., S.R.L. | Grand Paraguay",
-            description="Unternehmen in Paraguay gründen: Wahl der Rechtsform EAS, S.A. oder S.R.L., Eintragung, RUC und Firmenkonto – auch Verlegung eines Unternehmens und Erwerb eines laufenden Betriebs.",
+            description="Unternehmen in Paraguay gründen: Wahl der Rechtsform EAS, S.A. oder S.R.L., Eintragung, RUC und Firmenkonto — auch Verlegung eines Unternehmens und Erwerb eines laufenden Betriebs.",
             lead="Mit einer eigenen Gesellschaft stellen Sie in Paraguay Rechnungen, beschäftigen Mitarbeiter und führen ein Firmenkonto. Wir begleiten Sie von der Wahl der Rechtsform bis zum Start der Geschäftstätigkeit; die Eintragung übernimmt ein geprüfter Partner vor Ort.",
             final_h2="Sprechen Sie uns an",
             final_p="Wir klären mit Ihnen die passende Rechtsform und die nächsten Schritte.",

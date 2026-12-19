@@ -352,8 +352,8 @@ TEXT = {
     passport_sum="Diagramm der Platzierung des paraguayischen Passes: von Platz 39 im Jahr 2006 auf Platz 28 im Jahr 2026.",
     passport_disp=["Platz 39", "Platz 46", "Platz 31", "Platz 33", "Platz 31", "Platz 28"],
 
-    dnm_title="2025 erteilte Aufenthaltstitel (DNM)", dnm_cap="40.600 gegenüber 28.464 im Vorjahr.",
-    dnm_sum="Balkendiagramm der von der DNM erteilten Aufenthaltstitel: 2023 ca. 26.850 (Schätzung), 2024: 28.464, 2025: 40.600.",
+    dnm_title="2025 erteilte Aufenthaltsgenehmigungen (DNM)", dnm_cap="40.600 gegenüber 28.464 im Vorjahr.",
+    dnm_sum="Balkendiagramm der von der DNM erteilten Aufenthaltsgenehmigungen: 2023 ca. 26.850 (Schätzung), 2024: 28.464, 2025: 40.600.",
     dnm_cats=["2023 (Schätzung)", "2024", "2025"], dnm_disp=["≈26.850", "28.464", "40.600"],
 
     arg_title="Die Wende mit Argentinien", arg_cap="65.035 Argentinier sind bereits nach Paraguay gezogen.",

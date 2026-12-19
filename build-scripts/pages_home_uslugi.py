@@ -66,9 +66,9 @@ HOME = {
 "de": dict(
     title="Ihr Start in Paraguay: Cédula, Immobilien, Geschäftsgründung | Grand Paraguay",
     description="Grand Paraguay begleitet Ihren Neuanfang in Paraguay: Cédula und Aufenthaltsgenehmigung, Mieten und Kaufen von Immobilien, Geschäftsgründung. Erstanfrage kostenfrei.",
-    kicker="Grand Paraguay – Ihr Partner für den Start in Paraguay",
-    h1="Ihr Neuanfang in Paraguay – sicher und einfach",
-    lead="Wir begleiten Sie persönlich auf dem Weg nach Paraguay: von der Cédula über das passende Zuhause bis zum eigenen Unternehmen – mit einem seriösen Team in Encarnación und verlässlichen Partnern vor Ort.",
+    kicker="Grand Paraguay — Ihr Partner für den Start in Paraguay",
+    h1="Ihr Neuanfang in Paraguay — sicher und einfach",
+    lead="Wir begleiten Sie persönlich auf dem Weg nach Paraguay: von der Cédula über das passende Zuhause bis zum eigenen Unternehmen — mit einem seriösen Team in Encarnación und verlässlichen Partnern vor Ort.",
     cta1="Beratung anfragen", cta2="Leistungen ansehen",
     services_h2="Leistungen",
     svc_desc={"usluga-residencia": "Von der ersten Unterlage bis zur Cédula: sorgfältig vorbereitet und persönlich begleitet.",
@@ -91,19 +91,19 @@ WELCOME = {
     list_intro="Unser Service umfasst:",
     items=["die Cédula, das paraguayische Ausweisdokument, mit der damit einhergehenden Aufenthaltsgenehmigung",
            "Mieten und Kaufen von Immobilien", "Geschäftsgründung"],
-    p2="Um das Paket abzurunden, können Sie bei uns auch eine Begleitung für Ihren Neuanfang im Alltag in Encarnación buchen – zum Beispiel für Schul- oder Arzttermine in Ihrer Landessprache.",
+    p2="Um das Paket abzurunden, können Sie bei uns auch eine Begleitung für Ihren Neuanfang im Alltag in Encarnación buchen — zum Beispiel für Schul- oder Arzttermine in Ihrer Landessprache.",
     p3="Weitere Wünsche? Lassen Sie es uns wissen …",
     p4='Denn grundsätzlich lautet unser Motto: „Geht nicht, gibt’s nicht!“ Wir finden die passende Umsetzung für Ihre Träume. Sprechen Sie uns an. Die Erstanfrage ist kostenfrei; weitere, eingehende Beratung erfolgt nach unseren <a href="{stoimost}">Tarifen</a>.',
     more="mehr lesen …",
-    more_p="Wir sind ein Dienstleistungsunternehmen und fungieren als Bindeglied zwischen Ihnen und den Ansprechpartnern, die für einen reibungslosen Ablauf nötig sind – etwa Behörden, Notaren, Rechtsanwälten und Immobilienmaklern. Wir haben den Prozess selbst durchlaufen; aus dieser eigenen Erfahrung sind unsere zuverlässigen Kontakte hervorgegangen. So unterstützen wir Sie mit einem guten Gefühl, mit Informationen aus erster Hand und mit einer soliden Grundlage für Ihren Lebensschritt nach Paraguay.",
+    more_p="Wir sind ein Dienstleistungsunternehmen und fungieren als Bindeglied zwischen Ihnen und den Ansprechpartnern, die für einen reibungslosen Ablauf nötig sind — etwa Behörden, Notaren, Rechtsanwälten und Immobilienmaklern. Wir haben den Prozess selbst durchlaufen; aus dieser eigenen Erfahrung sind unsere zuverlässigen Kontakte hervorgegangen. So unterstützen wir Sie mit einem guten Gefühl, mit Informationen aus erster Hand und mit einer soliden Grundlage für Ihren Lebensschritt nach Paraguay.",
 ),
 "ru": dict(
     h2="Добро пожаловать!",
-    p1="Опираясь на весь наш личный опыт, мы вместе с превосходной, серьёзной командой поможем вам сделать старт новой жизни в Парагвае надёжным и простым.",
+    p1="Опираясь на весь наш личный опыт и на превосходную, серьёзную команду, мы поможем вам сделать старт новой жизни в Парагвае надёжным и простым.",
     list_intro="Наши услуги:",
     items=["седула — парагвайское удостоверение личности — и связанный с ней вид на жительство",
            "аренда и покупка недвижимости", "открытие бизнеса"],
-    p2="Чтобы пакет был полным, вы можете заказать у нас и сопровождение в первые месяцы повседневной жизни в Энкарнасьоне — например, в школу или к врачу, на вашем родном языке.",
+    p2="Чтобы пакет был полным, вы можете заказать у нас и сопровождение для нового начала в повседневной жизни в Энкарнасьоне — например, в школу или к врачу, на вашем родном языке.",
     p3="Есть другие пожелания? Сообщите нам…",
     p4='Ведь наш главный девиз: «Нет ничего невозможного!» Мы найдём подходящее воплощение для вашей мечты. Обращайтесь к нам. Первичное обращение бесплатно; дальнейшие подробные консультации — по нашим <a href="{stoimost}">тарифам</a>.',
     more="читать дальше…",
@@ -129,7 +129,7 @@ WELCOME = {
            "renting and buying property", "setting up a business"],
     p2="To round off the package, you can also book assistance with us for your new start in everyday life in Encarnación — for example, for school or doctor's appointments in your own language.",
     p3="Anything else you need? Let us know…",
-    p4='Because our motto is: “Nothing is impossible!” We find the right way to make your dreams a reality. Get in touch. Your initial inquiry is free of charge; further in-depth advice is provided according to our <a href="{stoimost}">rates</a>.',
+    p4='After all, our motto is: "Nothing is impossible!" We find the right way to make your dreams a reality. Get in touch. Your initial inquiry is free of charge; further in-depth advice is provided according to our <a href="{stoimost}">rates</a>.',
     more="read more…",
     more_p="We are a service company and act as the link between you and the people needed for a smooth process — such as authorities, notaries, lawyers and real estate agents. We have been through the process ourselves, and our reliable contacts grew out of that experience. This allows us to support you with confidence, with first-hand information and with a solid foundation for your move to Paraguay.",
 ),
@@ -366,7 +366,7 @@ TEASERS = {
      "mit den Folgen eines übersehenen Details in den Unterlagen dasteht. Eine klare Vereinbarung "
      "über Umfang und Kosten, ein echtes Team — ohne Anonymität."),
     ("keisy", "Fallstudien",
-     "Beispielszenarien, keine realen Mandantenfälle: typische, verallgemeinerte Geschichten — Aufenthaltstitel, Investitionen, Geschäft "
+     "Beispielszenarien, keine realen Mandantenfälle: typische, verallgemeinerte Geschichten — Aufenthaltsgenehmigung, Investitionen, Geschäft "
      "und ein ehrlicher Blick auf die Schwierigkeiten des ersten Jahres. Wir veröffentlichen keine "
      "Namen oder Fotos — gemäß unserer Vertraulichkeitsvereinbarung."),
 ],
@@ -480,7 +480,7 @@ for lang, t in HOME.items():
 USLUGI_PAGE = {
 "de": dict(
     title="Leistungen in Paraguay: Cédula, Immobilien, Geschäftsgründung | Grand Paraguay",
-    description="Aufenthaltsgenehmigung und Cédula, Mieten und Kaufen von Immobilien, Geschäftsgründung in Paraguay – dazu Begleitung im Alltag in Encarnación. Erstanfrage kostenfrei.",
+    description="Aufenthaltsgenehmigung und Cédula, Mieten und Kaufen von Immobilien, Geschäftsgründung in Paraguay — dazu Begleitung im Alltag in Encarnación. Erstanfrage kostenfrei.",
     h1="Unsere Leistungen",
     lead="Mit persönlicher Erfahrung und einem seriösen Team gestalten wir Ihren Start in Paraguay sicher und einfach. Als Dienstleistungsunternehmen sind wir das Bindeglied zwischen Ihnen und den Behörden, Notaren, Rechtsanwälten und Immobilienmaklern, die für einen reibungslosen Ablauf nötig sind.",
     desc={
