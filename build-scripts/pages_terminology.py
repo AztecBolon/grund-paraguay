@@ -3,14 +3,17 @@
 """Терминология — ru/es/en. Anchor IDs and official Spanish term names are
 identical across all three languages; only definitions and group titles change."""
 import re, os, glob
-from build import page, breadcrumbs, schema_breadcrumb, DOMAIN, href_to, NAV_LABELS, rate_widget
+from build import page, breadcrumbs, schema_breadcrumb, DOMAIN, href_to, NAV_LABELS, rate_widget, alltag_href
 
 def L(lang):
-    return {pid: href_to(pid, lang) for pid in
+    l = {pid: href_to(pid, lang) for pid in
             ["home","uslugi","protsess","riski","stoimost","o-kompanii","konfidentsialnost","keisy","kontakty","terminologiya",
              "viza-vyezd","dokumenty","dok-temporal","dok-permanente","dok-investor","dok-grazhdanstvo",
              "paragvay-hub","pochemu-paragvay","zhizn-v-paragvae","stoimost-zhizni","nalogi-inostrantsev",
-             "banki-perevody","mify-voprosy","meditsina-v-paragvae","usluga-medicina"]}
+             "banki-perevody","mify-voprosy","meditsina-v-paragvae",
+             "usluga-residencia","usluga-realestate","usluga-company","rabota-v-paragvae","karta-paragvaya","turizm"]}
+    l["alltag"] = alltag_href(lang)
+    return l
 
 GROUP_TITLES = {
     "migration": {"ru": "Миграция и резидентура", "es": "Migración y residencia", "en": "Migration & Residency", "de": "Migration und Aufenthalt"},
@@ -24,10 +27,10 @@ GROUP_TITLES = {
 TERMS = [
     ("migration", [
         ("dnm", "DNM", "Dirección Nacional de Migraciones", {
-            "ru": 'Миграционная служба Парагвая. Выдаёт резиденции, ведёт статистику, устанавливает категории заявителей и пошлины (см. резолюцию DNM N° 407/2026 на страницах <a href="{uslugi}">«Услуги»</a> и <a href="{protsess}">«Процесс и сроки»</a>).',
-            "es": 'El servicio de migraciones de Paraguay. Emite residencias, lleva estadísticas y establece las categorías de solicitantes y los aranceles (ver la Resolución DNM N.° 407/2026 en las páginas <a href="{uslugi}">«Servicios»</a> y <a href="{protsess}">«Proceso y plazos»</a>).',
-            "en": 'Paraguay\'s migration service. It issues residencies, keeps statistics, and sets applicant categories and fees (see DNM Resolution N° 407/2026 on the <a href="{uslugi}">"Services"</a> and <a href="{protsess}">"Process & Timeline"</a> pages).',
-            "de": 'Paraguays Migrationsbehörde. Sie erteilt Aufenthaltstitel, führt Statistiken und legt Antragstellerkategorien und Gebühren fest (siehe DNM-Resolution N° 407/2026 auf den Seiten <a href="{uslugi}">„Leistungen“</a> und <a href="{protsess}">„Prozess und Fristen“</a>).',
+            "ru": 'Миграционная служба Парагвая. Выдаёт резиденции, ведёт статистику, устанавливает категории заявителей и пошлины (см. резолюцию DNM N° 407/2026 на страницах <a href="{usluga-residencia}">«ВНЖ и седула»</a> и <a href="{protsess}">«Процесс и сроки»</a>).',
+            "es": 'El servicio de migraciones de Paraguay. Emite residencias, lleva estadísticas y establece las categorías de solicitantes y los aranceles (ver la Resolución DNM N.° 407/2026 en las páginas <a href="{usluga-residencia}">«Residencia y cédula»</a> y <a href="{protsess}">«Proceso y plazos»</a>).',
+            "en": 'Paraguay\'s migration service. It issues residencies, keeps statistics, and sets applicant categories and fees (see DNM Resolution N° 407/2026 on the <a href="{usluga-residencia}">"Residency and Cédula"</a> and <a href="{protsess}">"Process & Timeline"</a> pages).',
+            "de": 'Paraguays Migrationsbehörde. Sie erteilt Aufenthaltstitel, führt Statistiken und legt Antragstellerkategorien und Gebühren fest (siehe DNM-Resolution N° 407/2026 auf den Seiten <a href="{usluga-residencia}">„Aufenthaltsgenehmigung und Cédula“</a> und <a href="{protsess}">„Prozess und Fristen“</a>).',
         }),
         ("residencia-temporal", "Residencia Temporal", "temporary residency", {
             "ru": 'Оформляется по Ley N° 6984/22 «De Migraciones» (ст. 46), действует до 2 лет с возможностью продления на такой же срок, утрачивается при отсутствии в стране свыше 1 года.',
@@ -162,10 +165,10 @@ TERMS = [
             "de": 'Der Zugang ist an formale Beschäftigung und den Status als unbefristeter Resident gebunden; befristete Residenten erhalten keinen automatischen Zugang.',
         }),
         ("carencias", "carencias", "waiting periods before coverage starts", {
-            "ru": 'Сроки ожидания перед тем, как страховой полис начинает покрывать конкретное состояние. У Asismed, одного из крупных локальных страховщиков, — 6 месяцев для задекларированных хронических заболеваний и минимум 12 месяцев для онкологии, болезней почек и печени; незадекларированные состояния не покрываются вовсе. Подробнее на странице <a href="{meditsina-v-paragvae}">«Медицина в Парагвае»</a> и в описании услуги <a href="{usluga-medicina}">«Медицинское сопровождение»</a>.',
-            "es": 'Los períodos de espera antes de que una póliza empiece a cubrir una condición concreta. En Asismed, una de las principales aseguradoras locales, son 6 meses para enfermedades crónicas declaradas y un mínimo de 12 meses para cáncer y enfermedades renales o hepáticas; las condiciones no declaradas no se cubren en absoluto. Más información en la página <a href="{meditsina-v-paragvae}">«Medicina en Paraguay»</a> y en el servicio <a href="{usluga-medicina}">«Asistencia médica»</a>.',
-            "en": 'The waiting periods before a policy starts covering a specific condition. At Asismed, one of the larger local insurers, it\'s 6 months for declared chronic conditions and at least 12 months for cancer, kidney, and liver disease; undeclared conditions aren\'t covered at all. More on the <a href="{meditsina-v-paragvae}">"Healthcare in Paraguay"</a> page and in the <a href="{usluga-medicina}">"Medical Support"</a> service.',
-            "de": 'Die Wartezeiten, bevor eine Police eine bestimmte Erkrankung abzudecken beginnt. Bei Asismed, einem der größeren lokalen Versicherer, sind es 6 Monate für angegebene chronische Erkrankungen und mindestens 12 Monate für Krebs-, Nieren- und Lebererkrankungen; nicht angegebene Erkrankungen werden gar nicht gedeckt. Mehr auf der Seite <a href="{meditsina-v-paragvae}">„Medizin in Paraguay“</a> und bei der Leistung <a href="{usluga-medicina}">„Medizinische Begleitung“</a>.',
+            "ru": 'Сроки ожидания перед тем, как страховой полис начинает покрывать конкретное состояние. У Asismed, одного из крупных локальных страховщиков, — 6 месяцев для задекларированных хронических заболеваний и минимум 12 месяцев для онкологии, болезней почек и печени; незадекларированные состояния не покрываются вовсе. Подробнее на странице <a href="{meditsina-v-paragvae}">«Медицина в Парагвае»</a> и в описании услуги <a href="{alltag}">«Сопровождение в повседневной жизни»</a>.',
+            "es": 'Los períodos de espera antes de que una póliza empiece a cubrir una condición concreta. En Asismed, una de las principales aseguradoras locales, son 6 meses para enfermedades crónicas declaradas y un mínimo de 12 meses para cáncer y enfermedades renales o hepáticas; las condiciones no declaradas no se cubren en absoluto. Más información en la página <a href="{meditsina-v-paragvae}">«Medicina en Paraguay»</a> y en el servicio <a href="{alltag}">«Acompañamiento en la vida diaria»</a>.',
+            "en": 'The waiting periods before a policy starts covering a specific condition. At Asismed, one of the larger local insurers, it\'s 6 months for declared chronic conditions and at least 12 months for cancer, kidney, and liver disease; undeclared conditions aren\'t covered at all. More on the <a href="{meditsina-v-paragvae}">"Healthcare in Paraguay"</a> page and in the <a href="{alltag}">"Everyday Assistance"</a> service.',
+            "de": 'Die Wartezeiten, bevor eine Police eine bestimmte Erkrankung abzudecken beginnt. Bei Asismed, einem der größeren lokalen Versicherer, sind es 6 Monate für angegebene chronische Erkrankungen und mindestens 12 Monate für Krebs-, Nieren- und Lebererkrankungen; nicht angegebene Erkrankungen werden gar nicht gedeckt. Mehr auf der Seite <a href="{meditsina-v-paragvae}">„Medizin in Paraguay“</a> und bei der Leistung <a href="{alltag}">„Begleitung im Alltag“</a>.',
         }),
         ("medicina-prepaga", "medicina prepaga", "prepaid medical plan (Spanish-market term)", {
             "ru": 'Термин испаноязычного рынка для предоплаченного медицинского плана — примерный аналог полиса ДМС, но с иной структурой оплаты (регулярный взнос за доступ к сети клиник, а не возмещение по чекам). В Парагвае так называют планы локальных страховщиков вроде MAPFRE или Asismed — см. страницу <a href="{meditsina-v-paragvae}">«Медицина в Парагвае»</a>.',

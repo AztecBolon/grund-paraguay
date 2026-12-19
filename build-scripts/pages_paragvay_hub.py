@@ -19,7 +19,7 @@ Numbeo/Expatistan ссылаются на #numbeo/#expatistan, т.к. там э�
 (раздел «Хаб «Парагвай для переезда»»), по той же схеме разделения текста и пояснений, что и
 для исходных 12 страниц.
 """
-from build import page, breadcrumbs, schema_breadcrumb, href_to, NAV_LABELS, chart_slider, LANGS
+from build import page, breadcrumbs, schema_breadcrumb, href_to, NAV_LABELS, chart_slider, LANGS, alltag_href, hub_index_sorted
 import map_link   # связка с map.grandparaguay.com; блоки пустые, пока MAP_LIVE = False
 from chart_data import build_topics, render_topic, UI_LABELS
 
@@ -28,17 +28,14 @@ def L(lang):
     ids = ["home", "uslugi", "stoimost", "riski", "protsess", "terminologiya",
            "paragvay-hub", "pochemu-paragvay", "zhizn-v-paragvae", "stoimost-zhizni",
            "nalogi-inostrantsev", "banki-perevody", "viza-vyezd", "mify-voprosy",
-           "dokumenty", "dok-temporal", "turizm", "meditsina-v-paragvae", "usluga-medicina",
-           "usluga-compliance", "rabota-v-paragvae", "karta-paragvaya", "attr-filadelfia"]
-    return {pid: href_to(pid, lang) for pid in ids}
+           "dokumenty", "dok-temporal", "dok-permanente", "dok-investor", "dok-grazhdanstvo", "turizm",
+           "meditsina-v-paragvae", "usluga-residencia", "rabota-v-paragvae", "karta-paragvaya", "attr-filadelfia"]
+    l = {pid: href_to(pid, lang) for pid in ids}
+    l["alltag"] = alltag_href(lang)
+    return l
 
 
-HUB_LABEL = {
-    "ru": "Парагвай для переезда",
-    "es": "Paraguay para mudarse",
-    "en": "Paraguay for Relocation",
-    "de": "Paraguay für Auswanderer",
-}
+HUB_LABEL = {lang: NAV_LABELS[lang]["paragvay-hub"] for lang in LANGS}
 
 MORE = {"ru": "Подробнее →", "es": "Más →", "en": "Learn more →", "de": "Mehr erfahren →"}
 
@@ -208,56 +205,41 @@ DESC = {
 HUB_PAGE_ORDER = ["pochemu-paragvay", "zhizn-v-paragvae", "stoimost-zhizni", "nalogi-inostrantsev",
                    "banki-perevody", "viza-vyezd", "mify-voprosy"]
 
+# 19.12.2026 — хаб переименован в «Paraguay: Wichtig zu wissen» и стал алфавитным указателем всех
+# справочных страниц (HUB_INDEX в build.py, сортировка по алфавиту каждого языка). DE — утверждённый
+# текст, RU/ES/EN — переводы. Слайдер «Paraguay in Zahlen» оставлен под указателем.
 LANDING = {
+    "de": dict(
+        title_tag="Paraguay: Wichtig zu wissen – von A bis Z | Grand Paraguay",
+        description="Das Wichtigste über Paraguay von A bis Z: Arbeiten, Banken, Dokumente, Lebenshaltungskosten, Medizin, Staatsbürgerschaft, Steuern, Visum und mehr – kompakt und mit Quellen.",
+        lead="Hier haben wir unser Wissen über Paraguay zusammengetragen – aus eigener Erfahrung und aus offiziellen Quellen. Die Themen sind alphabetisch geordnet; jede Seite bietet einen kompakten Überblick.",
+        note="Die Angaben entsprechen dem Stand ihrer Veröffentlichung; maßgeblich sind stets die Vorgaben der zuständigen Behörden.",
+        index_h2="Von A bis Z",
+        stats_heading="Paraguay in Zahlen",
+    ),
     "ru": dict(
-        h1="Парагвай для переезда",
-        lead="Справочник о жизни в Парагвае для тех, кто рассматривает переезд: климат и районы, "
-             "налоги, банки и переводы денег, визы и документы, честное сравнение с соседними странами.",
+        title_tag="Парагвай: важно знать — от А до Я | Grand Paraguay",
+        description="Главное о Парагвае от А до Я: работа, банки, документы, стоимость жизни, медицина, гражданство, налоги, виза и другое — кратко и с источниками.",
+        lead="Здесь мы собрали наши знания о Парагвае — из собственного опыта и официальных источников. Темы расположены в алфавитном порядке; каждая страница даёт краткий обзор.",
+        note="Сведения актуальны на дату публикации; определяющими всегда остаются требования компетентных ведомств.",
+        index_h2="От А до Я",
         stats_heading="Парагвай в цифрах",
-        intro="Прежде чем разбираться, какая услуга нужна именно вам, обычно возникает вопрос проще и "
-              "шире — а что вообще собой представляет жизнь в этой стране. Русскоязычного контента о "
-              "Парагвае почти нет: телеграм-сообщества переехавших и интересующихся исчисляются тысячами, "
-              "а внятных текстов и видео на русском — единицы. Этот раздел закрывает разрыв — рабочий "
-              "справочник, к которому можно возвращаться на разных этапах решения.",
-        title_tag="Парагвай для переезда: климат, налоги, банки, визы, мифы | Grand Paraguay",
     ),
     "es": dict(
-        h1="Paraguay para mudarse",
-        lead="Guía sobre la vida en Paraguay para quienes evalúan mudarse: clima y barrios, impuestos, "
-             "bancos y transferencias de dinero, visado y documentos, comparación honesta con los países vecinos.",
+        title_tag="Paraguay: lo que conviene saber, de la A a la Z | Grand Paraguay",
+        description="Lo esencial sobre Paraguay de la A a la Z: trabajo, bancos, documentos, costo de vida, medicina, ciudadanía, impuestos, visa y más, de forma concisa y con fuentes.",
+        lead="Aquí reunimos lo que sabemos sobre Paraguay, a partir de nuestra propia experiencia y de fuentes oficiales. Los temas están ordenados alfabéticamente; cada página ofrece un resumen conciso.",
+        note="La información corresponde a la fecha de su publicación; prevalecen siempre las disposiciones de las autoridades competentes.",
+        index_h2="De la A a la Z",
         stats_heading="Paraguay en cifras",
-        intro="Antes de decidir qué servicio necesita exactamente, suele surgir una pregunta más simple y "
-              "más amplia: cómo es en realidad la vida en este país. Casi no existe contenido en ruso sobre "
-              "Paraguay: las comunidades de Telegram de quienes ya se mudaron o están interesados se cuentan "
-              "por miles, mientras que los textos y videos claros en ruso son escasos. Esta sección cubre ese "
-              "vacío — un recurso de referencia al que se puede volver en distintas etapas de la decisión.",
-        title_tag="Paraguay para mudarse: clima, impuestos, bancos, visados, mitos | Grand Paraguay",
     ),
     "en": dict(
-        h1="Paraguay for Relocation",
-        lead="A guide to life in Paraguay for anyone considering relocating: climate and neighborhoods, "
-             "taxes, banking and money transfers, visas and documents, an honest comparison with neighboring countries.",
+        title_tag="Paraguay: Good to Know, from A to Z | Grand Paraguay",
+        description="The essentials about Paraguay from A to Z: work, banking, documents, cost of living, healthcare, citizenship, taxes, visas and more — concise and sourced.",
+        lead="Here we have gathered what we know about Paraguay — from our own experience and from official sources. The topics are listed alphabetically; each page offers a concise overview.",
+        note="The information reflects the date of publication; the requirements of the competent authorities always take precedence.",
+        index_h2="From A to Z",
         stats_heading="Paraguay in Numbers",
-        intro="Before figuring out which service you actually need, a simpler and broader question usually "
-              "comes up first — what everyday life in this country is actually like. There's almost no "
-              "Russian-language content about Paraguay: Telegram communities of people who have already moved "
-              "or are just curious run into the thousands, while clear, well-researched texts and videos in "
-              "Russian are rare. This section closes that gap — a working reference you can come back to at "
-              "different stages of the decision.",
-        title_tag="Paraguay for Relocation: Climate, Taxes, Banks, Visas, Myths | Grand Paraguay",
-    ),
-    "de": dict(
-        h1="Paraguay für Auswanderer",
-        lead="Ratgeber zum Leben in Paraguay für alle, die einen Umzug erwägen: Klima und Stadtviertel, "
-             "Steuern, Banken und Geldtransfers, Visum und Dokumente, ehrlicher Vergleich mit den Nachbarländern.",
-        stats_heading="Paraguay in Zahlen",
-        intro="Bevor man klärt, welche Dienstleistung man eigentlich braucht, stellt sich meist zuerst eine "
-              "einfachere und umfassendere Frage — wie das Leben in diesem Land überhaupt aussieht. "
-              "Russischsprachige Inhalte über Paraguay gibt es kaum: Telegram-Communities von Ausgewanderten "
-              "und Interessierten zählen in die Tausende, verständliche Texte und Videos auf Russisch dagegen "
-              "sind rar. Dieser Abschnitt schließt diese Lücke — ein Nachschlagewerk, zu dem man in "
-              "verschiedenen Phasen der Entscheidung zurückkehren kann.",
-        title_tag="Paraguay für Auswanderer: Klima, Steuern, Banken, Visa, Mythen | Grand Paraguay",
     ),
 }
 
@@ -278,63 +260,27 @@ def build_hub_landing():
     for lang in LANGS:
         l = L(lang)
         t = LANDING[lang]
-
-        blocks_html = ""
-        for page_id in HUB_PAGE_ORDER:
-            blocks_html += f'''
-    <article class="card" style="margin-bottom:24px;">
-      <h3>{CARD_TITLE[lang][page_id]}</h3>
-      <p style="font-size:16px;">{DESC[lang][page_id]}</p>
-      <a class="card-link" href="{l[page_id]}">{MORE[lang]}</a>
-    </article>'''
-
-        # 21.08.2026 — «Туризм» (20 достопримечательностей + анонс-страница, pages_turizm.py),
-        # старт RU-only; 21.08.2026 вечер — переведена на ES/EN/DE (тем же запросом заказчика,
-        # что и «Релокация организаций»). Не входит в HUB_PAGE_ORDER (тот список — про сами
-        # страницы хаба «Парагвай для переезда»), добавлена отдельной карточкой ниже для всех
-        # 4 языков, тем же приёмом, что и «Релокация организаций» на «Услугах» (RELOCATION_CARD
-        # в pages_home_uslugi.py).
-        tour_title, tour_desc = TOUR_CARD[lang]
-        blocks_html += f'''
-    <article class="card" style="margin-bottom:24px;">
-      <h3>{tour_title}</h3>
-      <p style="font-size:16px;">{tour_desc}</p>
-      <a class="card-link" href="{l['turizm']}">{MORE[lang]}</a>
-    </article>'''
-
-        # «Медицина в Парагвае» — подстраница хаба (24.08.2026, старт RU-only; 27.08.2026 —
-        # переведена на ES/EN/DE), карточка на лендинге тем же приёмом, что и «Туризм» выше.
-        meditsina_title, meditsina_desc = MEDITSINA_CARD[lang]
-        blocks_html += f'''
-    <article class="card" style="margin-bottom:24px;">
-      <h3>{meditsina_title}</h3>
-      <p style="font-size:16px;">{meditsina_desc}</p>
-      <a class="card-link" href="{l['meditsina-v-paragvae']}">{MORE[lang]}</a>
-    </article>'''
-
-        # «Работа в Парагвае» — подстраница хаба (28.08.2026), карточка тем же приёмом, что и
-        # «Туризм»/«Медицина в Парагвае» выше.
-        rabota_title, rabota_desc = RABOTA_CARD[lang]
-        blocks_html += f'''
-    <article class="card" style="margin-bottom:24px;">
-      <h3>{rabota_title}</h3>
-      <p style="font-size:16px;">{rabota_desc}</p>
-      <a class="card-link" href="{l['rabota-v-paragvae']}">{MORE[lang]}</a>
-    </article>'''
-
-        # «Карта Парагвая» — подстраница хаба (15.10.2026), карточка тем же приёмом.
-        karta_title, karta_desc = KARTA_CARD[lang]
-        blocks_html += f'''
-    <article class="card" style="margin-bottom:24px;">
-      <h3>{karta_title}</h3>
-      <p style="font-size:16px;">{karta_desc}</p>
-      <a class="card-link" href="{l['karta-paragvaya']}">{MORE[lang]}</a>
-    </article>'''
-
-        body = f'''
+        groups = []
+        for letter, entries in hub_index_sorted(lang):
+            items = "\n".join(
+                f'        <li><a href="{href_to(pid, lang)}">{title}</a><span>{desc}</span></li>'
+                for pid, title, desc in entries)
+            groups.append(f'    <h3 class="abc-letter" id="abc-{letter.lower()}">{letter}</h3>\n'
+                          f'    <ul>\n{items}\n    </ul>')
+        index_html = "\n".join(groups)
+        body = f"""
 {crumbs(lang, HUB_LABEL[lang])}
-{hero(t["h1"], t["lead"], compact=True)}
+{hero(HUB_LABEL[lang], t["lead"], compact=True)}
 <section style="padding-top:0;">
+  <div class="prose">
+    <p class="service-note">{t["note"]}</p>
+    <h2>{t["index_h2"]}</h2>
+    <div class="abc-index">
+{index_html}
+    </div>
+  </div>
+</section>
+<section class="section-alt">
   <div class="wrap">
     <h2 style="margin-top:0">{t["stats_heading"]}</h2>
     {chart_slider(
@@ -344,16 +290,10 @@ def build_hub_landing():
     )}
   </div>
 </section>
-<section class="section-alt">
-  <div class="prose">
-    <p>{t["intro"]}</p>
-
-    {blocks_html}
-  </div>
-</section>
-'''
-        page("paragvay-hub", lang, t["title_tag"], t["lead"], body,
+"""
+        page("paragvay-hub", lang, t["title_tag"], t["description"], body,
              extra_schema=schema_crumbs(lang, HUB_LABEL[lang], "paragvay-hub"))
+
 
 # ============================================================ 1. ПОЧЕМУ ПАРАГВАЙ
 
@@ -1860,12 +1800,12 @@ def build_meditsina():
 
     <h2>Если нужна помощь с выбором</h2>
     <p>Переводчик на приёме у врача (по часам) и подсказка по страховке — в том числе
-    рекомендация типичных, распространённых страховщиков — отдельная услуга,
-    <a href="{l['usluga-medicina']}">«Медицинское сопровождение»</a>.</p>
+    рекомендация типичных, распространённых страховщиков — часть услуги
+    <a href="{l['alltag']}">«Сопровождение в повседневной жизни в Энкарнасьоне»</a>.</p>
 
     <h2>Смотрите также</h2>
     <ul>
-      <li><a href="{l['usluga-medicina']}">«Медицинское сопровождение»</a> — переводчик у врача и
+      <li><a href="{l['alltag']}">«Сопровождение в повседневной жизни»</a> — переводчик у врача и
       подсказка по страховке</li>
       <li><a href="{l['mify-voprosy']}">«Мифы и вопросы»</a> — денге и другие риски здоровья</li>
       <li><a href="{l['terminologiya']}#ips">«Терминология»: IPS</a> — короткое определение с
@@ -1954,12 +1894,12 @@ def build_meditsina():
 
     <h2>Si necesita ayuda para elegir</h2>
     <p>Un intérprete en la consulta médica (por hora) y orientación sobre el seguro — incluida la
-    recomendación de aseguradoras típicas y habituales — son un servicio aparte,
-    <a href="{l['usluga-medicina']}">«Asistencia médica»</a>.</p>
+    recomendación de aseguradoras típicas y habituales — forman parte del servicio
+    <a href="{l['alltag']}">«Acompañamiento en la vida diaria en Encarnación»</a>.</p>
 
     <h2>Vea también</h2>
     <ul>
-      <li><a href="{l['usluga-medicina']}">«Asistencia médica»</a> — intérprete en la consulta y
+      <li><a href="{l['alltag']}">«Acompañamiento en la vida diaria»</a> — intérprete en la consulta y
       orientación sobre el seguro</li>
       <li><a href="{l['mify-voprosy']}">«Mitos y preguntas»</a> — el dengue y otros riesgos de
       salud</li>
@@ -2045,12 +1985,12 @@ def build_meditsina():
 
     <h2>If you need help choosing</h2>
     <p>An interpreter at medical appointments (by the hour) and pointers on insurance — including
-    recommendations of typical, widely used insurers — are a separate service, <a href="{l['usluga-medicina']}">"Medical
-    Support"</a>.</p>
+    recommendations of typical, widely used insurers — are part of our <a href="{l['alltag']}">"Everyday Assistance in
+    Encarnación"</a> service.</p>
 
     <h2>See also</h2>
     <ul>
-      <li><a href="{l['usluga-medicina']}">"Medical Support"</a> — an interpreter at the doctor's and
+      <li><a href="{l['alltag']}">"Everyday Assistance"</a> — an interpreter at the doctor's and
       insurance pointers</li>
       <li><a href="{l['mify-voprosy']}">"Myths & Questions"</a> — dengue and other health
       risks</li>
@@ -2147,12 +2087,12 @@ def build_meditsina():
 
     <h2>Wenn Sie Hilfe bei der Wahl brauchen</h2>
     <p>Ein Dolmetscher beim Arzttermin (nach Stunden) und eine Orientierung zur Versicherung —
-    einschließlich der Empfehlung typischer, verbreiteter Versicherer — sind eine eigene Leistung,
-    <a href="{l['usluga-medicina']}">„Medizinische Begleitung“</a>.</p>
+    einschließlich der Empfehlung typischer, verbreiteter Versicherer — sind Teil der Leistung
+    <a href="{l['alltag']}">„Begleitung im Alltag in Encarnación“</a>.</p>
 
     <h2>Siehe auch</h2>
     <ul>
-      <li><a href="{l['usluga-medicina']}">„Medizinische Begleitung“</a> —
+      <li><a href="{l['alltag']}">„Begleitung im Alltag“</a> —
       Dolmetscher beim Arzt und Orientierung zur Versicherung</li>
       <li><a href="{l['mify-voprosy']}">„Mythen und Fragen“</a> — Dengue und andere
       Gesundheitsrisiken</li>
@@ -2278,8 +2218,8 @@ def build_rabota():
 
     <h2>Если нужна помощь</h2>
     <p>Ведение отчётности после регистрации RUC, контроль сроков и сопровождение переписки с
-    ведомствами — отдельная услуга,
-    <a href="{l['usluga-compliance']}">«Сопровождение и комплаенс»</a>.</p>
+    ведомствами — часть услуги
+    <a href="{l['usluga-residencia']}">«ВНЖ и седула»</a>.</p>
 
     <h2>Смотрите также</h2>
     <ul>
@@ -2290,7 +2230,7 @@ def build_rabota():
       <li><a href="{l['terminologiya']}#ips">«Терминология»: IPS</a>,
       <a href="{l['terminologiya']}#cedula">Cédula</a> и
       <a href="{l['terminologiya']}#ruc">RUC</a> — короткие определения</li>
-      <li><a href="{l['usluga-compliance']}">«Сопровождение и комплаенс»</a> — ведение
+      <li><a href="{l['usluga-residencia']}">«ВНЖ и седула»</a> — ведение
       отчётности после трудоустройства</li>
     </ul>'''
     elif lang == "es":
@@ -2362,8 +2302,8 @@ def build_rabota():
 
     <h2>Si necesita ayuda</h2>
     <p>La gestión de las declaraciones tras inscribir el RUC, el control de plazos y el
-    acompañamiento en la correspondencia con los organismos son un servicio aparte,
-    <a href="{l['usluga-compliance']}">«Acompañamiento y cumplimiento»</a>.</p>
+    acompañamiento en la correspondencia con los organismos forman parte del servicio
+    <a href="{l['usluga-residencia']}">«Residencia y cédula»</a>.</p>
 
     <h2>Vea también</h2>
     <ul>
@@ -2374,7 +2314,7 @@ def build_rabota():
       <li><a href="{l['terminologiya']}#ips">«Terminología»: IPS</a>,
       <a href="{l['terminologiya']}#cedula">Cédula</a> y
       <a href="{l['terminologiya']}#ruc">RUC</a> — definiciones breves</li>
-      <li><a href="{l['usluga-compliance']}">«Acompañamiento y cumplimiento»</a> — gestión de
+      <li><a href="{l['usluga-residencia']}">«Residencia y cédula»</a> — gestión de
       declaraciones tras el empleo</li>
     </ul>'''
     elif lang == "en":
@@ -2444,8 +2384,8 @@ def build_rabota():
 
     <h2>If you need help</h2>
     <p>Handling tax filings after RUC registration, tracking deadlines, and managing
-    correspondence with government agencies is a separate service,
-    <a href="{l['usluga-compliance']}">"Ongoing Compliance"</a>.</p>
+    correspondence with government agencies are part of our
+    <a href="{l['usluga-residencia']}">"Residency and Cédula"</a> service.</p>
 
     <h2>See also</h2>
     <ul>
@@ -2456,7 +2396,7 @@ def build_rabota():
       <li><a href="{l['terminologiya']}#ips">"Terminology": IPS</a>,
       <a href="{l['terminologiya']}#cedula">Cédula</a>, and
       <a href="{l['terminologiya']}#ruc">RUC</a> — short definitions</li>
-      <li><a href="{l['usluga-compliance']}">"Ongoing Compliance"</a> — handling filings after
+      <li><a href="{l['usluga-residencia']}">"Residency and Cédula"</a> — handling filings after
       you start working</li>
     </ul>'''
     else:  # de
@@ -2532,8 +2472,8 @@ def build_rabota():
 
     <h2>Wenn Sie Hilfe brauchen</h2>
     <p>Die laufende Erklärungsführung nach der RUC-Anmeldung, die Fristenkontrolle und die
-    Begleitung im Schriftverkehr mit den Behörden sind eine eigene Leistung,
-    <a href="{l['usluga-compliance']}">„Begleitung und Compliance“</a>.</p>
+    Begleitung im Schriftverkehr mit den Behörden sind Teil der Leistung
+    <a href="{l['usluga-residencia']}">„Aufenthaltsgenehmigung und Cédula“</a>.</p>
 
     <h2>Siehe auch</h2>
     <ul>
@@ -2544,7 +2484,7 @@ def build_rabota():
       <li><a href="{l['terminologiya']}#ips">„Terminologie“: IPS</a>,
       <a href="{l['terminologiya']}#cedula">Cédula</a> und
       <a href="{l['terminologiya']}#ruc">RUC</a> — kurze Definitionen</li>
-      <li><a href="{l['usluga-compliance']}">„Begleitung und Compliance“</a> — laufende
+      <li><a href="{l['usluga-residencia']}">„Aufenthaltsgenehmigung und Cédula“</a> — laufende
       Erklärungsführung nach dem Arbeitsbeginn</li>
     </ul>'''
 

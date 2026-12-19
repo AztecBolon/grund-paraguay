@@ -339,5 +339,8 @@ def build_attraction_pages():
                  body, extra_schema=schema_crumbs_attr(lang, page_id, tr["title"]))
 
 
-build_turizm_hub()
-build_attraction_pages()
+# Запуск только как скрипт: pages_sitemap.py импортирует ATTRACTIONS/ATTR_TEXT для карты сайта
+# (19.12.2026) — импорт не должен пересобирать страницы как побочный эффект.
+if __name__ == "__main__":
+    build_turizm_hub()
+    build_attraction_pages()

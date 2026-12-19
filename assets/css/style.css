@@ -577,3 +577,27 @@ a.doc-step:hover{ border-color:var(--blue); color:var(--ink); }
 }
 .final-cta h2{ color:var(--ink-on-dark); margin-top:0; }
 .final-cta p{ color:var(--ink-dim-on-dark); }
+
+/* ---------- 19.12.2026: блок «Herzlich willkommen!» на Главной (раскрытие «mehr lesen …» через
+   <details>, без JS), указатель A–Z хаба «Wichtig zu wissen», короткая оговорка на страницах услуг */
+.welcome h2{ margin-top:0; }
+.welcome ul{ margin:0 0 var(--space-2); padding-left:22px; }
+.welcome li{ margin-bottom:4px; }
+.welcome details{ margin-top:var(--space-2); }
+.welcome details summary{
+  display:inline-block; cursor:pointer; color:var(--blue); font-weight:600; font-size:15px; list-style:none;
+}
+.welcome details summary::-webkit-details-marker{ display:none; }
+.welcome details[open] summary{ margin-bottom:var(--space-2); }
+.final-cta p a{ color:var(--ink-on-dark); }
+.service-note{ font-size:14px; color:var(--ink-muted); }
+.abc-index{ margin:0; }
+.abc-letter{
+  font-family:"IBM Plex Mono", monospace; font-size:22px; color:var(--red); margin:var(--space-3) 0 var(--space-1);
+  border-bottom:1px solid rgba(20,33,59,.12); padding-bottom:4px;
+}
+.abc-index ul{ list-style:none; margin:0; padding:0; }
+.abc-index li{ margin:0 0 12px; }
+.abc-index li a{ font-weight:600; text-decoration:none; }
+.abc-index li a:hover{ text-decoration:underline; }
+.abc-index li span{ display:block; font-size:15px; color:var(--ink-secondary); }

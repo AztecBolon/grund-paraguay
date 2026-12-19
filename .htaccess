@@ -21,6 +21,34 @@ RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !=https
 RewriteRule ^(.*)$ https://grandparaguay.com/$1 [R=301,L]
 
+# Перестройка раздела услуг и хаба (19.12.2026): старые адреса удалённых страниц → ближайшая новая
+# страница. NE — чтобы «#alltag» не экранировался в %23.
+RewriteRule ^de/begleitung-und-compliance\.html$ https://grandparaguay.com/de/aufenthaltstitel.html [R=301,L,NE]
+RewriteRule ^de/paraguayische-staatsbuergerschaft\.html$ https://grandparaguay.com/de/dokumente-einbuergerung.html [R=301,L,NE]
+RewriteRule ^de/unternehmensrelokation\.html$ https://grandparaguay.com/de/unternehmensgruendung.html [R=301,L,NE]
+RewriteRule ^de/kauf-und-verkauf-von-unternehmen\.html$ https://grandparaguay.com/de/unternehmensgruendung.html [R=301,L,NE]
+RewriteRule ^de/medizinische-begleitung\.html$ https://grandparaguay.com/de/dienstleistungen.html#alltag [R=301,L,NE]
+RewriteRule ^de/paraguay-fuer-auswanderer\.html$ https://grandparaguay.com/de/paraguay-wichtig-zu-wissen.html [R=301,L,NE]
+RewriteRule ^ru/soprovozhdenie-i-komplaens\.html$ https://grandparaguay.com/ru/rezidentura.html [R=301,L,NE]
+RewriteRule ^ru/grazhdanstvo-paragvaya\.html$ https://grandparaguay.com/ru/dokumenty-grazhdanstvo.html [R=301,L,NE]
+RewriteRule ^ru/relokatsiya-organizatsiy\.html$ https://grandparaguay.com/ru/otkrytie-kompanii.html [R=301,L,NE]
+RewriteRule ^ru/pokupka-i-prodazha-biznesa\.html$ https://grandparaguay.com/ru/otkrytie-kompanii.html [R=301,L,NE]
+RewriteRule ^ru/meditsinskoe-soprovozhdenie\.html$ https://grandparaguay.com/ru/uslugi.html#alltag [R=301,L,NE]
+RewriteRule ^ru/investorskiy-put\.html$ https://grandparaguay.com/ru/rezidentura.html [R=301,L,NE]
+RewriteRule ^ru/paragvay-dlya-pereezda\.html$ https://grandparaguay.com/ru/paragvay-vazhno-znat.html [R=301,L,NE]
+RewriteRule ^es/acompanamiento-y-cumplimiento\.html$ https://grandparaguay.com/es/residencia-y-cedula.html [R=301,L,NE]
+RewriteRule ^es/ciudadania-paraguaya\.html$ https://grandparaguay.com/es/documentos-naturalizacion.html [R=301,L,NE]
+RewriteRule ^es/relocalizacion-de-empresas\.html$ https://grandparaguay.com/es/apertura-de-empresa.html [R=301,L,NE]
+RewriteRule ^es/compra-y-venta-de-empresas\.html$ https://grandparaguay.com/es/apertura-de-empresa.html [R=301,L,NE]
+RewriteRule ^es/asistencia-medica\.html$ https://grandparaguay.com/es/servicios.html#alltag [R=301,L,NE]
+RewriteRule ^es/mudarse-a-paraguay\.html$ https://grandparaguay.com/es/paraguay-lo-que-conviene-saber.html [R=301,L,NE]
+RewriteRule ^en/ongoing-compliance\.html$ https://grandparaguay.com/en/residency-and-cedula.html [R=301,L,NE]
+RewriteRule ^en/paraguayan-citizenship\.html$ https://grandparaguay.com/en/documents-citizenship.html [R=301,L,NE]
+RewriteRule ^en/business-relocation\.html$ https://grandparaguay.com/en/company-formation.html [R=301,L,NE]
+RewriteRule ^en/buying-selling-a-business\.html$ https://grandparaguay.com/en/company-formation.html [R=301,L,NE]
+RewriteRule ^en/medical-support\.html$ https://grandparaguay.com/en/services.html#alltag [R=301,L,NE]
+RewriteRule ^en/paraguay-for-relocation\.html$ https://grandparaguay.com/en/paraguay-good-to-know.html [R=301,L,NE]
+
 # Сборочные скрипты и служебные файлы, если вдруг окажутся на сервере.
 RewriteRule ^(build-scripts|\.git)(/|$) - [F,L]
 </IfModule>

@@ -152,7 +152,9 @@ SLUGS = {
     # уже переведёнными 12 страницами (короткие, по-язычно осмысленные, без диакритики в URL).
     # helper-функции в этом файле (slug/href_to/header/page) по-прежнему рассчитаны на страницы
     # без части языков — это больше не нужно для хаба, но осталось общим механизмом на будущее.
-    "paragvay-hub":       {"ru": "paragvay-dlya-pereezda.html",     "es": "mudarse-a-paraguay.html",         "en": "paraguay-for-relocation.html", "de": "paraguay-fuer-auswanderer.html"},
+    # 19.12.2026 — хаб переименован в «Paraguay: Wichtig zu wissen» (алфавитный указатель всех справочных
+    # страниц, HUB_INDEX ниже); новые слаги под новое название, старые адреса — 301 в .htaccess.
+    "paragvay-hub":       {"ru": "paragvay-vazhno-znat.html",       "es": "paraguay-lo-que-conviene-saber.html", "en": "paraguay-good-to-know.html", "de": "paraguay-wichtig-zu-wissen.html"},
     "pochemu-paragvay":   {"ru": "pochemu-paragvay.html",           "es": "por-que-paraguay.html",           "en": "why-paraguay.html",            "de": "warum-paraguay.html"},
     "zhizn-v-paragvae":   {"ru": "zhizn-v-paragvae.html",           "es": "vida-en-paraguay.html",           "en": "life-in-paraguay.html",         "de": "leben-in-paraguay.html"},
     "stoimost-zhizni":    {"ru": "stoimost-zhizni.html",            "es": "costo-de-vida.html",              "en": "cost-of-living.html",           "de": "lebenshaltungskosten.html"},
@@ -180,42 +182,17 @@ SLUGS = {
     "dok-investor":       {"ru": "dokumenty-investorskiy-put.html",     "es": "documentos-via-inversionista.html",    "en": "documents-investor-path.html",        "de": "dokumente-investorenweg.html"},
     "dok-grazhdanstvo":   {"ru": "dokumenty-grazhdanstvo.html",         "es": "documentos-naturalizacion.html",       "en": "documents-citizenship.html",          "de": "dokumente-einbuergerung.html"},
 
-    # --- Развёрнутые страницы услуг (19.08.2026, старт RU-only, пилот на 2 из 7 услуг —
-    # «Резидентура» и «Инвесторский путь») — по запросу заказчика карточки на «Услугах» станут
-    # анонсами, а полный текст переезжает на отдельные посадочные страницы, по образцу уже
-    # обкатанного паттерна хаба «Парагвай для переезда» (сначала RU, перевод на ES/EN/DE —
-    # отдельным шагом, когда подход утверждён на пилоте). ES/EN/DE-слаги сознательно не заведены
-    # заранее — до перевода страниц это были бы битые ссылки; href_to()/header() уже умеют
-    # пропускать язык, если слага нет (см. slug() выше).
-    # DE-перевод «Резидентуры» — 19.10.2026, по запросу заказчика (ES/EN пока нет).
-    "usluga-residencia":  {"ru": "rezidentura.html", "de": "aufenthaltstitel.html"},
-    "usluga-investor":    {"ru": "investorskiy-put.html"},
-
-    # --- Оставшиеся 5 услуг из 9 (27.08.2026, по запросу заказчика «у нас должны быть страницы
-    # по всем услугам со страницы /uslugi.html?» → «Все 5 сразу, сразу на 4 языках») — полные
-    # страницы + короткие анонсы на «Услугах», сразу мультиязычные (в отличие от пилота
-    # «Резидентура»/«Инвесторский путь», которые остались RU-only). Источник фактуры — уже
-    # опубликованные карточки «Услуг», design/plan-razvernutye-stranitsy-uslug.md (структура и
-    # идеи иллюстраций по каждой) и design/proverka-nalogov-avg2026.md (Impuesto Inmobiliario —
-    # для «Недвижимости»).
-    "usluga-compliance":  {"ru": "soprovozhdenie-i-komplaens.html", "es": "acompanamiento-y-cumplimiento.html",
-                            "en": "ongoing-compliance.html", "de": "begleitung-und-compliance.html"},
-    "usluga-citizenship": {"ru": "grazhdanstvo-paragvaya.html", "es": "ciudadania-paraguaya.html",
-                            "en": "paraguayan-citizenship.html", "de": "paraguayische-staatsbuergerschaft.html"},
+    # --- Услуги (19.12.2026, перестройка раздела по письму заказчицы): ровно три страницы услуг на
+    # всех 4 языках. Слаги существующих страниц сохранены; ES/EN-версии «ВНЖ и седулы» — новые.
+    # Выпавшие из услуг страницы (сопровождение и комплаенс, гражданство, релокация, покупка/продажа
+    # бизнеса, медицинское сопровождение, RU «Инвесторский путь») удалены из SLUGS; их старые адреса
+    # ведут 301-редиректом на ближайшую новую страницу — см. .htaccess в корне репозитория.
+    "usluga-residencia":  {"ru": "rezidentura.html", "es": "residencia-y-cedula.html",
+                            "en": "residency-and-cedula.html", "de": "aufenthaltstitel.html"},
     "usluga-realestate":  {"ru": "nedvizhimost-proverka-i-pokupka.html", "es": "verificacion-y-compra-de-inmuebles.html",
                             "en": "real-estate-verification-purchase.html", "de": "immobilien-pruefung-und-kauf.html"},
     "usluga-company":     {"ru": "otkrytie-kompanii.html", "es": "apertura-de-empresa.html",
                             "en": "company-formation.html", "de": "unternehmensgruendung.html"},
-    "usluga-business":    {"ru": "pokupka-i-prodazha-biznesa.html", "es": "compra-y-venta-de-empresas.html",
-                            "en": "buying-selling-a-business.html", "de": "kauf-und-verkauf-von-unternehmen.html"},
-
-    # --- «Медицинское сопровождение» — девятая услуга (24.08.2026, старт RU-only; 27.08.2026 —
-    # переведена на ES/EN/DE по запросу заказчика «Делай мультиязычность и правь карту сайта»).
-    # Источник фактуры — design/meditsina-strakhovanie-issledovanie.md (проект Cowork). Тот же
-    # паттерн, что и «Резидентура»/«Инвесторский путь»/«Релокация организаций»: полная страница +
-    # короткий анонс на «Услугах».
-    "usluga-medicina":    {"ru": "meditsinskoe-soprovozhdenie.html", "es": "asistencia-medica.html",
-                            "en": "medical-support.html", "de": "medizinische-begleitung.html"},
 
     # --- «Медицина в Парагвае» — подстраница хаба «Парагвай для переезда» (24.08.2026, старт
     # RU-only; 27.08.2026 — переведена на ES/EN/DE, тем же запросом, что и usluga-medicina выше).
@@ -238,17 +215,6 @@ SLUGS = {
     # что связка с map.grandparaguay.com в map_link.py (там MAP_LIVE = False).
     "karta-paragvaya":     {"ru": "karta-paragvaya.html", "es": "mapa-de-paraguay.html",
                              "en": "map-of-paraguay.html", "de": "karte-von-paraguay.html"},
-
-    # --- «Релокация организаций» — восьмая услуга (21.08.2026, старт RU-only; 21.08.2026 —
-    # переведена на ES/EN/DE по запросу заказчика «Делай релокацию и достопримечательности
-    # мультиязычными»). Источник фактуры — design/relokatsiya-organizatsiy-issledovanie.md
-    # (проект Cowork): режим Maquila (Ley N° 1064/97, REDIEX/MIC) как ключевое УТП, уже известные
-    # факты о регистрации компании (EAS/S.A./S.R.L.), отсутствие отдельной корпоративной/
-    # цифровой-номадской визы (команда переезжает через N параллельных дел по уже существующей
-    # услуге «Резидентура»). Пакетная услуга: полная страница + короткий анонс на «Услугах»
-    # (8-я карточка), тот же паттерн пилота, что и «Резидентура»/«Инвесторский путь» выше.
-    "usluga-relocation":  {"ru": "relokatsiya-organizatsiy.html", "es": "relocalizacion-de-empresas.html",
-                            "en": "business-relocation.html", "de": "unternehmensrelokation.html"},
 
     # --- «Туризм» — новая подстраница хаба «Парагвай для переезда» (21.08.2026, старт RU-only;
     # 21.08.2026 — переведена на ES/EN/DE, тем же запросом, что и «Релокация организаций» выше).
@@ -305,7 +271,7 @@ NAV_LABELS = {
            "stoimost": "Стоимость", "o-kompanii": "О компании", "keisy": "Кейсы", "kontakty": "Контакты",
            "konfidentsialnost": "Конфиденциальность (соглашение с клиентом)", "terminologiya": "Терминология и курс валюты",
            "oferta": "Публичная оферта", "politika": "Политика конфиденциальности сайта",
-           "kak-my-rabotaem": "Как мы работаем", "paragvay-hub": "Парагвай для переезда",
+           "kak-my-rabotaem": "Как мы работаем", "paragvay-hub": "Парагвай: важно знать",
            "dokumenty": "Документы по программам", "dok-temporal": "Временная резидентура — документы",
            "dok-permanente": "Постоянная резидентура — документы", "dok-investor": "Инвесторский путь — документы",
            "dok-grazhdanstvo": "Гражданство — документы", "sitemap": "Карта сайта"},
@@ -313,7 +279,7 @@ NAV_LABELS = {
            "stoimost": "Costos", "o-kompanii": "Sobre nosotros", "keisy": "Casos", "kontakty": "Contacto",
            "konfidentsialnost": "Confidencialidad (acuerdo con el cliente)", "terminologiya": "Terminología y tipo de cambio",
            "oferta": "Oferta pública", "politika": "Política de privacidad del sitio",
-           "kak-my-rabotaem": "Cómo trabajamos", "paragvay-hub": "Paraguay para mudarse",
+           "kak-my-rabotaem": "Cómo trabajamos", "paragvay-hub": "Paraguay: lo que conviene saber",
            "dokumenty": "Documentos por programa", "dok-temporal": "Residencia temporal — documentos",
            "dok-permanente": "Residencia permanente — documentos", "dok-investor": "Vía de inversor — documentos",
            "dok-grazhdanstvo": "Ciudadanía — documentos", "sitemap": "Mapa del sitio"},
@@ -321,7 +287,7 @@ NAV_LABELS = {
            "stoimost": "Pricing", "o-kompanii": "About Us", "keisy": "Case Studies", "kontakty": "Contact",
            "konfidentsialnost": "Confidentiality (client agreement)", "terminologiya": "Terminology & exchange rate",
            "oferta": "Public offer", "politika": "Site privacy policy",
-           "kak-my-rabotaem": "How We Work", "paragvay-hub": "Paraguay for Relocation",
+           "kak-my-rabotaem": "How We Work", "paragvay-hub": "Paraguay: Good to Know",
            "dokumenty": "Documents by Program", "dok-temporal": "Temporary Residency — Documents",
            "dok-permanente": "Permanent Residency — Documents", "dok-investor": "Investor Path — Documents",
            "dok-grazhdanstvo": "Citizenship — Documents", "sitemap": "Sitemap"},
@@ -329,11 +295,136 @@ NAV_LABELS = {
            "stoimost": "Preise", "o-kompanii": "Über uns", "keisy": "Fallstudien", "kontakty": "Kontakt",
            "konfidentsialnost": "Vertraulichkeit (Mandantenvereinbarung)", "terminologiya": "Terminologie & Wechselkurs",
            "oferta": "Öffentliches Angebot", "politika": "Datenschutzerklärung der Website",
-           "kak-my-rabotaem": "Wie wir arbeiten", "paragvay-hub": "Paraguay für Auswanderer",
+           "kak-my-rabotaem": "Wie wir arbeiten", "paragvay-hub": "Paraguay: Wichtig zu wissen",
            "dokumenty": "Dokumente nach Programm", "dok-temporal": "Befristeter Aufenthalt — Dokumente",
            "dok-permanente": "Daueraufenthalt — Dokumente", "dok-investor": "Investorenweg — Dokumente",
            "dok-grazhdanstvo": "Staatsbürgerschaft — Dokumente", "sitemap": "Seitenübersicht"},
 }
+
+# 19.12.2026 — подписи трёх услуг и дополнительного пункта «Сопровождение в повседневной жизни»
+# (блок #alltag на странице «Услуги», без своей страницы). Общие для Главной, «Услуг», страниц
+# услуг, карты сайта и терминологии — чтобы названия нигде не разъехались.
+SERVICE_LABELS = {
+    "ru": {"usluga-residencia": "ВНЖ и седула (Cédula)", "usluga-realestate": "Аренда и покупка недвижимости",
+           "usluga-company": "Открытие бизнеса", "alltag": "Сопровождение в повседневной жизни в Энкарнасьоне"},
+    "es": {"usluga-residencia": "Residencia y cédula", "usluga-realestate": "Alquiler y compra de inmuebles",
+           "usluga-company": "Constitución de empresas", "alltag": "Acompañamiento en la vida diaria en Encarnación"},
+    "en": {"usluga-residencia": "Residency and Cédula", "usluga-realestate": "Renting and Buying Property",
+           "usluga-company": "Setting Up a Business", "alltag": "Everyday Assistance in Encarnación"},
+    "de": {"usluga-residencia": "Aufenthaltsgenehmigung und Cédula", "usluga-realestate": "Mieten und Kaufen von Immobilien",
+           "usluga-company": "Geschäftsgründung", "alltag": "Begleitung im Alltag in Encarnación"},
+}
+for _lang in SERVICE_LABELS:
+    NAV_LABELS[_lang].update(SERVICE_LABELS[_lang])
+SERVICE_ORDER = ["usluga-residencia", "usluga-realestate", "usluga-company"]
+ALLTAG_ANCHOR = "alltag"
+
+def alltag_href(lang):
+    """Ссылка на блок «Begleitung im Alltag» на странице «Услуги» (замена бывшей страницы
+    «Медицинское сопровождение»)."""
+    return f"{slug('uslugi', lang)}#{ALLTAG_ANCHOR}"
+
+# 19.12.2026 — хаб «Paraguay: Wichtig zu wissen»: алфавитный указатель справочных страниц.
+# (page_id, название, одна строка описания) по языкам; порядок в списке не важен — хаб и карта
+# сайта сортируют по алфавиту каждого языка (hub_index_sorted ниже). Названия пунктов —
+# подписи указателя; на самих страницах заголовки не меняются.
+HUB_INDEX = {
+"de": [
+    ("rabota-v-paragvae", "Arbeiten in Paraguay", "Arbeitserlaubnis, Cédula und Anmeldung bei RUC und IPS."),
+    ("banki-perevody", "Banken, Konten und Geldtransfers", "Kontoeröffnung, Überweisungen nach Paraguay, Kryptowährungen."),
+    ("dok-temporal", "Befristeter Aufenthalt: Dokumente", "Checkliste für die Residencia Temporal, mit Apostille und Übersetzung."),
+    ("dok-permanente", "Daueraufenthalt: Dokumente", "Checkliste für die Residencia Permanente."),
+    ("dokumenty", "Dokumente nach Programm", "Übersicht der Unterlagen für alle Aufenthaltswege."),
+    ("dok-investor", "Investorenweg: Dokumente", "Direkter Weg zur unbefristeten Aufenthaltsgenehmigung durch eine Investition."),
+    ("karta-paragvaya", "Karte von Paraguay", "Regionen, Städte und Kolonien auf einen Blick."),
+    ("zhizn-v-paragvae", "Leben in Paraguay", "Klima, Städte und Stadtviertel, deutsche und mennonitische Kolonien."),
+    ("stoimost-zhizni", "Lebenshaltungskosten", "Monatliche Ausgaben für Miete, Lebensmittel und Nebenkosten."),
+    ("meditsina-v-paragvae", "Medizin in Paraguay", "Öffentliches System, IPS, Privatkliniken und Krankenversicherung."),
+    ("mify-voprosy", "Mythen und Fragen", "Verbreitete Annahmen über die Auswanderung, mit Quellen geprüft."),
+    ("dok-grazhdanstvo", "Staatsbürgerschaft und Einbürgerung", "Voraussetzungen, Verfahren beim Obersten Gerichtshof, Unterlagen."),
+    ("nalogi-inostrantsev", "Steuern für Ausländer", "Territorialprinzip sowie die Steuern IRE, IVA, IRP und IDU."),
+    ("terminologiya", "Terminologie und Wechselkurs", "Die wichtigsten Begriffe von Apostille bis Cédula und der aktuelle Kurs."),
+    ("turizm", "Tourismus", "20 Sehenswürdigkeiten von Asunción bis in den Chaco."),
+    ("viza-vyezd", "Visum und Einreise", "Einreisebestimmungen, Apostille, Übersetzungen, Aufenthaltskategorien."),
+    ("pochemu-paragvay", "Warum Paraguay", "Paraguay im Vergleich mit den Nachbarländern."),
+],
+"ru": [
+    ("rabota-v-paragvae", "Работа в Парагвае", "Разрешение на работу, седула, регистрация в RUC и IPS."),
+    ("banki-perevody", "Банки, счета и переводы", "Открытие счёта, переводы в Парагвай, криптовалюта."),
+    ("dok-temporal", "Временная резидентура: документы", "Чек-лист для Residencia Temporal — с апостилем и переводом."),
+    ("dok-permanente", "Постоянная резидентура: документы", "Чек-лист для Residencia Permanente."),
+    ("dokumenty", "Документы по программам", "Обзор документов для всех путей получения ВНЖ."),
+    ("dok-investor", "Инвесторский путь: документы", "Прямой путь к постоянному ВНЖ через инвестиции."),
+    ("karta-paragvaya", "Карта Парагвая", "Регионы, города и колонии на одной схеме."),
+    ("zhizn-v-paragvae", "Жизнь в Парагвае", "Климат, города и районы, немецкие и меннонитские колонии."),
+    ("stoimost-zhizni", "Стоимость жизни", "Ежемесячные расходы на аренду, продукты и коммунальные услуги."),
+    ("meditsina-v-paragvae", "Медицина в Парагвае", "Государственная система, IPS, частные клиники и медицинская страховка."),
+    ("mify-voprosy", "Мифы и вопросы", "Распространённые представления о переезде, проверенные по источникам."),
+    ("dok-grazhdanstvo", "Гражданство и натурализация", "Условия, процедура в Верховном суде, документы."),
+    ("nalogi-inostrantsev", "Налоги для иностранцев", "Территориальный принцип и налоги IRE, IVA, IRP и IDU."),
+    ("terminologiya", "Терминология и курс валюты", "Главные термины — от апостиля до седулы — и актуальный курс."),
+    ("turizm", "Туризм", "20 достопримечательностей — от Асунсьона до Чако."),
+    ("viza-vyezd", "Виза и въезд", "Правила въезда, апостиль, переводы, категории пребывания."),
+    ("pochemu-paragvay", "Почему Парагвай", "Парагвай в сравнении с соседними странами."),
+],
+"es": [
+    ("rabota-v-paragvae", "Trabajo en Paraguay", "Permiso de trabajo, cédula e inscripción en el RUC y el IPS."),
+    ("banki-perevody", "Bancos, cuentas y transferencias", "Apertura de cuenta, transferencias a Paraguay, criptomonedas."),
+    ("dok-temporal", "Residencia temporal: documentos", "Lista para la Residencia Temporal, con apostilla y traducción."),
+    ("dok-permanente", "Residencia permanente: documentos", "Lista para la Residencia Permanente."),
+    ("dokumenty", "Documentos por programa", "Resumen de los documentos para todas las vías de residencia."),
+    ("dok-investor", "Vía de inversor: documentos", "Vía directa a la residencia permanente mediante una inversión."),
+    ("karta-paragvaya", "Mapa de Paraguay", "Regiones, ciudades y colonias de un vistazo."),
+    ("zhizn-v-paragvae", "Vida en Paraguay", "Clima, ciudades y barrios, colonias alemanas y menonitas."),
+    ("stoimost-zhizni", "Costo de vida", "Gastos mensuales en alquiler, alimentos y servicios."),
+    ("meditsina-v-paragvae", "Medicina en Paraguay", "Sistema público, IPS, clínicas privadas y seguro médico."),
+    ("mify-voprosy", "Mitos y preguntas", "Creencias comunes sobre la mudanza, verificadas con fuentes."),
+    ("dok-grazhdanstvo", "Ciudadanía y naturalización", "Requisitos, trámite ante la Corte Suprema, documentos."),
+    ("nalogi-inostrantsev", "Impuestos para extranjeros", "Principio territorial e impuestos IRE, IVA, IRP e IDU."),
+    ("terminologiya", "Terminología y tipo de cambio", "Los términos clave, de la apostilla a la cédula, y el tipo de cambio actual."),
+    ("turizm", "Turismo", "20 lugares de interés, de Asunción al Chaco."),
+    ("viza-vyezd", "Visa y entrada", "Requisitos de ingreso, apostilla, traducciones, categorías de residencia."),
+    ("pochemu-paragvay", "Por qué Paraguay", "Paraguay en comparación con los países vecinos."),
+],
+"en": [
+    ("rabota-v-paragvae", "Working in Paraguay", "Work authorization, the cédula, and registering with RUC and IPS."),
+    ("banki-perevody", "Banking, Accounts and Transfers", "Opening an account, transfers to Paraguay, cryptocurrencies."),
+    ("dok-temporal", "Temporary Residency: Documents", "Checklist for Residencia Temporal, with apostille and translation."),
+    ("dok-permanente", "Permanent Residency: Documents", "Checklist for Residencia Permanente."),
+    ("dokumenty", "Documents by Program", "Overview of the documents for every residency route."),
+    ("dok-investor", "Investor Route: Documents", "A direct route to permanent residency through an investment."),
+    ("karta-paragvaya", "Map of Paraguay", "Regions, cities and colonies at a glance."),
+    ("zhizn-v-paragvae", "Life in Paraguay", "Climate, cities and neighborhoods, German and Mennonite colonies."),
+    ("stoimost-zhizni", "Cost of Living", "Monthly spending on rent, groceries and utilities."),
+    ("meditsina-v-paragvae", "Healthcare in Paraguay", "The public system, IPS, private clinics and health insurance."),
+    ("mify-voprosy", "Myths and Questions", "Common assumptions about relocating, checked against sources."),
+    ("dok-grazhdanstvo", "Citizenship and Naturalization", "Requirements, the Supreme Court procedure, documents."),
+    ("nalogi-inostrantsev", "Taxes for Foreigners", "The territorial principle and the IRE, IVA, IRP and IDU taxes."),
+    ("terminologiya", "Terminology and Exchange Rate", "Key terms from apostille to cédula, and the current rate."),
+    ("turizm", "Tourism", "20 sights from Asunción to the Chaco."),
+    ("viza-vyezd", "Visa and Entry", "Entry rules, apostille, translations, residency categories."),
+    ("pochemu-paragvay", "Why Paraguay", "Paraguay compared with its neighbors."),
+],
+}
+
+def _sort_key(text):
+    import unicodedata
+    base = "".join(c for c in unicodedata.normalize("NFD", text) if unicodedata.category(c) != "Mn")
+    return base.casefold().replace("ё", "е")
+
+def index_letter(text):
+    import unicodedata
+    return unicodedata.normalize("NFD", text[0])[0].upper()
+
+def hub_index_sorted(lang):
+    """Пункты указателя хаба в алфавитном порядке языка: [(буква, [(pid, title, desc), ...]), ...]."""
+    groups = []
+    for pid, title, desc in sorted(HUB_INDEX[lang], key=lambda e: _sort_key(e[1])):
+        letter = index_letter(title)
+        if not groups or groups[-1][0] != letter:
+            groups.append((letter, []))
+        groups[-1][1].append((pid, title, desc))
+    return groups
 
 LANG_LABEL = {"ru": "RU", "es": "ES", "en": "EN", "de": "DE"}
 CTA_LABEL = {"ru": "Заявка на консультацию", "es": "Solicitar consulta", "en": "Request a consultation", "de": "Beratung anfragen"}

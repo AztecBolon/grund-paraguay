@@ -1,83 +1,141 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Главная и Услуги — ru/es/en"""
-from build import page, breadcrumbs, schema_breadcrumb, ORG_SCHEMA, ICONS, DOMAIN, href_to, NAV_LABELS, chart_slider, seal_svg, hero_photo_slider
+from build import page, breadcrumbs, schema_breadcrumb, ORG_SCHEMA, ICONS, DOMAIN, href_to, NAV_LABELS, chart_slider, seal_svg, hero_photo_slider, SERVICE_ORDER, ALLTAG_ANCHOR
 from chart_data import build_topics, render_topic, UI_LABELS
 
 def L(lang):
     return {pid: href_to(pid, lang) for pid in
             ["home","uslugi","protsess","riski","stoimost","o-kompanii","konfidentsialnost","keisy","kontakty","terminologiya","kak-my-rabotaem",
-             "dok-temporal","dok-permanente","dok-investor","dok-grazhdanstvo","usluga-residencia","usluga-investor","usluga-relocation",
-             "usluga-medicina","usluga-compliance","usluga-citizenship","usluga-realestate","usluga-company","usluga-business"]}
+             "usluga-residencia","usluga-realestate","usluga-company"]}
 
 # =========================================================== ГЛАВНАЯ / HOME
 
+# 19.12.2026 — Главная перестроена по письму заказчицы: позиционирование «юридическое сопровождение»
+# заменено на «сервисная компания — связующее звено»; DE — утверждённый текст, RU/ES/EN — переводы.
+# Ссылка на «Тарифы» в final_p — плейсхолдер {stoimost}.
 HOME = {
 "ru": dict(
-    title="Переезд в Парагвай без сюрпризов — юридическое сопровождение | Grand Paraguay",
-    description="Переезд в Парагвай с чёткой договорённостью и фиксированными ценами: сроки ВНЖ и гражданства по опыту, разбор рисков, реальная команда — без обещаний «за один год».",
-    kicker="Grand Paraguay — юридическое сопровождение переезда",
-    h1="Переезд в Парагвай без сюрпризов",
-    lead="Мы сопровождаем переезд в Парагвай так, как это делает дотошный юрист, а не агентство, которое обещает результат к пятнице. Письменная договорённость фиксирует объём работ и стоимость до того, как вы платите первый доллар; сроки на сайте — по нашему опыту, а не рекламные, и в конкретном случае могут отличаться.",
+    title="Ваш старт в Парагвае: седула, недвижимость, открытие бизнеса | Grand Paraguay",
+    description="Grand Paraguay сопровождает ваш переезд в Парагвай: седула и вид на жительство, аренда и покупка недвижимости, открытие бизнеса. Первичное обращение — бесплатно.",
+    kicker="Grand Paraguay — ваш партнёр для старта в Парагвае",
+    h1="Новая жизнь в Парагвае — надёжно и просто",
+    lead="Мы лично сопровождаем вас на пути в Парагвай: от седулы и подходящего жилья до собственной компании — с серьёзной командой в Энкарнасьоне и надёжными партнёрами на месте.",
     cta1="Оставить заявку на консультацию", cta2="Смотреть услуги",
     services_h2="Услуги",
-    svc_residencia_title="Резидентура (ВНЖ)", svc_residencia_desc="Temporal → Permanente, проверка документов до подачи.",
-    svc_realestate_title="Недвижимость", svc_realestate_desc="Due diligence по конкретному объекту, а не каталог.",
-    svc_compliance_title="Сопровождение и комплаенс", svc_compliance_desc="RUC, ежемесячная отчётность, контроль статуса дела.",
+    svc_desc={"usluga-residencia": "От первого документа до седулы: тщательная подготовка и личное сопровождение.",
+              "usluga-realestate": "Поиск, проверка договора и права собственности, сопровождение до заключения сделки.",
+              "usluga-company": "Подходящая правовая форма, регистрация и первые шаги вашей компании."},
     more="Подробнее →",
-    final_h2="Готовы обсудить свою ситуацию?",
-    final_p="Если вы только начинаете разбираться в теме — скачайте бесплатный гайд «С чего начать переезд в Парагвай». Если готовы — оставьте заявку на консультацию.",
-    final_cta="Оставить заявку",
+    final_h2="Свяжитесь с нами",
+    final_p='Первичное обращение бесплатно; все дальнейшие подробные консультации — по нашим <a href="{stoimost}">тарифам</a>.',
+    final_cta="Оставить заявку на консультацию",
 ),
 "es": dict(
-    title="Mudarse a Paraguay sin sorpresas — asesoría legal | Grand Paraguay",
-    description="Mudanza a Paraguay con un acuerdo claro y precios fijos: plazos de residencia y ciudadanía según nuestra experiencia, análisis de riesgos, equipo real — sin promesas de «un año».",
-    kicker="Grand Paraguay — asesoría legal para la mudanza",
-    h1="Mudarse a Paraguay sin sorpresas",
-    lead="Acompañamos la mudanza a Paraguay como lo haría un abogado meticuloso, no una agencia que promete resultados para el viernes. Un acuerdo por escrito fija el alcance del trabajo y el precio antes de que pague el primer dólar; los plazos en el sitio se basan en nuestra experiencia, no en la publicidad, y en cada caso pueden variar.",
+    title="Su comienzo en Paraguay: cédula, inmuebles, constitución de empresas | Grand Paraguay",
+    description="Grand Paraguay acompaña su nuevo comienzo en Paraguay: cédula y residencia, alquiler y compra de inmuebles, constitución de empresas. Primera consulta sin costo.",
+    kicker="Grand Paraguay — su aliado para comenzar en Paraguay",
+    h1="Su nuevo comienzo en Paraguay, seguro y sencillo",
+    lead="Lo acompañamos personalmente en su camino a Paraguay: desde la cédula y la vivienda adecuada hasta su propia empresa, con un equipo serio en Encarnación y socios de confianza en el lugar.",
     cta1="Solicitar una consulta", cta2="Ver servicios",
     services_h2="Servicios",
-    svc_residencia_title="Residencia", svc_residencia_desc="Temporal → Permanente, verificación de documentos antes de presentar.",
-    svc_realestate_title="Inmuebles", svc_realestate_desc="Due diligence sobre un inmueble concreto, no un catálogo.",
-    svc_compliance_title="Acompañamiento y cumplimiento", svc_compliance_desc="RUC, declaraciones mensuales, control del estado del trámite.",
+    svc_desc={"usluga-residencia": "Desde el primer documento hasta la cédula: preparación cuidadosa y acompañamiento personal.",
+              "usluga-realestate": "Búsqueda, revisión del contrato y de la propiedad, acompañamiento hasta la firma.",
+              "usluga-company": "La forma jurídica adecuada, la inscripción y los primeros pasos de su empresa."},
     more="Más información →",
-    final_h2="¿Listo para hablar de su situación?",
-    final_p="Si recién empieza a informarse — descargue la guía gratuita «Por dónde empezar a mudarse a Paraguay». Si ya está listo — solicite una consulta.",
-    final_cta="Solicitar consulta",
+    final_h2="Contáctenos",
+    final_p='La primera consulta es sin costo; todo asesoramiento posterior y en profundidad se rige por nuestras <a href="{stoimost}">tarifas</a>.',
+    final_cta="Solicitar una consulta",
 ),
 "en": dict(
-    title="Move to Paraguay without surprises — legal support | Grand Paraguay",
-    description="Move to Paraguay with a clear fixed-price agreement: timelines for residency and citizenship based on experience, an honest look at risks, a real team — no promises of \"one year.\"",
-    kicker="Grand Paraguay — legal support for your move",
-    h1="Move to Paraguay without surprises",
-    lead="We support your move to Paraguay the way a meticulous lawyer would, not an agency promising results by Friday. A written agreement fixes the scope of work and the price before you pay a single dollar; the timelines on this site are based on our experience, not marketing copy, and may vary in an individual case.",
+    title="Your Start in Paraguay: Cédula, Property, Business Setup | Grand Paraguay",
+    description="Grand Paraguay supports your fresh start in Paraguay: cédula and residency, renting and buying property, setting up a business. Your initial inquiry is free of charge.",
+    kicker="Grand Paraguay — your partner for a start in Paraguay",
+    h1="Your new beginning in Paraguay — safe and simple",
+    lead="We personally guide you on your way to Paraguay: from the cédula and the right home to your own company — with a professional team in Encarnación and reliable partners on the ground.",
     cta1="Request a consultation", cta2="See our services",
     services_h2="Services",
-    svc_residencia_title="Residency", svc_residencia_desc="Temporal → Permanente, documents checked before filing.",
-    svc_realestate_title="Real estate", svc_realestate_desc="Due diligence on a specific property, not a catalog.",
-    svc_compliance_title="Ongoing compliance", svc_compliance_desc="RUC, monthly filings, case status tracking.",
+    svc_desc={"usluga-residencia": "From the first document to your cédula: carefully prepared and personally guided.",
+              "usluga-realestate": "Search, review of the contract and ownership, support through to signing.",
+              "usluga-company": "The right legal form, registration and your company's first steps."},
     more="Learn more →",
-    final_h2="Ready to discuss your situation?",
-    final_p="Just getting started? Download the free guide \"Where to start moving to Paraguay.\" Ready now? Request a consultation.",
+    final_h2="Get in touch",
+    final_p='Your initial inquiry is free of charge; any further in-depth advice is provided according to our <a href="{stoimost}">rates</a>.',
     final_cta="Request a consultation",
 ),
 "de": dict(
-    title="Ohne Überraschungen nach Paraguay auswandern — Rechtsbegleitung | Grand Paraguay",
-    description="Umzug nach Paraguay mit klarer Vereinbarung und Festpreisen: Fristen nach Erfahrung für Aufenthaltstitel und Staatsbürgerschaft, Risikoanalyse, echtes Team — ohne Versprechen „in einem Jahr“.",
-    kicker="Grand Paraguay — Rechtsbegleitung für Ihren Umzug",
-    h1="Ohne Überraschungen nach Paraguay auswandern",
-    lead="Wir begleiten Ihren Umzug nach Paraguay so, wie es ein gründlicher Anwalt tun würde — nicht wie eine Agentur, die Ergebnisse bis Freitag verspricht. Eine schriftliche Vereinbarung legt Umfang und Preis fest, bevor Sie den ersten Dollar zahlen; die Fristen auf dieser Website beruhen auf unserer Erfahrung, nicht auf Werbung — im Einzelfall können sie abweichen.",
+    title="Ihr Start in Paraguay: Cédula, Immobilien, Geschäftsgründung | Grand Paraguay",
+    description="Grand Paraguay begleitet Ihren Neuanfang in Paraguay: Cédula und Aufenthaltsgenehmigung, Mieten und Kaufen von Immobilien, Geschäftsgründung. Erstanfrage kostenfrei.",
+    kicker="Grand Paraguay – Ihr Partner für den Start in Paraguay",
+    h1="Ihr Neuanfang in Paraguay – sicher und einfach",
+    lead="Wir begleiten Sie persönlich auf dem Weg nach Paraguay: von der Cédula über das passende Zuhause bis zum eigenen Unternehmen – mit einem seriösen Team in Encarnación und verlässlichen Partnern vor Ort.",
     cta1="Beratung anfragen", cta2="Leistungen ansehen",
     services_h2="Leistungen",
-    svc_residencia_title="Aufenthaltstitel", svc_residencia_desc="Temporal → Permanente, Dokumentenprüfung vor der Einreichung.",
-    svc_realestate_title="Immobilien", svc_realestate_desc="Due Diligence für ein konkretes Objekt, kein Katalog.",
-    svc_compliance_title="Begleitung und Compliance", svc_compliance_desc="RUC, monatliche Meldungen, Statuskontrolle des Verfahrens.",
+    svc_desc={"usluga-residencia": "Von der ersten Unterlage bis zur Cédula: sorgfältig vorbereitet und persönlich begleitet.",
+              "usluga-realestate": "Suche, Prüfung von Vertrag und Eigentum, Begleitung bis zum Abschluss.",
+              "usluga-company": "Die passende Rechtsform, die Eintragung und die ersten Schritte Ihres Unternehmens."},
     more="Mehr erfahren →",
-    final_h2="Bereit, über Ihre Situation zu sprechen?",
-    final_p="Fangen Sie gerade erst an? Laden Sie den kostenlosen Leitfaden „Womit beginnt der Umzug nach Paraguay“ herunter. Schon bereit? Fordern Sie eine Beratung an.",
-    final_cta="Anfrage stellen",
+    final_h2="Sprechen Sie uns an",
+    final_p='Die Erstanfrage ist kostenfrei; jede weitere, eingehende Beratung erfolgt nach unseren <a href="{stoimost}">Tarifen</a>.',
+    final_cta="Beratung anfragen",
 ),
 }
+
+# 19.12.2026 — блок «Herzlich willkommen!» (текст заказчицы, правки только по орфографии/грамматике —
+# согласованы в черновике vychitka/Grand-Paraguay_Neue-Struktur_DE_Entwurf_2026-12-19.docx).
+# Абзац more_p скрыт под «mehr lesen …» — <details>, раскрытие на месте, без JS.
+WELCOME = {
+"de": dict(
+    h2="Herzlich willkommen!",
+    p1="Mit all unserer persönlichen Erfahrung unterstützen wir Sie mit einem exzellenten, seriösen Team, um Ihren Start in ein Leben in Paraguay sicher und einfach zu gestalten.",
+    list_intro="Unser Service umfasst:",
+    items=["die Cédula, das paraguayische Ausweisdokument, mit der damit einhergehenden Aufenthaltsgenehmigung",
+           "Mieten und Kaufen von Immobilien", "Geschäftsgründung"],
+    p2="Um das Paket abzurunden, können Sie bei uns auch eine Begleitung für Ihren Neuanfang im Alltag in Encarnación buchen – zum Beispiel für Schul- oder Arzttermine in Ihrer Landessprache.",
+    p3="Weitere Wünsche? Lassen Sie es uns wissen …",
+    p4='Denn grundsätzlich lautet unser Motto: „Geht nicht, gibt’s nicht!“ Wir finden die passende Umsetzung für Ihre Träume. Sprechen Sie uns an. Die Erstanfrage ist kostenfrei; weitere, eingehende Beratung erfolgt nach unseren <a href="{stoimost}">Tarifen</a>.',
+    more="mehr lesen …",
+    more_p="Wir sind ein Dienstleistungsunternehmen und fungieren als Bindeglied zwischen Ihnen und den Ansprechpartnern, die für einen reibungslosen Ablauf nötig sind – etwa Behörden, Notaren, Rechtsanwälten und Immobilienmaklern. Wir haben den Prozess selbst durchlaufen; aus dieser eigenen Erfahrung sind unsere zuverlässigen Kontakte hervorgegangen. So unterstützen wir Sie mit einem guten Gefühl, mit Informationen aus erster Hand und mit einer soliden Grundlage für Ihren Lebensschritt nach Paraguay.",
+),
+"ru": dict(
+    h2="Добро пожаловать!",
+    p1="Опираясь на весь наш личный опыт, мы вместе с превосходной, серьёзной командой поможем вам сделать старт новой жизни в Парагвае надёжным и простым.",
+    list_intro="Наши услуги:",
+    items=["седула — парагвайское удостоверение личности — и связанный с ней вид на жительство",
+           "аренда и покупка недвижимости", "открытие бизнеса"],
+    p2="Чтобы пакет был полным, вы можете заказать у нас и сопровождение в первые месяцы повседневной жизни в Энкарнасьоне — например, в школу или к врачу, на вашем родном языке.",
+    p3="Есть другие пожелания? Сообщите нам…",
+    p4='Ведь наш главный девиз: «Нет ничего невозможного!» Мы найдём подходящее воплощение для вашей мечты. Обращайтесь к нам. Первичное обращение бесплатно; дальнейшие подробные консультации — по нашим <a href="{stoimost}">тарифам</a>.',
+    more="читать дальше…",
+    more_p="Мы — сервисная компания и выступаем связующим звеном между вами и теми, кто необходим, чтобы всё прошло гладко, — ведомствами, нотариусами, адвокатами и риелторами. Мы сами прошли этот путь; из этого собственного опыта и выросли наши надёжные контакты. Поэтому мы поддерживаем вас с уверенностью, с информацией из первых рук и с прочной основой для вашего жизненного шага в Парагвай.",
+),
+"es": dict(
+    h2="¡Bienvenidos!",
+    p1="Con toda nuestra experiencia personal y un equipo excelente y serio, lo acompañamos para que su comienzo de una vida en Paraguay sea seguro y sencillo.",
+    list_intro="Nuestro servicio incluye:",
+    items=["la cédula, el documento de identidad paraguayo, junto con la residencia correspondiente",
+           "alquiler y compra de inmuebles", "constitución de empresas"],
+    p2="Para completar el paquete, también puede contratar con nosotros un acompañamiento para su nuevo comienzo en la vida diaria en Encarnación, por ejemplo para citas en la escuela o con el médico, en su propio idioma.",
+    p3="¿Tiene otros deseos? Háganoslo saber…",
+    p4='Porque nuestro lema es: «¡No hay nada imposible!» Encontramos la forma adecuada de hacer realidad sus sueños. Contáctenos. La primera consulta es sin costo; el asesoramiento posterior y en profundidad se rige por nuestras <a href="{stoimost}">tarifas</a>.',
+    more="leer más…",
+    more_p="Somos una empresa de servicios y actuamos como nexo entre usted y los interlocutores necesarios para un proceso sin contratiempos, como autoridades, escribanos, abogados y agentes inmobiliarios. Hemos recorrido este proceso nosotros mismos; de esa experiencia propia surgieron nuestros contactos de confianza. Así lo acompañamos con tranquilidad, con información de primera mano y con una base sólida para su paso vital hacia Paraguay.",
+),
+"en": dict(
+    h2="Welcome!",
+    p1="Drawing on all our personal experience and an excellent, professional team, we help make your start to a new life in Paraguay safe and simple.",
+    list_intro="Our services include:",
+    items=["the cédula, Paraguay's identity document, together with the residency permit that comes with it",
+           "renting and buying property", "setting up a business"],
+    p2="To round off the package, you can also book assistance with us for your new start in everyday life in Encarnación — for example, for school or doctor's appointments in your own language.",
+    p3="Anything else you need? Let us know…",
+    p4='Because our motto is: “Nothing is impossible!” We find the right way to make your dreams a reality. Get in touch. Your initial inquiry is free of charge; further in-depth advice is provided according to our <a href="{stoimost}">rates</a>.',
+    more="read more…",
+    more_p="We are a service company and act as the link between you and the people needed for a smooth process — such as authorities, notaries, lawyers and real estate agents. We have been through the process ourselves, and our reliable contacts grew out of that experience. This allows us to support you with confidence, with first-hand information and with a solid foundation for your move to Paraguay.",
+),
+}
+
+SERVICE_ICON = {"usluga-residencia": "residencia", "usluga-realestate": "realestate", "usluga-company": "company"}
 
 # Фоновый фотослайдер hero (13.08.2026, заготовка — по решению заказчика: «H1 надо вынести
 # из слайдера», текст первого фото при загрузке = неизменный HOME[lang]["lead"], для
@@ -257,51 +315,6 @@ SEALS = {
 # (заголовок + 2–3 предложения + «Подробнее →») — тот же `.card`, без нового визуального языка.
 # Текст тизеров — не новый контент, а сжатые версии уже утверждённых `lead` с целевых страниц
 # («Как мы работаем», «О компании», «Кейсы и отзывы»), как и в своё время для hub-лендинга.
-# Инвестиционный акцент на Главной (18.08.2026) — по отзыву партнёра: инвестиционные
-# тизеры были не видны на Главной (карточка «Инвесторский путь» есть только на «Услугах»).
-# Цифры/сроки/номер резолюции — дословное сжатие уже проверенного текста карточки
-# "investor" из USLUGI_PAGE (см. design/plan-otzyv-partnera-avg2026.md) — новых фактов
-# не добавлено. Блок стоит сразу после «Парагвай в цифрах» (BIP-график), как предложил
-# партнёр (investment chancen рядом с BIP grafik).
-INVEST = {
-"ru": dict(
-    h2="Инвесторский путь — быстрее, чем через резидентуру",
-    p="При инвестициях от 70 000 до 200 000 USD (недвижимость, финансовые инструменты или "
-      "производственный проект с созданием 5 официальных рабочих мест) можно получить "
-      "постоянную резиденцию напрямую, минуя Residencia Temporal. Режим действует по "
-      "резолюции MIC № 0283/2026 и администрируется через SUACE.",
-    cta="Подробнее об инвесторском пути →",
-    fact_num="5 дней", fact_cap="Официальный срок выдачи сертификата инвестора (CIE) после подачи полного пакета документов.",
-),
-"es": dict(
-    h2="Vía de inversor — más rápida que la residencia habitual",
-    p="Con inversiones desde 70.000 hasta 200.000 USD (inmuebles, instrumentos financieros o "
-      "un proyecto productivo con 5 puestos de trabajo formales) es posible obtener la "
-      "residencia permanente directamente, sin pasar por la Residencia Temporal. El régimen "
-      "funciona según la resolución del MIC N.° 0283/2026 y se administra a través de SUACE.",
-    cta="Más sobre la vía de inversor →",
-    fact_num="5 días", fact_cap="Plazo oficial de emisión del certificado de inversor (CIE) tras presentar el paquete completo de documentos.",
-),
-"en": dict(
-    h2="Investor route — faster than standard residency",
-    p="With investments from $70,000 to $200,000 USD (real estate, financial instruments, or "
-      "a production project creating 5 formal jobs), you can get permanent residency directly, "
-      "without going through Residencia Temporal. The scheme runs under MIC resolution "
-      "N° 0283/2026 and is administered through SUACE.",
-    cta="More on the investor route →",
-    fact_num="5 business days", fact_cap="Official issuance time for the investor certificate (CIE) after filing the complete document package.",
-),
-"de": dict(
-    h2="Investorenweg — schneller als der reguläre Aufenthaltstitel",
-    p="Bei Investitionen ab 70.000 bis 200.000 USD (Immobilien, Finanzinstrumente oder ein "
-      "Produktionsprojekt mit 5 geschaffenen offiziellen Arbeitsplätzen) ist der direkte Zugang "
-      "zum unbefristeten Aufenthaltstitel möglich — ohne den Weg über die Residencia Temporal. "
-      "Die Regelung gilt gemäß der MIC-Resolution N° 0283/2026 und wird über SUACE verwaltet.",
-    cta="Mehr zum Investorenweg →",
-    fact_num="5 Werktage", fact_cap="Offizielle Ausstellungsfrist für das Investorenzertifikat (CIE) nach Einreichung des vollständigen Dokumentenpakets.",
-),
-}
-
 TEASERS_H2 = {"ru": "Узнать больше", "es": "Más información", "en": "Learn more", "de": "Mehr erfahren"}
 
 TEASERS = {
@@ -361,6 +374,7 @@ TEASERS = {
 
 for lang, t in HOME.items():
     l = L(lang)
+    w = WELCOME[lang]
     teaser_cards = "\n      ".join(
         f'<div class="card"><h3>{title}</h3><p>{desc}</p><a class="card-link" href="{l[page_id]}">{t["more"]}</a></div>'
         for page_id, title, desc in TEASERS[lang]
@@ -369,8 +383,14 @@ for lang, t in HOME.items():
         f'<div class="seal"><a href="{l[link_pid]}" aria-label="{aria}">{seal_svg(icon, top, bottom, "seal-"+color, aria, uid=f"{lang}-{i}")}</a></div>'
         for i, (icon, color, top, bottom, aria, link_pid) in enumerate(SEALS[lang])
     )
+    service_cards = "\n      ".join(
+        f'<div class="card"><div class="icon">{ICONS[SERVICE_ICON[pid]]}</div><h3>{NAV_LABELS[lang][pid]}</h3>'
+        f'<p>{t["svc_desc"][pid]}</p><a class="card-link" href="{l[pid]}">{t["more"]}</a></div>'
+        for pid in SERVICE_ORDER
+    )
+    welcome_items = "".join(f"<li>{it}</li>" for it in w["items"])
     hero = hero_photo_slider(HERO_PHOTOS[lang], HERO_UI[lang], slider_id=f"{lang}-home-hero-photo")
-    home_body = f'''
+    home_body = f"""
 <section class="hero hero--photo">
   {hero["photos"]}
   <div class="wrap hero-photo-content">
@@ -387,6 +407,22 @@ for lang, t in HOME.items():
 </section>
 {hero["script"]}
 
+<section class="welcome" id="willkommen">
+  <div class="prose">
+    <h2>{w["h2"]}</h2>
+    <p>{w["p1"]}</p>
+    <p>{w["list_intro"]}</p>
+    <ul>{welcome_items}</ul>
+    <p>{w["p2"]}</p>
+    <p>{w["p3"]}</p>
+    <p>{w["p4"].format(**l)}</p>
+    <details>
+      <summary>{w["more"]}</summary>
+      <p>{w["more_p"]}</p>
+    </details>
+  </div>
+</section>
+
 <section style="padding-top:0;">
   <div class="wrap">
     <div class="seal-row">
@@ -395,13 +431,11 @@ for lang, t in HOME.items():
   </div>
 </section>
 
-<section class="section-alt" style="padding-top:0;">
+<section class="section-alt">
   <div class="wrap">
     <h2 style="margin-top:0">{t["services_h2"]}</h2>
     <div class="grid grid-3">
-      <div class="card"><div class="icon">{ICONS['residencia']}</div><h3>{t["svc_residencia_title"]}</h3><p>{t["svc_residencia_desc"]}</p><a class="card-link" href="{l['usluga-residencia'] or l['uslugi']+'#residencia'}">{t["more"]}</a></div>
-      <div class="card"><div class="icon">{ICONS['realestate']}</div><h3>{t["svc_realestate_title"]}</h3><p>{t["svc_realestate_desc"]}</p><a class="card-link" href="{l['uslugi']}#realestate">{t["more"]}</a></div>
-      <div class="card"><div class="icon">{ICONS['compliance']}</div><h3>{t["svc_compliance_title"]}</h3><p>{t["svc_compliance_desc"]}</p><a class="card-link" href="{l['uslugi']}#compliance">{t["more"]}</a></div>
+      {service_cards}
     </div>
   </div>
 </section>
@@ -417,23 +451,6 @@ for lang, t in HOME.items():
   </div>
 </section>
 
-<section style="padding-top:0;">
-  <div class="wrap">
-    <div class="grid grid-2 invest-teaser">
-      <div class="prose" style="padding:0;margin:0;max-width:100%;">
-        <div class="invest-icon">{ICONS['investor']}</div>
-        <h2 style="margin-top:8px">{INVEST[lang]["h2"]}</h2>
-        <p>{INVEST[lang]["p"]}</p>
-        <a class="btn" href="{l['usluga-investor'] or l['uslugi']+'#investor'}">{INVEST[lang]["cta"]}</a>
-      </div>
-      <div class="key-fact" style="align-self:center;">
-        <span class="num">{INVEST[lang]["fact_num"]}</span>
-        <span class="cap">{INVEST[lang]["fact_cap"]}</span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="section-alt">
   <div class="wrap">
     <h2 style="margin-top:0">{TEASERS_H2[lang]}</h2>
@@ -446,228 +463,98 @@ for lang, t in HOME.items():
 <div class="prose">
   <div class="final-cta">
     <h2>{t["final_h2"]}</h2>
-    <p>{t["final_p"]}</p>
+    <p>{t["final_p"].format(**l)}</p>
     <a class="btn" href="{l['kontakty']}">{t["final_cta"]}</a>
   </div>
 </div>
-'''
+"""
     page("home", lang, t["title"], t["description"], home_body,
          extra_schema=[ORG_SCHEMA, schema_breadcrumb([(NAV_LABELS[lang]["home"], f"/{lang}/")])])
 
 # =========================================================== УСЛУГИ / SERVICES
-
-SERVICE_KEYS = ["residencia", "compliance", "citizenship", "investor", "realestate", "company", "business"]
+# 19.12.2026 — раздел перестроен по письму заказчицы: три услуги со своими страницами
+# (pages_uslugi_stranitsy.py) + дополнительный пункт «Begleitung im Alltag» без своей страницы
+# (блок id=ALLTAG_ANCHOR; сюда ведёт 301 со старой «Медицинского сопровождения»).
+# DE — утверждённый текст, RU/ES/EN — переводы. {stoimost} — ссылка на «Preise».
 
 USLUGI_PAGE = {
-"ru": dict(
-    title="Услуги по переезду в Парагвай: ВНЖ, бизнес, недвижимость | Grand Paraguay",
-    description="Резидентура, гражданство, инвесторский путь, сопровождение бизнеса, недвижимость и компании в Парагвае — честные сроки и фиксированные цены на каждую услугу.",
-    h1="Услуги по переезду и легализации в Парагвае",
-    lead="Семь услуг, с которыми мы работаем. Резидентура (ВНЖ) здесь не конечная цель, а входной этап: рынок оформления временной и постоянной резиденции в Парагвае уже заполнен посредниками, и конкурировать на нём одной лишь ценой бессмысленно. Настоящая работа начинается после получения резиденции — в сопровождении и комплаенсе, которые превращают разовую сделку в устойчивое легальное присутствие в стране.",
-    footer_p='Полную стоимость каждой позиции смотрите на странице <a href="{stoimost}">«Стоимость и тарифы»</a>; типичные примеры того, как это выглядит на практике, — в разделе <a href="{keisy}">«Кейсы и отзывы»</a>.',
-    cards={
-      "residencia": ("Резидентура (ВНЖ)", 'Резидентура — вид на жительство в Парагвае, дающий право законно жить и работать в стране. Оформляется в два этапа: сначала временная (<a href="{terminologiya}#residencia-temporal">Residencia Temporal</a>, до 2 лет с продлением), затем — обычно через 2–5 лет — постоянная (<a href="{terminologiya}#residencia-permanente">Residencia Permanente</a>, на 10 лет с продлением); это не разовая услуга, а первый этап более длительного процесса (полный таймлайн — на странице <a href="{protsess}">«Процесс и сроки»</a>). Мы проверяем комплект документов — загранпаспорт, консульская виза, свидетельство о рождении, справка о семейном положении, международная справка о несудимости и другие документы по ст. 50 Ley N° 6984/22 «De Migraciones» — до подачи, а не после отказа. С 6 июля 2026 года действует новая резолюция миграционной службы (<a href="{terminologiya}#dnm">DNM</a>) N° 407/2026 с 12 категориями заявителей и отдельными требованиями по каждой; точные пороги по категориям на момент публикации официально не раскрыты, поэтому стоимость и условия по вашей категории мы уточняем индивидуально. Сама по себе резидентура не решает вопрос легальной жизни в стране без дальнейшего сопровождения (см. следующий раздел). Полный чек-лист документов — на страницах <a href="{dok-temporal}">«Временная резидентура»</a> и <a href="{dok-permanente}">«Постоянная резидентура»</a> в разделе «Документы».'),
-      "compliance": ("Сопровождение и комплаенс (абонемент)", 'Сопровождение и комплаенс — абонентская услуга, которая поддерживает статус резидента в силе на всём пути от временной резиденции к постоянной, чтобы он не был потерян из-за пропущенной отчётности. После получения Residencia Temporal у иностранца возникает обязанность зарегистрировать <a href="{terminologiya}#ruc">RUC</a> (единый номер налогоплательщика, привязанный к <a href="{terminologiya}#cedula">Cédula</a>) и регулярно (как правило — ежемесячно, точная периодичность по общему режиму уточняется индивидуально) подавать налоговую отчётность, включая нулевую, если деятельности не было. Абонемент закрывает именно это: ведение отчётности, контроль сроков и статуса дела на всём пути от Temporal к Permanente, который обычно занимает от 2 до 5 лет. Это отдельная услуга, а не бонус к резидентуре — без действующего комплаенса перевод в постоянную резиденцию рискует растянуться или сорваться.'),
-      "citizenship": ("Гражданство Парагвая", 'Гражданство Парагвая — статус, который даёт паспорт с безвизовым доступом примерно в 145 стран (Henley Passport Index) и более устойчивое правовое положение, чем резиденция. Натурализация возможна не раньше чем через 3 года после получения Residencia Permanente (ст. 148 Конституции Парагвая) — то есть реалистичный полный срок от переезда до паспорта складывается в 7–8 лет, а не «год», как иногда обещают на рынке (подробнее — на Главной и на странице <a href="{riski}">«Риски и трудности»</a>). Дело о натурализации ведёт не миграционная служба, а Верховный суд (<a href="{terminologiya}#corte-suprema">Corte Suprema de Justicia</a>); процедура требует личной явки и сопровождения адвоката. Мы ведём этот этап так же, как резидентуру, — с проверкой документов и честной оценкой сроков конкретно по вашей ситуации. Полный список документов на натурализацию — на странице <a href="{dok-grazhdanstvo}">«Гражданство: документы»</a>.'),
-      "investor": ("Инвесторский путь (SUACE / Investor Pass)", 'Инвесторский путь — способ получить постоянную резиденцию напрямую, минуя временную, за счёт инвестиций в страну. Для инвестиций от 70 000 USD (производственная ветка, при бизнес-плане и создании 5 официальных рабочих мест) до 200 000 USD (недвижимость или финансовые инструменты) возможен прямой доступ к постоянной резиденции без прохождения Residencia Temporal. Режим действует по резолюции Министерства промышленности и торговли (<a href="{terminologiya}#mic">MIC</a>) N° 0283/2026 (с 21 апреля 2026 года) и администрируется через <a href="{terminologiya}#suace">SUACE</a>. Сертификат инвестора (<a href="{terminologiya}#cie">CIE</a>) оформляется официально за 5 рабочих дней после подачи полного пакета документов; сама постоянная резиденция, по оценке отраслевых изданий, занимает ещё около 3–6 месяцев сверху. Это отдельный путь для более состоятельного сегмента — мы не смешиваем его с массовой резидентурой. Официальный перечень документов на сертификат инвестора — на странице <a href="{dok-investor}">«Инвесторский путь: документы»</a>.'),
-      "realestate": ("Проверка и покупка недвижимости", 'Проверка и покупка недвижимости — услуга due diligence по конкретному объекту, которая защищает от переплаты и от скрытых рисков сделки. Мы не ведём каталог объектов — вместо этого проверяем конкретную сделку: цепочку правоустанавливающих документов, статус земли (в частности, риск отнесения к категории «lote agrario» — неотчуждаемых земель аграрной реформы <a href="{terminologiya}#indert">INDERT</a>), работу через независимого нотариуса (<a href="{terminologiya}#escribano">escribano</a>), а при необходимости — оформление сделки по удалённой доверенности для тех, кто ещё не переехал. Цена проверки фиксированная за отчёт — независимо от того, состоится сделка или нет.'),
-      "company": ("Открытие компании (EAS/SRL)", 'Открытие компании — регистрация юридического лица в Парагвае, которое даёт возможность вести бизнес легально: выставлять счета, нанимать сотрудников и открывать банковский счёт на компанию. Регистрация упрощённого акционерного общества (<a href="{terminologiya}#eas">EAS</a>) через SUACE официально занимает до 72 рабочих часов по типовому уставу (для <a href="{terminologiya}#sa">S.A.</a> — 8–30 рабочих дней, для <a href="{terminologiya}#srl">S.R.L.</a> — 15–30 рабочих дней). Для EAS законный представитель обязательно должен иметь парагвайское гражданство или парагвайскую Cédula «без исключений» — это прямое требование официального портала EAS того же MIC; если резидентства пока нет, эту роль берёт на себя представитель по доверенности. Регистрацию мы передаём проверенному партнёру; она проходит только при личном присутствии.'),
-      "business": ("Покупка и продажа бизнеса", 'Покупка и продажа бизнеса — сопровождение сделки для тех, кто хочет войти в дело через готовую компанию или выйти из своей, а не запускать регистрацию с нуля. Рынок сделок купли-продажи бизнеса в Парагвае небольшой и непрозрачный: крупные международные трекеры сделок (например, TTR Data) вообще не включают Парагвай в число охваченных стран — в отличие от соседних Аргентины и Уругвая. Это означает, что стандартной статистики по мультипликаторам оценки и объёму сделок просто не существует, а проверенных предложений на открытом рынке немного. Мы сопровождаем такие сделки индивидуально: независимая оценка, проверка предложения и сопровождение передачи бизнеса.'),
+"de": dict(
+    title="Leistungen in Paraguay: Cédula, Immobilien, Geschäftsgründung | Grand Paraguay",
+    description="Aufenthaltsgenehmigung und Cédula, Mieten und Kaufen von Immobilien, Geschäftsgründung in Paraguay – dazu Begleitung im Alltag in Encarnación. Erstanfrage kostenfrei.",
+    h1="Unsere Leistungen",
+    lead="Mit persönlicher Erfahrung und einem seriösen Team gestalten wir Ihren Start in Paraguay sicher und einfach. Als Dienstleistungsunternehmen sind wir das Bindeglied zwischen Ihnen und den Behörden, Notaren, Rechtsanwälten und Immobilienmaklern, die für einen reibungslosen Ablauf nötig sind.",
+    desc={
+      "usluga-residencia": "Die Cédula ist das paraguayische Ausweisdokument und die Grundlage für Ihr Leben im Land. Wir stellen Ihre Unterlagen zusammen, prüfen sie vor der Einreichung und begleiten Sie von der befristeten bis zur unbefristeten Aufenthaltsgenehmigung.",
+      "usluga-realestate": "Ob Miete oder Kauf: Wir unterstützen Sie bei der Suche, prüfen Verträge und Eigentumsverhältnisse und begleiten den Abschluss gemeinsam mit unabhängigen Notaren und Immobilienmaklern vor Ort.",
+      "usluga-company": "Wir beraten Sie zur passenden Rechtsform und koordinieren die Eintragung Ihres Unternehmens, die Steuernummer und das Firmenkonto. Auch die Verlegung eines bestehenden Unternehmens nach Paraguay und den Erwerb eines laufenden Betriebs begleiten wir.",
     },
+    extra_h2="Zusätzlich buchbar",
+    alltag="Um das Paket abzurunden, begleiten wir Sie auf Wunsch in Ihrer Landessprache durch die ersten Schritte im neuen Alltag: bei der Anmeldung an der Schule, bei Arzt- und Klinikterminen und bei Behördengängen. Zur Wahl einer Krankenversicherung nennen wir Ihnen bewährte Anbieter.",
+    closing='Weitere Wünsche? Sprechen Sie uns an. Die Erstanfrage ist kostenfrei; jede weitere, eingehende Beratung erfolgt nach unseren <a href="{stoimost}">Tarifen</a>.',
+    note="Über Anträge entscheiden ausschließlich die zuständigen Behörden; ein bestimmtes Ergebnis oder eine bestimmte Frist können wir nicht zusichern.",
+    cta="Beratung anfragen",
+),
+"ru": dict(
+    title="Услуги в Парагвае: седула, недвижимость, открытие бизнеса | Grand Paraguay",
+    description="ВНЖ и седула, аренда и покупка недвижимости, открытие бизнеса в Парагвае — а также сопровождение в повседневной жизни в Энкарнасьоне. Первичное обращение — бесплатно.",
+    h1="Наши услуги",
+    lead="Опираясь на личный опыт и серьёзную команду, мы делаем ваш старт в Парагвае надёжным и простым. Как сервисная компания мы — связующее звено между вами и ведомствами, нотариусами, адвокатами и риелторами, которые нужны, чтобы всё прошло гладко.",
+    desc={
+      "usluga-residencia": "Седула — парагвайское удостоверение личности и основа вашей жизни в стране. Мы собираем ваши документы, проверяем их до подачи и сопровождаем вас от временного до постоянного вида на жительство.",
+      "usluga-realestate": "Аренда или покупка — мы помогаем с поиском, проверяем договоры и права собственности и сопровождаем сделку вместе с независимыми нотариусами и риелторами на месте.",
+      "usluga-company": "Мы консультируем по выбору правовой формы и координируем регистрацию компании, налоговый номер и корпоративный счёт. Сопровождаем также перенос действующей компании в Парагвай и покупку работающего бизнеса.",
+    },
+    extra_h2="Дополнительно",
+    alltag="Чтобы пакет был полным, по вашему желанию мы сопровождаем вас на вашем родном языке в первые шаги новой повседневной жизни: при записи в школу, на приёмах у врача и в клинике, при визитах в ведомства. По выбору медицинской страховки назовём проверенных страховщиков.",
+    closing='Есть другие пожелания? Свяжитесь с нами. Первичное обращение бесплатно; все дальнейшие подробные консультации — по нашим <a href="{stoimost}">тарифам</a>.',
+    note="Решения по заявлениям принимают исключительно компетентные ведомства; мы не можем гарантировать определённый результат или срок.",
+    cta="Оставить заявку на консультацию",
 ),
 "es": dict(
-    title="Servicios para mudarse a Paraguay: residencia, negocios, inmuebles | Grand Paraguay",
-    description="Residencia, ciudadanía, vía de inversor, acompañamiento de negocios, inmuebles y empresas en Paraguay — plazos honestos y precios fijos para cada servicio.",
-    h1="Servicios de mudanza y legalización en Paraguay",
-    lead="Siete servicios en los que trabajamos. La residencia aquí no es el objetivo final, sino la etapa de entrada: el mercado de trámites de residencia temporal y permanente en Paraguay ya está saturado de intermediarios, y competir solo por precio no tiene sentido. El trabajo real empieza después de obtener la residencia — en el acompañamiento y el cumplimiento, que convierten una operación puntual en una presencia legal estable en el país.",
-    footer_p='El costo completo de cada servicio está en la página <a href="{stoimost}">«Costos y tarifas»</a>; ejemplos típicos de cómo funciona en la práctica, en la sección <a href="{keisy}">«Casos y testimonios»</a>.',
-    cards={
-      "residencia": ("Residencia", 'La residencia es un permiso que da derecho a vivir y trabajar legalmente en Paraguay. Se tramita en dos etapas: primero la temporal (<a href="{terminologiya}#residencia-temporal">Residencia Temporal</a>, hasta 2 años con renovación), luego — normalmente a los 2–5 años — la permanente (<a href="{terminologiya}#residencia-permanente">Residencia Permanente</a>, por 10 años con renovación); no es un servicio puntual, sino la primera etapa de un proceso más largo (cronología completa en la página <a href="{protsess}">«Proceso y plazos»</a>). Verificamos el paquete de documentos — pasaporte, visa consular, partida de nacimiento, certificado de estado civil, certificado de antecedentes internacional y otros documentos según el art. 50 de la Ley N.° 6984/22 «De Migraciones» — antes de presentarlos, no después de un rechazo. Tras recibir la Cédula (CI), el <a href="{terminologiya}#ruc">RUC</a> se obtiene, por lo general, en un promedio de 3 a 6 días. Desde el 6 de julio de 2026 rige la nueva resolución de la Dirección Nacional de Migraciones (<a href="{terminologiya}#dnm">DNM</a>) N.° 407/2026, con 12 categorías de solicitantes y requisitos propios para cada una; los umbrales exactos por categoría no se han publicado oficialmente al momento de esta publicación, por lo que confirmamos el costo y las condiciones de su categoría de forma individual. Por sí sola, la residencia no resuelve la cuestión de la vida legal en el país sin un acompañamiento posterior (ver la siguiente sección). La lista completa de documentos está en las páginas <a href="{dok-temporal}">«Residencia temporal»</a> y <a href="{dok-permanente}">«Residencia permanente»</a> de la sección «Documentos».'),
-      "compliance": ("Acompañamiento y cumplimiento (suscripción)", 'El acompañamiento y cumplimiento es un servicio por suscripción que mantiene vigente el estatus de residente durante todo el camino de la temporal a la permanente, para que no se pierda por una declaración omitida. Tras obtener la Residencia Temporal, el extranjero debe inscribir el <a href="{terminologiya}#ruc">RUC</a> (número único de contribuyente, vinculado a la <a href="{terminologiya}#cedula">Cédula</a>) y presentar declaraciones tributarias de forma periódica (por lo general mensual; la periodicidad exacta bajo el régimen general se confirma de forma individual), incluidas declaraciones en cero si no hubo actividad. La suscripción cubre justamente esto: llevar la contabilidad, controlar los plazos y el estado del trámite en todo el camino de Temporal a Permanente, que suele durar de 2 a 5 años. Es un servicio aparte, no un bono de la residencia — sin un cumplimiento activo, la conversión a residencia permanente corre el riesgo de demorarse o fracasar.'),
-      "citizenship": ("Ciudadanía paraguaya", 'La ciudadanía paraguaya otorga un pasaporte con acceso sin visa a unos 145 países (Henley Passport Index) y un estatus jurídico más estable que la residencia. La naturalización es posible recién 3 años después de obtener la Residencia Permanente (art. 148 de la Constitución de Paraguay) — es decir, el plazo real completo desde la mudanza hasta el pasaporte es de 7 a 8 años, no «un año» como a veces se promete en el mercado (más detalles en la página de Inicio y en <a href="{riski}">«Riesgos y dificultades»</a>). El trámite de naturalización lo lleva la Corte Suprema (<a href="{terminologiya}#corte-suprema">Corte Suprema de Justicia</a>), no la DNM; el procedimiento requiere comparecencia personal y el acompañamiento de un abogado. Llevamos esta etapa igual que la residencia — con verificación de documentos y una evaluación honesta de los plazos según su situación concreta. La lista completa de documentos para la naturalización está en la página <a href="{dok-grazhdanstvo}">«Ciudadanía: documentos»</a>.'),
-      "investor": ("Vía de inversor (SUACE / Investor Pass)", 'La vía de inversor es una forma de obtener la residencia permanente directamente, sin pasar por la temporal, mediante una inversión en el país. Con inversiones desde 70.000 USD (rama productiva, con plan de negocios y creación de 5 puestos de trabajo formales) hasta 200.000 USD (inmuebles o instrumentos financieros) es posible acceder directamente a la residencia permanente sin pasar por la Residencia Temporal. El régimen funciona según la resolución del Ministerio de Industria y Comercio (<a href="{terminologiya}#mic">MIC</a>) N.° 0283/2026 (desde el 21 de abril de 2026) y se administra a través de <a href="{terminologiya}#suace">SUACE</a>. El certificado de inversor (<a href="{terminologiya}#cie">CIE</a>) se emite oficialmente en 5 días hábiles tras presentar el paquete completo; la residencia permanente en sí, según estimaciones de medios especializados, toma unos 3 a 6 meses adicionales. Es una vía aparte para un segmento con mayor capacidad — no la mezclamos con la residencia masiva. La lista oficial de documentos para el certificado de inversor está en la página <a href="{dok-investor}">«Vía de inversor: documentos»</a>.'),
-      "realestate": ("Verificación y compra de inmuebles", 'La verificación y compra de inmuebles es un servicio de due diligence sobre una propiedad concreta, que protege de sobrepagar o de riesgos ocultos en la operación. No manejamos un catálogo de propiedades — en cambio, verificamos la operación concreta: la cadena de títulos de propiedad, el estatus de la tierra (en particular, el riesgo de que se trate de un «lote agrario» — tierras inalienables de la reforma agraria del <a href="{terminologiya}#indert">INDERT</a>), el trabajo a través de un escribano independiente (<a href="{terminologiya}#escribano">escribano</a>) y, si hace falta, la operación mediante poder a distancia para quienes aún no se han mudado. El costo de la verificación es fijo por informe, sin importar si la operación se concreta o no.'),
-      "company": ("Apertura de empresa (EAS/SRL)", 'La apertura de empresa es la inscripción de una persona jurídica en Paraguay, que permite operar legalmente: facturar, contratar personal y abrir una cuenta bancaria a nombre de la empresa. La inscripción de una Empresa por Acciones Simplificada (<a href="{terminologiya}#eas">EAS</a>) a través de SUACE demora oficialmente hasta 72 horas hábiles con estatuto tipo (para <a href="{terminologiya}#sa">S.A.</a>, de 8 a 30 días hábiles; para <a href="{terminologiya}#srl">S.R.L.</a>, de 15 a 30 días hábiles). Para la EAS, el representante legal debe tener obligatoriamente ciudadanía paraguaya o Cédula paraguaya «sin excepciones» — es un requisito directo del portal oficial de EAS del mismo MIC; si aún no hay residencia, esta función la asume un apoderado. La inscripción la derivamos a un socio verificado; se hace solo de forma presencial.'),
-      "business": ("Compra y venta de empresas", 'La compra y venta de empresas es el acompañamiento de una operación para quienes prefieren entrar a un negocio ya en marcha o salir del propio, en lugar de registrar uno desde cero. El mercado de compraventa de empresas en Paraguay es pequeño y poco transparente: los grandes rastreadores internacionales de operaciones (por ejemplo, TTR Data) directamente no incluyen a Paraguay entre los países cubiertos, a diferencia de la vecina Argentina y Uruguay. Esto significa que no existe estadística estándar sobre múltiplos de valuación ni volumen de operaciones, y hay pocas ofertas verificadas en el mercado abierto. Acompañamos estas operaciones de forma individual: valuación independiente, verificación de la oferta y acompañamiento en la transferencia del negocio.'),
+    title="Servicios en Paraguay: cédula, inmuebles, constitución de empresas | Grand Paraguay",
+    description="Residencia y cédula, alquiler y compra de inmuebles, constitución de empresas en Paraguay, además de acompañamiento en la vida diaria en Encarnación. Primera consulta sin costo.",
+    h1="Nuestros servicios",
+    lead="Con experiencia personal y un equipo serio, hacemos que su comienzo en Paraguay sea seguro y sencillo. Como empresa de servicios, somos el nexo entre usted y las autoridades, escribanos, abogados y agentes inmobiliarios necesarios para un proceso sin contratiempos.",
+    desc={
+      "usluga-residencia": "La cédula es el documento de identidad paraguayo y la base de su vida en el país. Reunimos sus documentos, los revisamos antes de presentarlos y lo acompañamos desde la residencia temporal hasta la permanente.",
+      "usluga-realestate": "Ya sea alquiler o compra: lo ayudamos en la búsqueda, revisamos contratos y títulos de propiedad y acompañamos la firma junto con escribanos independientes y agentes inmobiliarios locales.",
+      "usluga-company": "Lo asesoramos sobre la forma jurídica adecuada y coordinamos la inscripción de su empresa, el número de contribuyente y la cuenta empresarial. También acompañamos el traslado de una empresa existente a Paraguay y la compra de un negocio en marcha.",
     },
+    extra_h2="Servicio adicional",
+    alltag="Para completar el paquete, si lo desea lo acompañamos en su propio idioma en los primeros pasos de su nueva vida diaria: en la inscripción escolar, en citas médicas y en clínicas, y en trámites ante las autoridades. Para elegir un seguro médico, le indicamos aseguradoras de confianza.",
+    closing='¿Tiene otros deseos? Contáctenos. La primera consulta es sin costo; todo asesoramiento posterior y en profundidad se rige por nuestras <a href="{stoimost}">tarifas</a>.',
+    note="Las decisiones sobre las solicitudes corresponden exclusivamente a las autoridades competentes; no podemos garantizar un resultado ni un plazo determinados.",
+    cta="Solicitar una consulta",
 ),
 "en": dict(
-    title="Services for moving to Paraguay: residency, business, real estate | Grand Paraguay",
-    description="Residency, citizenship, the investor route, business support, real estate and companies in Paraguay — honest timelines and fixed prices for every service.",
-    h1="Relocation & legalization services in Paraguay",
-    lead="Seven services we handle. Residency here isn't the end goal but the entry stage: the market for temporary and permanent residency processing in Paraguay is already crowded with intermediaries, and competing on price alone doesn't make sense. The real work starts after you get residency — in the ongoing support and compliance that turn a one-off transaction into a stable legal presence in the country.",
-    footer_p='Full pricing for each service is on the <a href="{stoimost}">"Pricing"</a> page; typical real-world examples are in the <a href="{keisy}">"Case Studies"</a> section.',
-    cards={
-      "residencia": ("Residency", 'Residency is a legal status that gives you the right to live and work in Paraguay. It comes in two stages: first temporary (<a href="{terminologiya}#residencia-temporal">Residencia Temporal</a>, up to 2 years with renewal), then — usually after 2–5 years — permanent (<a href="{terminologiya}#residencia-permanente">Residencia Permanente</a>, for 10 years with renewal); it isn\'t a one-off service — it\'s the first stage of a longer process (full timeline on the <a href="{protsess}">"Process & Timeline"</a> page). We check your document package — passport, consular visa, birth certificate, marital status certificate, international criminal record certificate, and other documents under Art. 50 of Ley N° 6984/22 "De Migraciones" — before filing, not after a rejection. After you receive the Cédula (CI), the <a href="{terminologiya}#ruc">RUC</a> is usually issued within 3–6 days on average. Since July 6, 2026, a new migration service (<a href="{terminologiya}#dnm">DNM</a>) resolution N° 407/2026 has been in effect, with 12 applicant categories and separate requirements for each; the exact thresholds per category haven\'t been officially published as of this writing, so we confirm the cost and conditions for your category individually. On its own, residency doesn\'t settle the question of living legally in the country without ongoing support (see the next section). The full document checklist is on the <a href="{dok-temporal}">"Temporary Residency"</a> and <a href="{dok-permanente}">"Permanent Residency"</a> pages in the "Documents" section.'),
-      "compliance": ("Ongoing compliance (subscription)", 'Ongoing compliance is a subscription service that keeps your resident status valid all the way from temporary to permanent, so it isn\'t lost over a missed filing. After getting Residencia Temporal, a foreigner must register a <a href="{terminologiya}#ruc">RUC</a> (a unique taxpayer number tied to the <a href="{terminologiya}#cedula">Cédula</a>) and file tax returns regularly (usually monthly; the exact frequency under the general regime is confirmed individually), including zero filings when there was no activity. The subscription covers exactly this: bookkeeping, tracking deadlines, and monitoring case status all the way from Temporal to Permanente, which usually takes 2 to 5 years. This is a separate service, not a bonus to residency — without active compliance, converting to permanent residency risks dragging on or falling through.'),
-      "citizenship": ("Paraguayan citizenship", 'Paraguayan citizenship grants a passport with visa-free access to roughly 145 countries (Henley Passport Index) and a more stable legal status than residency. Naturalization is only possible 3 years after getting Residencia Permanente (Art. 148 of Paraguay\'s Constitution) — meaning the realistic full timeline from moving to holding a passport works out to 7–8 years, not "a year" as some agencies promise (more on the Home page and on the <a href="{riski}">"Risks & Difficulties"</a> page). The naturalization case is handled by the Supreme Court (<a href="{terminologiya}#corte-suprema">Corte Suprema de Justicia</a>), not the migration service; the procedure requires appearing in person and legal representation. We run this stage the same way as residency — checking documents and giving an honest timeline estimate for your specific situation. The full document list for naturalization is on the <a href="{dok-grazhdanstvo}">"Citizenship: Documents"</a> page.'),
-      "investor": ("Investor route (SUACE / Investor Pass)", 'The investor route is a way to get permanent residency directly, skipping the temporary stage, by investing in the country. With investments from 70,000 USD (production track, with a business plan and 5 formal jobs created) up to 200,000 USD (real estate or financial instruments), direct access to permanent residency is possible without going through Residencia Temporal. The scheme runs under Ministry of Industry and Commerce (<a href="{terminologiya}#mic">MIC</a>) resolution N° 0283/2026 (as of April 21, 2026) and is administered through <a href="{terminologiya}#suace">SUACE</a>. The investor certificate (<a href="{terminologiya}#cie">CIE</a>) is officially issued within 5 business days after the full package is filed; the permanent residency itself, per industry estimates, takes another 3–6 months on top of that. This is a separate track for a wealthier segment — we don\'t mix it with mass-market residency. The official document list for the investor certificate is on the <a href="{dok-investor}">"Investor Route: Documents"</a> page.'),
-      "realestate": ("Real estate verification & purchase", "Real estate verification & purchase is a due-diligence service on a specific property, protecting you from overpaying or from hidden risks in the deal. We don't run a listings catalog — instead we verify the specific deal: the chain of title documents, the land's status (in particular, the risk of it being classed as \"lote agrario\" — inalienable land reform land under <a href=\"{terminologiya}#indert\">INDERT</a>), working through an independent notary (<a href=\"{terminologiya}#escribano\">escribano</a>), and, if needed, structuring the deal via a remote power of attorney for those who haven't moved yet. The verification is a fixed price per report — regardless of whether the deal goes through."),
-      "company": ("Company formation (EAS/SRL)", 'Company formation is registering a legal entity in Paraguay, which lets you do business legally: issue invoices, hire staff, and open a bank account in the company\'s name. Registering a simplified joint-stock company (<a href="{terminologiya}#eas">EAS</a>) through SUACE officially takes up to 72 business hours with a standard charter (for <a href="{terminologiya}#sa">S.A.</a> — 8–30 business days; for <a href="{terminologiya}#srl">S.R.L.</a> — 15–30 business days). For an EAS, the legal representative must hold Paraguayan citizenship or a Paraguayan Cédula "with no exceptions" — a direct requirement of the MIC official EAS portal; if you don\'t have residency yet, a proxy representative takes on this role. We hand registration over to a vetted partner; it is done in person only.'),
-      "business": ("Buying & selling a business", "Buying & selling a business is deal support for those who'd rather step into a running company or exit their own, instead of registering one from scratch. The market for buying and selling businesses in Paraguay is small and opaque: major international deal trackers (e.g., TTR Data) don't cover Paraguay at all, unlike neighboring Argentina and Uruguay. That means there's no standard statistics on valuation multiples or deal volume, and few verified offers on the open market. We support these deals individually: independent valuation, offer verification, and support through the handover."),
+    title="Services in Paraguay: Cédula, Property, Business Setup | Grand Paraguay",
+    description="Residency and cédula, renting and buying property, setting up a business in Paraguay — plus everyday assistance in Encarnación. Your initial inquiry is free of charge.",
+    h1="Our Services",
+    lead="With personal experience and a professional team, we make your start in Paraguay safe and simple. As a service company, we are the link between you and the authorities, notaries, lawyers and real estate agents needed for a smooth process.",
+    desc={
+      "usluga-residencia": "The cédula is Paraguay's identity document and the foundation of your life in the country. We compile your documents, check them before filing and guide you from temporary to permanent residency.",
+      "usluga-realestate": "Whether renting or buying: we help with the search, review contracts and ownership, and support the closing together with independent notaries and local real estate agents.",
+      "usluga-company": "We advise you on the right legal form and coordinate your company's registration, tax number and business account. We also support relocating an existing company to Paraguay and acquiring a running business.",
     },
+    extra_h2="Also available",
+    alltag="To round off the package, we can accompany you in your own language through the first steps of your new everyday life: school enrollment, doctor's and clinic appointments, and dealings with the authorities. For choosing health insurance, we can name reliable providers.",
+    closing='Anything else you need? Get in touch. Your initial inquiry is free of charge; any further in-depth advice is provided according to our <a href="{stoimost}">rates</a>.',
+    note="Decisions on applications rest solely with the competent authorities; we cannot guarantee a particular outcome or timeframe.",
+    cta="Request a consultation",
 ),
-"de": dict(
-    title="Dienstleistungen für den Umzug nach Paraguay: Aufenthalt, Geschäft, Immobilien | Grand Paraguay",
-    description="Aufenthaltstitel, Staatsbürgerschaft, Investorenweg, Geschäftsbegleitung, Immobilien und Unternehmen in Paraguay — ehrliche Fristen und Festpreise für jede Leistung.",
-    h1="Umzugs- und Legalisierungsleistungen in Paraguay",
-    lead="Sieben Leistungen, mit denen wir arbeiten. Der Aufenthaltstitel ist hier nicht das Endziel, sondern die Einstiegsetappe: Der Markt für die Bearbeitung befristeter und unbefristeter Aufenthaltstitel in Paraguay ist bereits voller Vermittler, und allein über den Preis zu konkurrieren, ergibt keinen Sinn. Die eigentliche Arbeit beginnt nach Erhalt des Aufenthaltstitels — in der laufenden Begleitung und Compliance, die aus einer einmaligen Transaktion eine stabile legale Präsenz im Land machen.",
-    footer_p='Die vollständigen Kosten jeder Leistung finden Sie auf der Seite <a href="{stoimost}">„Preise“</a>; typische Beispiele aus der Praxis im Abschnitt <a href="{keisy}">„Fallstudien“</a>.',
-    cards={
-      "residencia": ("Aufenthaltstitel", 'Der Aufenthaltstitel ist ein Rechtsstatus, der das Recht gibt, legal in Paraguay zu leben und zu arbeiten. Er wird in zwei Etappen erworben: zunächst der befristete (<a href="{terminologiya}#residencia-temporal">Residencia Temporal</a>, bis zu 2 Jahre mit Verlängerung), dann — meist nach 2–5 Jahren — der unbefristete (<a href="{terminologiya}#residencia-permanente">Residencia Permanente</a>, für 10 Jahre mit Verlängerung); das ist keine einmalige Leistung, sondern die erste Etappe eines längeren Prozesses (vollständige Zeitachse auf der Seite <a href="{protsess}">„Prozess und Fristen“</a>). Wir prüfen das Dokumentenpaket — Reisepass, konsularisches Visum, Geburtsurkunde, Familienstandsbescheinigung, internationales Führungszeugnis und weitere Dokumente gemäß Art. 50 des Ley N° 6984/22 „De Migraciones“ — vor der Einreichung, nicht nach einer Ablehnung. Nach Erhalt der Cédula (CI) wird die <a href="{terminologiya}#ruc">RUC</a> in der Regel durchschnittlich innerhalb von 3–6 Tagen erteilt. Seit dem 6. Juli 2026 gilt die neue Resolution der Migrationsbehörde (<a href="{terminologiya}#dnm">DNM</a>) N° 407/2026 mit 12 Antragstellerkategorien und jeweils eigenen Anforderungen; die genauen Schwellenwerte je Kategorie sind zum Zeitpunkt der Veröffentlichung offiziell nicht bekannt gegeben worden, daher klären wir Kosten und Bedingungen für Ihre Kategorie individuell. Der Aufenthaltstitel allein löst ohne weitere Begleitung nicht die Frage des legalen Lebens im Land (siehe nächster Abschnitt). Die vollständige Dokumenten-Checkliste steht auf den Seiten <a href="{dok-temporal}">„Befristeter Aufenthalt“</a> und <a href="{dok-permanente}">„Daueraufenthalt“</a> im Bereich „Dokumente“.'),
-      "compliance": ("Begleitung und Compliance (Abonnement)", 'Begleitung und Compliance ist eine Abonnement-Leistung, die den Aufenthaltsstatus auf dem gesamten Weg von befristet zu unbefristet aufrechterhält, damit er nicht wegen einer versäumten Meldung verloren geht. Nach Erhalt der Residencia Temporal entsteht für Ausländer die Pflicht, eine <a href="{terminologiya}#ruc">RUC</a> (einheitliche Steuernummer, gekoppelt an die <a href="{terminologiya}#cedula">Cédula</a>) zu registrieren und regelmäßig (in der Regel monatlich; die genaue Häufigkeit im allgemeinen Regime wird individuell geklärt) Steuererklärungen einzureichen, einschließlich Nullmeldungen bei fehlender Tätigkeit. Das Abonnement deckt genau das ab: Buchführung, Fristenkontrolle und Statusüberwachung des Verfahrens auf dem gesamten Weg von Temporal zu Permanente, der in der Regel 2 bis 5 Jahre dauert. Das ist eine eigenständige Leistung, kein Bonus zum Aufenthaltstitel — ohne laufende Compliance riskiert die Umwandlung in den unbefristeten Aufenthaltstitel, sich zu verzögern oder zu scheitern.'),
-      "citizenship": ("Paraguayische Staatsbürgerschaft", 'Die paraguayische Staatsbürgerschaft verleiht einen Reisepass mit visumfreiem Zugang zu rund 145 Ländern (Henley Passport Index) und einen stabileren Rechtsstatus als der Aufenthaltstitel. Die Einbürgerung ist erst 3 Jahre nach Erhalt der Residencia Permanente möglich (Art. 148 der paraguayischen Verfassung) — das heißt, die realistische Gesamtfrist vom Umzug bis zum Pass beträgt 7–8 Jahre, nicht „ein Jahr“, wie manchmal auf dem Markt versprochen wird (mehr auf der Startseite und auf der Seite <a href="{riski}">„Risiken und Schwierigkeiten“</a>). Das Einbürgerungsverfahren führt nicht die Migrationsbehörde, sondern der Oberste Gerichtshof (<a href="{terminologiya}#corte-suprema">Corte Suprema de Justicia</a>); das Verfahren erfordert persönliches Erscheinen und anwaltliche Begleitung. Wir führen diese Etappe genauso wie den Aufenthaltstitel — mit Dokumentenprüfung und einer ehrlichen Einschätzung der Fristen speziell für Ihre Situation. Die vollständige Dokumentenliste für die Einbürgerung steht auf der Seite <a href="{dok-grazhdanstvo}">„Staatsbürgerschaft: Dokumente“</a>.'),
-      "investor": ("Investorenweg (SUACE / Investor Pass)", 'Der Investorenweg ist eine Möglichkeit, den unbefristeten Aufenthaltstitel direkt zu erhalten, ohne den befristeten zu durchlaufen, indem im Land investiert wird. Bei Investitionen ab 70.000 USD (Produktionszweig, mit Geschäftsplan und Schaffung von 5 offiziellen Arbeitsplätzen) bis 200.000 USD (Immobilien oder Finanzinstrumente) ist ein direkter Zugang zum unbefristeten Aufenthaltstitel ohne den Weg über die Residencia Temporal möglich. Die Regelung gilt gemäß der Resolution des Ministeriums für Industrie und Handel (<a href="{terminologiya}#mic">MIC</a>) N° 0283/2026 (seit dem 21. April 2026) und wird über <a href="{terminologiya}#suace">SUACE</a> verwaltet. Das Investorenzertifikat (<a href="{terminologiya}#cie">CIE</a>) wird offiziell innerhalb von 5 Werktagen nach Einreichung des vollständigen Pakets ausgestellt; der unbefristete Aufenthaltstitel selbst benötigt laut Brancheneinschätzungen weitere etwa 3–6 Monate. Dies ist ein eigener Weg für ein vermögenderes Segment — wir vermischen ihn nicht mit dem regulären Aufenthaltstitel. Die offizielle Dokumentenliste für das Investorenzertifikat steht auf der Seite <a href="{dok-investor}">„Investorenweg: Dokumente“</a>.'),
-      "realestate": ("Prüfung und Kauf von Immobilien", 'Prüfung und Kauf von Immobilien ist eine Due-Diligence-Leistung für ein konkretes Objekt, die vor Überzahlung und vor verdeckten Risiken des Geschäfts schützt. Wir führen keinen Objektkatalog — stattdessen prüfen wir das konkrete Geschäft: die Kette der Eigentumsdokumente, den Status des Grundstücks (insbesondere das Risiko einer Einstufung als „lote agrario“ — unveräußerliches Agrarreformland des <a href="{terminologiya}#indert">INDERT</a>), die Abwicklung über einen unabhängigen Notar (<a href="{terminologiya}#escribano">escribano</a>) und, falls erforderlich, die Abwicklung per Fernvollmacht für diejenigen, die noch nicht umgezogen sind. Der Preis der Prüfung ist ein Festpreis pro Bericht — unabhängig davon, ob das Geschäft zustande kommt.'),
-      "company": ("Unternehmensgründung (EAS/SRL)", 'Die Unternehmensgründung ist die Eintragung einer juristischen Person in Paraguay, die es ermöglicht, legal Geschäfte zu tätigen: Rechnungen zu stellen, Personal einzustellen und ein Firmenkonto zu eröffnen. Die Registrierung einer vereinfachten Aktiengesellschaft (<a href="{terminologiya}#eas">EAS</a>) über SUACE dauert offiziell bis zu 72 Werkstunden bei Standardsatzung (für <a href="{terminologiya}#sa">S.A.</a> 8–30 Werktage, für <a href="{terminologiya}#srl">S.R.L.</a> 15–30 Werktage). Für die EAS muss der gesetzliche Vertreter zwingend die paraguayische Staatsbürgerschaft oder eine paraguayische Cédula besitzen — „ohne Ausnahmen“ —, dies ist eine direkte Vorgabe des offiziellen EAS-Portals desselben MIC; wenn noch kein Aufenthaltstitel vorliegt, übernimmt ein Bevollmächtigter diese Rolle. Die Registrierung übergeben wir an einen geprüften Partner; sie erfolgt nur mit persönlicher Anwesenheit.'),
-      "business": ("Kauf und Verkauf von Unternehmen", 'Kauf und Verkauf von Unternehmen ist die Begleitung einer Transaktion für alle, die lieber in ein laufendes Unternehmen einsteigen oder aus dem eigenen aussteigen möchten, statt eines von Grund auf neu zu registrieren. Der Markt für den Kauf und Verkauf von Unternehmen in Paraguay ist klein und wenig transparent: Große internationale Deal-Tracker (z. B. TTR Data) erfassen Paraguay überhaupt nicht — anders als die Nachbarländer Argentinien und Uruguay. Das bedeutet, dass es keine Standardstatistik zu Bewertungsmultiplikatoren oder Transaktionsvolumen gibt und nur wenige geprüfte Angebote auf dem offenen Markt existieren. Wir begleiten solche Geschäfte individuell: unabhängige Bewertung, Prüfung des Angebots und Begleitung bei der Unternehmensübergabe.'),
-    },
-),
-}
-
-# Короткие анонсы (19.08.2026, пилот развёрнутых страниц услуг) — для этих двух услуг полный
-# текст переехал на отдельные страницы (pages_uslugi_stranitsy.py), здесь остаётся анонс со
-# ссылкой «Подробнее →». Остальные 5 услуг пока не тронуты — полный абзац, как раньше, до
-# следующей волны страниц. RU-only, как и сами новые страницы.
-TEASERS_USLUGI = {
-    "residencia": "Оформление временной резиденции и её перевод в постоянную — входной этап процесса, который обычно занимает от 2 до 5 лет. Проверяем документы до подачи, а не после отказа. RUC после получения Cédula (CI) оформляется, как правило, в среднем за 3–6 дней.",
-    "investor": "Инвестиции от 70 000 до 200 000 USD дают прямой доступ к постоянной резиденции без прохождения Residencia Temporal — сертификат инвестора оформляется официально за 5 рабочих дней.",
-}
-
-# Восьмая услуга — «Релокация организаций» (21.08.2026, старт RU-only; 21.08.2026 — переведена
-# на ES/EN/DE по запросу заказчика «Делай релокацию и достопримечательности мультиязычными»). Не
-# часть SERVICE_KEYS/cards (эти словари собраны для семи «исходных» услуг с иной историей
-# правок) — карточка добавляется отдельно, тем же приёмом короткого анонса + «Подробнее →», что и
-# у «Резидентуры»/«Инвесторского пути» выше. Полная страница — usluga-relocation в
-# pages_uslugi_stranitsy.py; факты — design/relokatsiya-organizatsiy-issledovanie.md.
-RELOCATION_CARD = {
-    "ru": ("Релокация организаций",
-           'Комплекс услуг для переезда бизнеса в Парагвай: регистрация компании, льготный '
-           'налоговый режим <a href="{terminologiya}#maquila">Maquila</a> (1% вместо стандартных '
-           '10% IRE, включая экспортёров услуг), резидентура для команды и корпоративный счёт.'),
-    "es": ("Relocalización de empresas",
-           'Paquete de servicios para trasladar un negocio a Paraguay: registro de la empresa, el '
-           'régimen fiscal preferencial <a href="{terminologiya}#maquila">Maquila</a> (1% en lugar '
-           'del 10% estándar de IRE, incluidos los exportadores de servicios), residencia para el '
-           'equipo y cuenta corporativa.'),
-    "en": ("Business Relocation",
-           'A package of services for moving a business to Paraguay: company registration, the '
-           'preferential <a href="{terminologiya}#maquila">Maquila</a> tax regime (1% instead of '
-           'the standard 10% IRE, including service exporters), residency for the team, and a '
-           'corporate account.'),
-    "de": ("Unternehmensrelokation",
-           'Leistungspaket für den Umzug eines Unternehmens nach Paraguay: Firmengründung, das '
-           'steuerliche Vorzugsregime <a href="{terminologiya}#maquila">Maquila</a> (1% statt der '
-           'regulären 10% IRE, einschließlich Dienstleistungsexporteuren), Aufenthaltstitel fürs '
-           'Team und Firmenkonto.'),
-}
-
-# Девятая услуга — «Медицинское сопровождение» (24.08.2026, старт RU-only; 27.08.2026 —
-# переведена на ES/EN/DE по запросу заказчика «Делай мультиязычность и правь карту сайта»). Тот
-# же приём короткого анонса + «Подробнее →», что и у «Релокации организаций» выше — теперь
-# рендерится безусловно для всех 4 языков, как RELOCATION_CARD. Полная страница —
-# usluga-medicina в pages_uslugi_stranitsy.py; факты — design/meditsina-strakhovanie-issledovanie.md.
-MEDICINE_CARD = {
-    "ru": ("Медицинское сопровождение",
-           'Переводчик на приёме у врача с почасовой оплатой и подсказка по медицинской страховке: '
-           'можем порекомендовать типичных, распространённых страховщиков.'),
-    "es": ("Asistencia médica",
-           'Intérprete en la consulta médica, con tarifa por hora, y orientación sobre el seguro '
-           'médico: podemos recomendar aseguradoras típicas y habituales.'),
-    "en": ("Medical Support",
-           'An interpreter at medical appointments, billed by the hour, plus pointers on health '
-           'insurance: we can recommend typical, widely used insurers.'),
-    "de": ("Medizinische Begleitung",
-           'Dolmetscher beim Arzttermin auf Stundenbasis und eine Orientierung zur '
-           'Krankenversicherung: Wir können typische, verbreitete Versicherer empfehlen.'),
-}
-
-# Короткие анонсы для остальных 5 услуг (27.08.2026, по запросу заказчика «у нас должны быть
-# страницы по всем услугам со страницы /uslugi.html?» → «Все 5 сразу, сразу на 4 языках») —
-# те же тексты, что стали lead на новых полных страницах в pages_uslugi_stranitsy.py (уже
-# сжатая формулировка, повторно использовать её как анонс — не изобретать новый текст).
-# В отличие от TEASERS_USLUGI (RU-only, «Резидентура»/«Инвесторский путь» без переводов), эти 5
-# сразу мультиязычны — карточка становится анонсом на всех 4 языках одновременно.
-TEASERS_NEW5 = {
-    "ru": {
-        "compliance": "Сопровождение и комплаенс — абонентская услуга, которая поддерживает статус резидента в силе на всём пути от временной резиденции к постоянной, чтобы он не был потерян из-за пропущенной отчётности.",
-        "citizenship": "Гражданство Парагвая — статус, который даёт паспорт с безвизовым доступом примерно в 145 стран (Henley Passport Index) и более устойчивое правовое положение, чем резиденция. Краткая справка: сроки, экзамен и стоимость.",
-        "realestate": "Проверка и покупка недвижимости — услуга due diligence по конкретному объекту, которая защищает от переплаты и от скрытых рисков сделки, включая ежегодный налог на владение.",
-        "company": "Открытие компании — регистрация юридического лица в Парагвае, которое даёт возможность вести бизнес легально: выставлять счета, нанимать сотрудников и открывать банковский счёт на компанию.",
-        "business": "Покупка и продажа бизнеса — сопровождение сделки для тех, кто хочет войти в дело через готовую компанию или выйти из своей, а не запускать регистрацию с нуля.",
-    },
-    "es": {
-        "compliance": "El acompañamiento y cumplimiento es un servicio por suscripción que mantiene vigente el estatus de residente durante todo el camino de la temporal a la permanente, para que no se pierda por una declaración omitida.",
-        "citizenship": "La ciudadanía paraguaya otorga un pasaporte con acceso sin visa a unos 145 países (Henley Passport Index) y un estatus jurídico más estable que la residencia. Referencia breve: plazos, examen y costo.",
-        "realestate": "La verificación y compra de inmuebles es un servicio de due diligence sobre una propiedad concreta, que protege de sobrepagar o de riesgos ocultos, incluido el impuesto anual por tener la propiedad.",
-        "company": "La apertura de empresa es la inscripción de una persona jurídica en Paraguay, que permite operar legalmente: facturar, contratar personal y abrir una cuenta bancaria a nombre de la empresa.",
-        "business": "La compra y venta de empresas es el acompañamiento de una operación para quienes prefieren entrar a un negocio ya en marcha o salir del propio, en lugar de registrar uno desde cero.",
-    },
-    "en": {
-        "compliance": "Ongoing compliance is a subscription service that keeps your resident status valid all the way from temporary to permanent, so it isn't lost over a missed filing.",
-        "citizenship": "Paraguayan citizenship grants a passport with visa-free access to roughly 145 countries (Henley Passport Index) and a more stable legal status than residency. A short reference: timeline, exam and cost.",
-        "realestate": "Real estate verification & purchase is a due-diligence service on a specific property, protecting you from overpaying or from hidden risks, including the annual ownership tax.",
-        "company": "Company formation is registering a legal entity in Paraguay, which lets you do business legally: issue invoices, hire staff, and open a bank account in the company's name.",
-        "business": "Buying & selling a business is deal support for those who'd rather step into a running company or exit their own, instead of registering one from scratch.",
-    },
-    "de": {
-        # «Резидентура» на DE — 19.10.2026: страница переведена, карточка стала анонсом.
-        "residencia": "Die Beantragung des befristeten Aufenthaltstitels und seine Umwandlung in den unbefristeten — die Einstiegsetappe eines Prozesses, der meist 2 bis 5 Jahre dauert. Wir prüfen die Dokumente vor der Einreichung, nicht nach einer Ablehnung. Die RUC wird nach Erhalt der Cédula (CI) in der Regel durchschnittlich innerhalb von 3–6 Tagen erteilt.",
-        "compliance": "Begleitung und Compliance ist eine Abonnement-Leistung, die den Aufenthaltsstatus auf dem gesamten Weg von befristet zu unbefristet aufrechterhält, damit er nicht wegen einer versäumten Meldung verloren geht.",
-        "citizenship": "Die paraguayische Staatsbürgerschaft verleiht einen Reisepass mit visumfreiem Zugang zu rund 145 Ländern (Henley Passport Index) und einen stabileren Rechtsstatus als der Aufenthaltstitel. Kurze Orientierung: Fristen, Prüfung und Kosten.",
-        "realestate": "Prüfung und Kauf von Immobilien ist eine Due-Diligence-Leistung für ein konkretes Objekt, die vor Überzahlung und vor verdeckten Risiken schützt, einschließlich der jährlichen Eigentumssteuer.",
-        "company": "Die Unternehmensgründung ist die Eintragung einer juristischen Person in Paraguay, die es ermöglicht, legal Geschäfte zu tätigen: Rechnungen zu stellen, Personal einzustellen und ein Firmenkonto zu eröffnen.",
-        "business": "Kauf und Verkauf von Unternehmen ist die Begleitung einer Transaktion für alle, die lieber in ein laufendes Unternehmen einsteigen oder aus dem eigenen aussteigen möchten, statt eines von Grund auf neu zu registrieren.",
-    },
 }
 
 for lang, t in USLUGI_PAGE.items():
     l = L(lang)
-    cards_html = ""
-    for key in SERVICE_KEYS:
-        title, text = t["cards"][key]
-        if lang == "ru" and key in TEASERS_USLUGI:
-            full_href = l["usluga-residencia"] if key == "residencia" else l["usluga-investor"]
-            cards_html += f'''
-    <article id="{key}" class="card" style="margin-bottom:24px;">
-      <div class="icon">{ICONS[key]}</div>
-      <h3>{title}</h3>
-      <p style="font-size:16px;">{TEASERS_USLUGI[key]}</p>
-      <a class="card-link" href="{full_href}">Подробнее →</a>
-    </article>'''
-            continue
-        if key in TEASERS_NEW5[lang]:
-            cards_html += f'''
-    <article id="{key}" class="card" style="margin-bottom:24px;">
-      <div class="icon">{ICONS[key]}</div>
-      <h3>{title}</h3>
-      <p style="font-size:16px;">{TEASERS_NEW5[lang][key]}</p>
-      <a class="card-link" href="{l['usluga-' + key]}">{HOME[lang]["more"]}</a>
-    </article>'''
-            continue
-        cards_html += f'''
-    <article id="{key}" class="card" style="margin-bottom:24px;">
-      <div class="icon">{ICONS[key]}</div>
-      <h3>{title}</h3>
-      <p style="font-size:16px;">{text.format(**l)}</p>
-    </article>'''
-    relocation_title, relocation_text = RELOCATION_CARD[lang]
-    cards_html += f'''
-    <article id="relocation" class="card" style="margin-bottom:24px;">
-      <div class="icon">{ICONS['relocation']}</div>
-      <h3>{relocation_title}</h3>
-      <p style="font-size:16px;">{relocation_text.format(**l)}</p>
-      <a class="card-link" href="{l['usluga-relocation']}">{HOME[lang]["more"]}</a>
-    </article>'''
-    medicine_title, medicine_text = MEDICINE_CARD[lang]
-    cards_html += f'''
-    <article id="medicina" class="card" style="margin-bottom:24px;">
-      <div class="icon">{ICONS['medicina']}</div>
-      <h3>{medicine_title}</h3>
-      <p style="font-size:16px;">{medicine_text}</p>
-      <a class="card-link" href="{l['usluga-medicina']}">{HOME[lang]["more"]}</a>
-    </article>'''
-    uslugi_body = f'''
+    more = HOME[lang]["more"]
+    cards_html = "".join(f"""
+    <article id="{SERVICE_ICON[pid]}" class="card" style="margin-bottom:24px;">
+      <div class="icon">{ICONS[SERVICE_ICON[pid]]}</div>
+      <h2 style="margin-top:0;font-size:20px;">{NAV_LABELS[lang][pid]}</h2>
+      <p style="font-size:16px;">{t["desc"][pid]}</p>
+      <a class="card-link" href="{l[pid]}">{more}</a>
+    </article>""" for pid in SERVICE_ORDER)
+    uslugi_body = f"""
 {breadcrumbs([(NAV_LABELS[lang]["home"], l['home']), (NAV_LABELS[lang]["uslugi"], None)])}
 <section class="hero" style="padding-top:24px;">
   <div class="wrap"><h1>{t["h1"]}</h1>
@@ -677,17 +564,25 @@ for lang, t in USLUGI_PAGE.items():
 <section style="padding-top:0;">
   <div class="prose">
     {cards_html}
-    <p>{t["footer_p"].format(**l)}</p>
+    <h2>{t["extra_h2"]}</h2>
+    <article id="{ALLTAG_ANCHOR}" class="card" style="margin-bottom:24px;">
+      <div class="icon">{ICONS['medicina']}</div>
+      <h3>{NAV_LABELS[lang]["alltag"]}</h3>
+      <p style="font-size:16px;">{t["alltag"]}</p>
+    </article>
+    <p>{t["closing"].format(**l)}</p>
+    <p class="service-note">{t["note"]}</p>
   </div>
 </section>
-'''
-    schemas = [schema_breadcrumb([(NAV_LABELS[lang]["home"], f"/{lang}/"), (NAV_LABELS[lang]["uslugi"], f"/{lang}/uslugi")])]
-    for key in SERVICE_KEYS:
-        title, _ = t["cards"][key]
-        schemas.append({"@context": "https://schema.org", "@type": "Service", "name": title,
+<div class="prose">
+  <div class="final-cta">
+    <h2>{HOME[lang]["final_h2"]}</h2>
+    <a class="btn" href="{l['kontakty']}">{t["cta"]}</a>
+  </div>
+</div>
+"""
+    schemas = [schema_breadcrumb([(NAV_LABELS[lang]["home"], f"/{lang}/"), (NAV_LABELS[lang]["uslugi"], f"/{lang}/{l['uslugi']}")])]
+    for pid in SERVICE_ORDER + ["alltag"]:
+        schemas.append({"@context": "https://schema.org", "@type": "Service", "name": NAV_LABELS[lang][pid],
                          "provider": {"@type": "Organization", "name": "Fortuna Vida E.A.S."}, "areaServed": "Paraguay"})
-    schemas.append({"@context": "https://schema.org", "@type": "Service", "name": RELOCATION_CARD[lang][0],
-                     "provider": {"@type": "Organization", "name": "Fortuna Vida E.A.S."}, "areaServed": "Paraguay"})
-    schemas.append({"@context": "https://schema.org", "@type": "Service", "name": MEDICINE_CARD[lang][0],
-                     "provider": {"@type": "Organization", "name": "Fortuna Vida E.A.S."}, "areaServed": "Paraguay"})
     page("uslugi", lang, t["title"], t["description"], uslugi_body, extra_schema=schemas)
